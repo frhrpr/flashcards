@@ -23,6 +23,21 @@ and were read in SETS order instead, which is why their entries above name a
 different order — if either is ever re-cut, use the order it was actually
 read in, not the current sheet.
 
+## Removed and edited after audition
+
+On 2026-11-29 the teacher went through every clip of the seven weakest pairs
+and took these out of `ear/raw/` for not sounding clearly like their word.
+**A re-cut of a take, or a re-copy of `tts/`, brings them back.** Delete them
+again afterwards:
+
+    pas-acute/river__tts-ctx    kos-acute/frank0__20260725-151120-03
+    kosz/river__tts-bare        kos-acute/sarah__tts
+    ci/river__tts-bare
+
+`kasza/frank0__20260725-151120-08.wav` had a click before the word (small
+spikes at 180, 189 and 200 ms). 177–213 ms is silenced, with 2 ms fades, in
+the raw clip itself, so a re-cut of `frank0.wav` brings the click back too.
+
 ## Waiting: the 2026-11-22 volunteer sheet
 
 Sent 2026-11-22 to a new volunteer: the 31 words of the hardest sets plus the

@@ -64,10 +64,6 @@
     "spk": "frank2"
    },
    {
-    "f": "ear/audio/ci/river__tts-bare.mp3",
-    "spk": "river"
-   },
-   {
     "f": "ear/audio/ci/river__tts-ctx.mp3",
     "spk": "river"
    },
@@ -326,10 +322,6 @@
     "spk": "antoni"
    },
    {
-    "f": "ear/audio/kos-acute/frank0__20260725-151120-03.mp3",
-    "spk": "frank0"
-   },
-   {
     "f": "ear/audio/kos-acute/frank2__20260821-140445-080.mp3",
     "spk": "frank2"
    },
@@ -344,10 +336,6 @@
    {
     "f": "ear/audio/kos-acute/river__tts-ctx.mp3",
     "spk": "river"
-   },
-   {
-    "f": "ear/audio/kos-acute/sarah__tts.mp3",
-    "spk": "sarah"
    }
   ],
   "kosz": [
@@ -382,10 +370,6 @@
    {
     "f": "ear/audio/kosz/frank2__20260821-140445-006.mp3",
     "spk": "frank2"
-   },
-   {
-    "f": "ear/audio/kosz/river__tts-bare.mp3",
-    "spk": "river"
    },
    {
     "f": "ear/audio/kosz/river__tts-ctx.mp3",
@@ -809,10 +793,6 @@
    },
    {
     "f": "ear/audio/pas-acute/river__tts-bare.mp3",
-    "spk": "river"
-   },
-   {
-    "f": "ear/audio/pas-acute/river__tts-ctx.mp3",
     "spk": "river"
    },
    {
