@@ -3,15 +3,29 @@
 
     python3 tools/images.py                    # status + what's in the inbox
     python3 tools/images.py --fetch            # download candidates, build the picker
+    python3 tools/images.py --shortlist kot=2+5+9,dom=1   # hide the rest
     python3 tools/images.py --pick kot=3,dom=1 --go
     python3 tools/images.py --assign photo.jpg=kot --go     # your own file
     python3 tools/images.py --sheet            # contact sheet, to check the pairing
 
-Candidates come from Openverse (CC-licensed, aggregates Flickr and Commons)
-and each word's Wikipedia lead image. Neither needs an API key. Wikipedia is
-precise when it hits and eccentric when it misses — "house" returns the
-Katsura Imperial Villa — so it is offered as one option among several rather
-than trusted.
+Candidates come from four places: Unsplash and Pixabay (stock photos, keys
+UNSPLASH_ACCESS_KEY and PIXABAY_API_KEY in .env), Openverse (CC-licensed,
+aggregates Flickr and Commons) and each word's Wikipedia lead image. A source
+whose key is missing or whose request fails is reported and skipped, never
+silently dropped. Wikipedia is precise when it hits and eccentric when it
+misses — "house" returns the Katsura Imperial Villa — so it is offered as one
+option among several rather than trusted. Pexels was wanted too, but it was
+not issuing API keys on 2026-11-30.
+
+The search term is the note's `image_query` if set, else the first sense of
+its English gloss. A query describing the sentence's scene ("friends watching
+football on tv") beats the bare gloss for anything but a plain object.
+
+Searching returns up to --count per source, so a word can have twenty
+candidates. Claude looks through them and narrows each word to a shortlist with
+`--shortlist kot=2+5+9`; the picker then shows only those. The full-size
+original is downloaded only when one is picked — the candidates are
+thumbnails, and adopting a thumbnail once put 420px images into the deck.
 
 Nothing is chosen automatically. The picker page shows the word, its example
 sentence and the candidates side by side; you pick a number, or drop your own
@@ -51,8 +65,8 @@ EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp", ".avif"}
 def die(msg): sys.exit(f"images: {msg}")
 
 
-def fetch(url, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+def fetch(url, timeout=30, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
@@ -86,6 +100,8 @@ def convert(src, dest, width=MAX_WIDTH):
 
 def query_for(n):
     """English gloss searches far better than Polish. First sense only."""
+    if n.get("image_query"):
+        return n["image_query"]
     g = n.get("gloss", "").split(",")[0].strip()
     return g[3:] if g.startswith("to ") else g
 
@@ -107,6 +123,54 @@ def openverse(q, want):
                     "licence": (r.get("license") or "").upper(),
                     "source_url": r.get("foreign_landing_url", "")})
     return out
+
+
+def optional_key(name):
+    """A missing search key skips that source, loudly; it is not fatal."""
+    try:
+        return load_key(name)
+    except SystemExit:
+        return None
+
+
+def unsplash(q, want):
+    key = optional_key("UNSPLASH_ACCESS_KEY")
+    if not key:
+        print("      unsplash skipped: no UNSPLASH_ACCESS_KEY in .env")
+        return []
+    url = "https://api.unsplash.com/search/photos?" + urllib.parse.urlencode({
+        "query": q, "per_page": want, "content_filter": "high"})
+    try:
+        data = json.loads(fetch(url, headers={"Authorization": f"Client-ID {key}",
+                                              "Accept-Version": "v1"}))
+    except Exception as e:
+        print(f"      unsplash failed: {e}")
+        return []
+    return [{"src": r["urls"]["small"], "full": r["urls"]["regular"], "source": "unsplash",
+             "title": r.get("alt_description") or r.get("description") or "",
+             "author": (r.get("user") or {}).get("name") or "unknown",
+             "licence": "Unsplash License",
+             "source_url": (r.get("links") or {}).get("html", "")}
+            for r in data.get("results", [])]
+
+
+def pixabay(q, want):
+    key = optional_key("PIXABAY_API_KEY")
+    if not key:
+        print("      pixabay skipped: no PIXABAY_API_KEY in .env")
+        return []
+    url = "https://pixabay.com/api/?" + urllib.parse.urlencode({
+        "key": key, "q": q, "image_type": "photo", "safesearch": "true",
+        "per_page": max(3, want)})
+    try:
+        data = json.loads(fetch(url))
+    except Exception as e:
+        print(f"      pixabay failed: {str(e).replace(key, '…')}")
+        return []
+    return [{"src": r["webformatURL"], "full": r["largeImageURL"], "source": "pixabay",
+             "title": r.get("tags", ""), "author": r.get("user") or "unknown",
+             "licence": "Pixabay Content License", "source_url": r.get("pageURL", "")}
+            for r in data.get("hits", [])[:want]]
 
 
 def wikipedia(q):
@@ -333,15 +397,14 @@ def cmd_fetch(notes, dest, only, count):
     for n in targets:
         q = query_for(n)
         print(f"  {n['id']:<10} searching {q!r}")
-        found = wikipedia(q) + openverse(q, count)
+        found = (unsplash(q, count) + pixabay(q, count)
+                 + wikipedia(q) + openverse(q, count))
         d = cand_root / n["id"]
         if d.exists():
             shutil.rmtree(d)
         d.mkdir(parents=True)
         kept = []
         for c in found:
-            if len(kept) >= count:
-                break
             i = len(kept) + 1
             raw = d / f"raw{i}"
             try:
@@ -356,9 +419,38 @@ def cmd_fetch(notes, dest, only, count):
             kept.append({**c, "n": i, "file": f"{i}.webp", "size": f"{nw}x{nh}"})
             time.sleep(0.3)
         index[n["id"]] = kept
-        print(f"      {len(kept)} candidate(s)")
+        by_src = {}
+        for c in kept:
+            by_src[c["source"]] = by_src.get(c["source"], 0) + 1
+        print(f"      {len(kept)} candidate(s): "
+              + (", ".join(f"{k} {v}" for k, v in by_src.items()) or "none"))
     (cand_root / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2),
                                           encoding="utf-8")
+    build_picker(notes, dest, index)
+    return 0
+
+
+def cmd_shortlist(notes, dest, picks):
+    idx_path = dest / "candidates" / "index.json"
+    if not idx_path.exists():
+        die("no candidates yet — run --fetch first")
+    index = json.loads(idx_path.read_text(encoding="utf-8"))
+    want = {}
+    for p in picks:
+        if "=" not in p:
+            die(f"expected note_id=n,n,… got {p!r}")
+        nid, nums = p.split("=", 1)
+        want[nid.strip()] = {x for x in nums.split("+") if x}
+    for nid, nums in want.items():
+        if nid not in index:
+            die(f"no candidates for {nid}")
+        have = {str(c["n"]) for c in index[nid]}
+        if not nums <= have:
+            die(f"{nid} has no candidate {', '.join(sorted(nums - have))}")
+        for c in index[nid]:
+            c["hidden"] = str(c["n"]) not in nums
+        print(f"  {nid:<12} {len(nums)} of {len(index[nid])} kept")
+    idx_path.write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8")
     build_picker(notes, dest, index)
     return 0
 
@@ -369,7 +461,7 @@ def build_picker(notes, dest, index):
         if "image" in n:
             continue
         s = n.get("sentence") or {}
-        cands = index.get(n["id"], [])
+        cands = [c for c in index.get(n["id"], []) if not c.get("hidden")]
         thumbs = "".join(
             f'<figure><img src="candidates/{esc(n["id"])}/{esc(c["file"])}" alt="">'
             f'<figcaption><b>{c["n"]}</b> · {esc(c["source"])} · {esc(c["licence"] or "?")}'
@@ -402,7 +494,7 @@ margin-top:.25rem;line-height:1.4}}
 figcaption b{{font-size:.9rem;color:var(--ink)}}
 .none{{color:var(--bad);font-size:.85rem;padding:2rem 0}}</style>
 <h1>Pick an image for each word</h1>
-<p class=i>Candidates are CC-licensed, from Openverse and Wikipedia. Tell Claude the
+<p class=i>Candidates are from Unsplash, Pixabay, Openverse and Wikipedia. Tell Claude the
 number you want for each word — e.g. <b>kot 3, dom 1</b>. If none are any good,
 put your own file in <b>inbox/</b> (any name, any format) and say so. The example
 sentence is shown because an image that illustrates it is worth more than one that
@@ -473,9 +565,18 @@ def cmd_pick(deck, notes, manifest, dest, picks, go):
         if num not in cands:
             die(f"{nid} has no candidate {num} (available: {', '.join(cands) or 'none'})")
         c = cands[num]
-        src = dest / "candidates" / nid / c["file"]
-        if not src.exists():
-            die(f"candidate file vanished: {src}")
+        if c.get("hidden"):
+            die(f"{nid} {num} was not on the shortlist — pick from the page")
+        src = dest / "candidates" / nid / f"full{num}"
+        try:
+            src.write_bytes(fetch(c.get("full") or c["src"], 60))
+        except Exception as e:
+            die(f"could not download the full-size {nid} {num}: {e}")
+        w, _ = probe(src)
+        if not w:
+            die(f"{nid} {num}: the full-size download is not an image")
+        if w < MIN_SOURCE_WIDTH:
+            print(f"  warning: {nid} {num} is only {w}px wide")
         plan.append((src, by_id[nid], {"source": c["source"], "title": c["title"],
                                        "author": c["author"], "licence": c["licence"],
                                        "source_url": c["source_url"]}))
@@ -572,6 +673,8 @@ def main():
     ap.add_argument("--fetch", action="store_true", help="download candidates")
     ap.add_argument("--pick", default="", help="comma-separated note_id=number")
     ap.add_argument("--assign", default="", help="comma-separated file=note_id")
+    ap.add_argument("--shortlist", default="",
+                    help="note_id=n+n+n per word, comma-separated: keep only these")
     ap.add_argument("--check", action="store_true",
                     help="ask a vision model what is wrong with each image")
     ap.add_argument("--force", action="store_true", help="re-check already-checked images")
@@ -591,6 +694,9 @@ def main():
         return cmd_generate(deck, notes, manifest, dest, only, args.go)
     if args.fetch:
         return cmd_fetch(notes, dest, only, args.count)
+    if args.shortlist:
+        return cmd_shortlist(notes, dest, [p for p in (s.strip() for s in
+                                                       args.shortlist.split(",")) if p])
     if args.pick:
         return cmd_pick(deck, notes, manifest, dest,
                         [p for p in (s.strip() for s in args.pick.split(",")) if p], args.go)
