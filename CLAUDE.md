@@ -809,8 +809,10 @@ Decided so far:
   bare gloss. Claude looks through every candidate, narrows each word to three
   or four with `--shortlist`, and the teacher picks. Generate only what no
   photo covers. Stock photos are strongest for objects, food, places and
-  plain scenes; leave out any with legible text, and any that would cue
-  another card's word (a ball on grass is `piłka`, not `gol`).
+  plain scenes. Leave out any that would cue another card's word (a ball
+  on grass is `piłka`, not `gol`), and any whose lettering spoils the card
+  (see the lettering rule below) — but not photos merely because they
+  contain text.
 - **Every image is square.** `convert()` cuts the centre square and never
   letterboxes; the picker previews the same crop. Crop an off-centre
   subject by hand before `--assign`. 11 images from before this rule are
@@ -928,15 +930,27 @@ fumble. Describe a position ("above the bench, about to land") rather than a
 direction, and drop any detail the word does not need. Two generated attempts
 at *walking into an office* both walked out.
 
-**Ban words in a picture, not numerals.** Prompts say "no text or lettering"
-so that a card does not carry English words, leak its own answer, or show the
-garbled type these models produce. A digit does none of those: `14` is not an
-English word, cannot give away a Polish one, and short numerals come out
-right first time. Taken literally the ban produces a calendar with no dates,
-which reads as a notepad — that is what happened to `jutro`, and `miesiąc`
-has the same fault. So say **"no words, only the numbers"** whenever the
-object *is* its numbers: a calendar, a clock face, a house number, a shirt, a
-platform sign, a keypad.
+**Lettering is fine unless it spoils the card or looks broken.** Amended by
+the teacher on 2026-11-30, after months of treating any text as a fault. What
+is actually wrong with words in a picture is narrow: they **spell out the
+answer**, which means the Polish word in any form, they **name a different
+word**, or they are the **garbled
+pseudo-type** image models produce. Anything else is just the world. English
+is not a spoiler: a picture is on a front only on production and `form` cards,
+next to the English gloss that is printed there anyway (`LAYOUT`), so the
+"SHOPPING LIST" heading on the `lista` photo gives nothing away. A French
+canteen menu behind two colleagues spoils nothing about `kolega`, and that
+picture went in uncropped. Do not filter found photos for lettering, do not
+crop text out of a supplied picture unasked, and do not flag it.
+
+Generation prompts still say "no text or lettering", and for a different
+reason: generated type comes out garbled, which is one of the real faults.
+A digit is not garbled: `14` cannot give away a Polish word, and short
+numerals come out right first time. Taken literally, the prompt's ban
+produces a calendar with no dates, which reads as a notepad. That is what
+happened to `jutro`, and `miesiąc` has the same fault. So say **"no words,
+only the numbers"** whenever the object *is* its numbers: a calendar, a
+clock face, a house number, a shirt, a platform sign, a keypad.
 
 **A number card shows the digit, not that many things.** A picture of twelve
 tulips is useless unless the learner counts them, and counting is exactly
@@ -968,8 +982,11 @@ Two calibration lessons, both learned by getting 24 flags out of 43:
   "would a learner guess this word from the picture alone" flags every verb,
   because a bird in flight does also contain a bird.
 
-**The lettering question knows about numerals now.** It used to ask "is there
-any written text" flat, so every card whose whole point is a digit flagged —
+**The check asks whether text spoils the card, not whether there is text.**
+Since 2026-11-30 it flags only lettering that spells the Polish word, names a
+different word, or is garbled — the rule above. Before that it
+asked twice over the wrong question. First it asked "is there any written
+text" flat, so every card whose whole point is a digit flagged —
 the numbers batch produced 8 flags of which 7 read "the image contains the
 digit 8" or similar. That is how a person learns to ignore flags. When a
 note's `image_prompt` contains "only the numbers", the check now asks about

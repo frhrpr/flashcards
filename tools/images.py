@@ -227,10 +227,10 @@ CHECK_SCHEMA = {
     "properties": {
         "shows_word": {"type": "boolean"},
         "unambiguous": {"type": "boolean"},
-        "has_text": {"type": "boolean"},
+        "bad_text": {"type": "boolean"},
         "problem": {"type": "string"},
     },
-    "required": ["shows_word", "unambiguous", "has_text", "problem"],
+    "required": ["shows_word", "unambiguous", "bad_text", "problem"],
 }
 
 
@@ -251,10 +251,10 @@ def check_image(key, path, n):
                f"The picture illustrates the word on its own. The card's example "
                f"sentence appears separately as text and audio, so do NOT judge "
                f"the picture against it.\n\n")
-    # A card whose whole point is a numeral will always contain digits, and
-    # the rule is that words are banned, not numerals. Without this every
-    # number card flags and the flags stop meaning anything.
-    numerals_ok = "only the numbers" in (n.get("image_prompt") or "")
+    # Lettering is only a fault when it spoils the card (2026-11-30): it
+    # spells the Polish word, names a different word, or is garbled. English
+    # is fine: the picture is on a front only beside the English gloss. A French menu in the background is just the world, and
+    # flagging every sign is how a person learns to ignore flags.
     prompt = (
         f"This picture is the illustration on a vocabulary flashcard teaching an "
         f"adult beginner the Polish word \"{n['word']}\", meaning \"{n.get('gloss','')}\".\n"
@@ -271,11 +271,12 @@ def check_image(key, path, n):
         f"meaning to the word? Answer false only for that. A picture that is "
         f"merely insufficient on its own is fine, because the gloss and the "
         f"sentence are there too.\n"
-        + (f"- has_text: are there any WORDS, lettering or a watermark anywhere? "
-           f"Digits alone are expected on this card and are not text — answer "
-           f"false for a picture whose only marking is numerals.\n"
-           if numerals_ok else
-           f"- has_text: is there any written text, lettering or watermark anywhere?\n")
+        + f"- bad_text: is there lettering that (a) spells out the Polish word "
+          f"\"{n['word']}\" in any form, (b) names some "
+          f"other word for what is shown, or (c) is garbled, misspelled "
+          f"pseudo-text? Answer true only for those. Ordinary background text — "
+          f"signs, menus, labels in any language — and numerals are fine: "
+          f"answer false.\n"
         +
         f"- problem: if anything is wrong, say so in one short sentence"
         + (", including any way the picture contradicts the sentence"
@@ -303,8 +304,8 @@ def check_image(key, path, n):
         failures.append("does not clearly show the word")
     if not v.get("unambiguous"):
         failures.append("ambiguous — something else dominates")
-    if v.get("has_text"):
-        failures.append("contains text or lettering")
+    if v.get("bad_text"):
+        failures.append("lettering spells the Polish word, names another word, or is garbled")
     return {"verdict": "flag" if failures else "ok",
             "why": "; ".join(failures) or "",
             "problem": (v.get("problem") or "").strip(),
