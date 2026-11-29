@@ -16,12 +16,38 @@ sources sit outside the repo is a trap the first time a take needs re-cutting
 | `frank2.wav` | frank | all 39 | 3 | `--reps 3 --noise=-40dB` |
 | `alan0.mov` | alan | the first 10 of the reading order | 2 | `--reps 2 --speaker alan` |
 | `alan1.mov` | alan | all 39 | 2 | `--reps 2 --noise=-30dB --speaker alan` |
+| `teacher0.wav` | the teacher | the 8 words of the four new pairs | 3 | `--reps 3 --speaker teacher --subset bicz,koszy,basia,miecz,kosi,bic,basza,miec` |
 
 The `--subset` argument always comes from `ear/reading-order.txt`, which is
 the one fixed order every reader is given. `frank0` and `frank1` predate it
 and were read in SETS order instead, which is why their entries above name a
 different order — if either is ever re-cut, use the order it was actually
 read in, not the current sheet.
+
+## teacher0.wav (2026-11-29) — held, not live
+
+Recorded by the teacher while the volunteer take was still awaited, so that the
+four pairs added on 2026-11-22 had any audio at all. **The 23 clips are in
+`ear/held/`, not `ear/raw/`**, on purpose: the app switches a pair on as soon
+as it has audio, and the teacher did not want these pairs live on one voice
+with two or three takes a word. When the volunteer take arrives, split it,
+then move every `ear/held/<word>/` folder into `ear/raw/` and run
+`ear_build.py`. The pairs go live with two speakers.
+
+Edits made after the teacher listened, all in the held clips:
+
+- **Endings.** The default 0.2 s pad cut off the slow fade of a final *-ć*
+  and *-cz*. Bić ×3, the first bicz and mieć -023/-024 were re-cut with
+  `--pad 0.5` and the first 0.30 s taken off again, so they start as before
+  and end 0.3 s later. **Use `--pad 0.5` on the volunteer take** for the
+  same reason.
+- **Hum.** The first second of the file has a low hum, louder than the rest
+  of the room, and it joined the first `bicz` take. That clip starts at
+  0.40 s of its `--pad 0.5` cut, with a 10 ms fade-in.
+- **Removed.** `miec/teacher__20261129-145413-022`: the teacher rejected it.
+  Mieć has two takes.
+
+A re-cut of `teacher0.wav` loses all three edits.
 
 ## Removed and edited after audition
 
