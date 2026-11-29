@@ -1,0 +1,240 @@
+W sobotę wieczorem Piotr i Ola przychodzą do Svena i Ewy na kolację. Ewa chce zrobić rybę z ryżem, bo wie, że Ola bardzo lubi rybę. Rano pisze listę: ryba, ryż, cytryna, ogórki i ser.
+
+— Sven, możesz iść do sklepu? — pyta. — Ja muszę myć okna, bo są bardzo brudne.
+
+— Oczywiście — mówi Sven. — Gdzie jest lista?
+
+— Na stole. Telefon też jest na stole.
+
+Sven bierze parasol, bo pada deszcz, i idzie do sklepu. Ale w sklepie widzi, że nie ma listy. Lista leży w domu na stole, a telefon też, więc Sven nie może dzwonić do Ewy. Patrzy na ryby, na mięso i na ser. Co Ewa chce na kolację?
+
+Sven myśli i myśli, ale pamięta tylko, że na liście jest ser. Więc kupuje ser, a potem kiełbasę, musztardę, chleb i czekoladę, bo myśli, że to też dobra kolacja.
+
+W domu Ewa patrzy na zakupy i nic nie rozumie.
+
+— Sven, gdzie jest ryba? I gdzie jest ryż?
+
+— Ryba? — pyta Sven. — Ryba jest na liście?
+
+— Tak! Ryba, ryż, cytryna, ogórki i ser. A ty masz tylko ser!
+
+Ewa jest zła, bo jest już późno i sklep jest daleko. Sven siada i nic nie mówi.
+
+Wieczorem przychodzą Piotr i Ola. Ola ma duże ciasto, a Piotr kwiaty dla Ewy.
+
+— Ewa, przepraszam — mówi Ola — ale teraz nie jem ryby. Wiem, że robisz rybę, ale nie mogę.
+
+— Dlaczego? — pyta Ewa.
+
+— Bo Ola ogląda w telewizji ryby, które pływają w morzu — mówi Piotr. — I teraz myśli, że ryby są smutne, kiedy je jemy.
+
+Ewa patrzy na Svena, a Sven na Ewę. Potem Ewa się śmieje.
+
+— Ola, a kiełbasę jesz? — pyta Sven.
+
+— Kiełbasę? Oczywiście! Kiełbasa nie jest smutna.
+
+— Ja też bardzo lubię kiełbasę — mówi Piotr.
+
+Więc jedzą chleb z serem i kiełbasę z musztardą, a potem ciasto z czekoladą. Teraz są szczęśliwi, a najbardziej Sven.
+
+— Widzisz, Ewa? — mówi. — Lista nie jest ważna!
+
+— Dobrze — mówi Ewa. — Ale teraz ty zawsze piszesz listę, a ja chodzę do sklepu.
+
+Ewa / lubić / ryba / z / ryż → Ewa lubi rybę z ryżem.
+ja / pisać / książka → (…)
+wy / mieć / brat? → (…)
+my / patrzeć / na / Ola → (…)
+Ewa / gotować / zupa / z / ryba → (…)
+Sven / czekać / na / Adam → (…)
+oni / robić / obiad / z / babcia → (…)
+ja / chcieć / chleb / z / masło → (…)
+ty / znać / Marcin? → (…)
+ty / pić / woda → (…)
+babcia / słyszeć / kot → (…)
+my / grać / z / sąsiad → (…)
+Piotr i Ola / widzieć / Burek → (…)
+
+--- pytania ---
+
+Dlaczego Ewa chce zrobić rybę? | *bo Ola bardzo lubi rybę | bo Sven kupuje rybę | bo ryba jest na stole
+Dlaczego Ewa nie idzie do sklepu? | *bo musi myć okna | bo pada deszcz | bo pisze listę
+Dlaczego Sven nie dzwoni do Ewy ze sklepu? | *bo telefon jest w domu | bo Ewa myje okna | bo sklep jest daleko
+Co Sven pamięta z listy? | *ser | rybę | ryż
+Dlaczego Ewa jest zła? | *bo Sven nie kupuje ryby | bo Sven kupuje czekoladę | bo Piotr i Ola przychodzą późno
+Dlaczego Ola nie je ryby? | *bo myśli, że ryby są smutne | bo nie lubi ryby | bo Piotr nie je ryby
+Dlaczego Sven jest bardzo szczęśliwy? | *bo Ola nie je ryby | bo Ewa idzie do sklepu | bo Piotr ma kwiaty
+Kto teraz zawsze pisze listę? | *Sven | Ewa | Ola
+
+--- lemmas ---
+W = w
+sobotę = sobota
+wieczorem = wieczór
+Piotr = -
+i = i
+Ola = -
+przychodzą = przychodzić
+do = do
+Svena = -
+Ewy = -
+na = na
+kolację = kolacja
+Ewa = -
+chce = chcieć
+zrobić = robić
+rybę = ryba
+z = z
+ryżem = ryż
+bo = bo
+wie = wiedzieć
+że = że
+bardzo = bardzo
+lubi = lubić
+Rano = rano
+pisze = pisać
+listę = lista ?
+ryba = ryba
+ryż = ryż
+cytryna = cytryna
+ogórki = ogórek
+ser = ser
+Sven = -
+możesz = móc
+iść = iść
+sklepu = sklep
+pyta = pytać
+Ja = ja
+muszę = musieć
+myć = myć
+okna = okno
+są = być
+brudne = brudny
+Oczywiście = oczywiście
+mówi = mówić
+Gdzie = gdzie
+jest = być
+lista = lista ?
+stole = stół
+Telefon = telefon
+też = też
+bierze = brać
+parasol = parasol
+pada = padać
+deszcz = deszcz
+idzie = iść
+Ale = ale
+sklepie = sklep
+widzi = widzieć
+nie = nie
+ma = mieć
+listy = lista ?
+leży = leżeć
+domu = dom
+a = a
+więc = więc
+może = móc
+dzwonić = dzwonić
+Patrzy = patrzeć
+ryby = ryba
+mięso = mięso
+Co = co
+myśli = myśleć
+pamięta = pamiętać
+tylko = tylko
+liście = lista ?
+kupuje = kupować
+potem = potem
+kiełbasę = kiełbasa
+musztardę = musztarda
+chleb = chleb
+czekoladę = czekolada
+to = to
+dobra = dobry
+kolacja = kolacja
+zakupy = zakupy
+nic = nic
+rozumie = rozumieć
+Tak = tak
+ty = ty
+masz = mieć
+zła = zły
+już = już
+późno = późno
+sklep = sklep
+daleko = daleko
+siada = siadać
+duże = duży
+ciasto = ciasto
+kwiaty = kwiat
+dla = dla
+przepraszam = przepraszam
+teraz = teraz
+jem = jeść
+Wiem = wiedzieć
+robisz = robić
+mogę = móc
+Dlaczego = dlaczego
+ogląda = oglądać
+telewizji = telewizja ?
+które = który
+pływają = pływać
+morzu = morze
+smutne = smutny
+kiedy = kiedy
+je = jeść
+jemy = jeść
+Ewę = -
+się = się
+śmieje = śmiać się
+jesz = jeść
+Kiełbasa = kiełbasa
+smutna = smutny
+lubię = lubić
+jedzą = jeść
+serem = ser
+musztardą = musztarda
+czekoladą = czekolada
+szczęśliwi = szczęśliwy
+najbardziej = bardzo
+Widzisz = widzieć
+ważna = ważny
+Dobrze = dobrze
+zawsze = zawsze
+piszesz = pisać
+chodzę = chodzić
+lubić = lubić
+pisać = pisać
+książka = książka
+wy = wy
+mieć = mieć
+brat = brat
+my = my
+patrzeć = patrzeć
+gotować = gotować
+zupa = zupa
+czekać = czekać
+Adam = -
+oni = oni
+robić = robić
+obiad = obiad
+babcia = babcia
+chcieć = chcieć
+masło = masło
+znać = znać
+Marcin = -
+pić = pić
+woda = woda
+słyszeć = słyszeć
+kot = kot
+grać = grać
+sąsiad = sąsiad
+widzieć = widzieć
+Burek = -
+pytania = pytanie
+musi = musieć
+dzwoni = dzwonić
+ze = z
+myje = myć
+szczęśliwy = szczęśliwy
+Kto = kto

@@ -69,6 +69,7 @@ FUNCTION_GLOSS = {
     # never on the sheet
     "koncert": "concert", "mecz": "match, game (football)", "pizza": "pizza",
     "gol": "goal (football)", "fantastyczny": "fantastic",
+    "lista": "list", "telewizja": "television",
 }
 
 
