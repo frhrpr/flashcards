@@ -13,3 +13,4 @@ nad-jeziorem
 dwa-bilety
 mecz
 lista
+sasiad

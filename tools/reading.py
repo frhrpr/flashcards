@@ -70,6 +70,7 @@ FUNCTION_GLOSS = {
     "koncert": "concert", "mecz": "match, game (football)", "pizza": "pizza",
     "gol": "goal (football)", "fantastyczny": "fantastic",
     "lista": "list", "telewizja": "television",
+    "gitara": "guitar", "muzyka": "music",
 }
 
 

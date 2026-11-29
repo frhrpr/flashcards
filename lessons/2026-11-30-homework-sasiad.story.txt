@@ -1,0 +1,231 @@
+Od piątku nad Svenem i Ewą mieszka nowy sąsiad. Jest młody i wysoki, i ma gitarę.
+
+W piątek wieczorem Sven i Ewa chcą spać, ale nie mogą, bo sąsiad gra na gitarze i głośno śpiewa.
+
+— Co to jest? — pyta Ewa. — Jest już bardzo późno!
+
+— To jest muzyka — mówi Sven. — Nowy sąsiad gra.
+
+W sobotę rano Sven widzi sąsiada na ulicy. Sąsiad niesie gitarę i mówi „dzień dobry”, ale Sven tylko patrzy, bo jest bardzo zmęczony.
+
+Wieczorem sąsiad znowu gra i śpiewa, i znowu bardzo głośno. Ewa jest zła, bo jest zmęczona i chce spać.
+
+— Sven, musisz iść do sąsiada! — mówi.
+
+Sven nie chce, bo nie lubi problemów. Ale Ewa patrzy na Svena i nic nie mówi, więc Sven bierze klucz i idzie.
+
+Sven dzwoni do drzwi i sąsiad otwiera. Ma gitarę w ręce i jest bardzo szczęśliwy.
+
+— Dzień dobry! Jestem Kuba! — mówi. — Pan jest sąsiad, tak? Proszę, proszę!
+
+Mieszkanie Kuby jest małe, ale ładne. W pokoju jest stół, dwa krzesła i dużo gitar.
+
+Sven chce mówić o muzyce, ale Kuba mówi i mówi. Robi kawę z mlekiem, daje Svenowi ciasto i pyta, czy Sven lubi muzykę. Sven nie wie, co mówić, więc mówi, że tak.
+
+— Ja też! — mówi Kuba. — Gram codziennie, rano i wieczorem!
+
+Potem Kuba gra na gitarze i śpiewa. Sven siedzi, pije kawę i je ciasto. Kuba śpiewa ładnie, ale bardzo głośno.
+
+Kiedy Sven wraca do domu, jest już noc. Ewa nie śpi, bo czeka na Svena.
+
+— I co? Co mówi sąsiad? — pyta.
+
+— Ma na imię Kuba — mówi Sven. — Robi bardzo dobrą kawę i ładnie śpiewa.
+
+— A muzyka? Mówisz o muzyce?
+
+— Nie — mówi Sven. — Ale w niedzielę Kuba gra koncert w parku, a ja mam dwa bilety!
+
+Ewa patrzy na Svena i nic nie mówi. Potem zamyka okno i idzie spać. A nad nimi Kuba znowu gra i śpiewa.
+
+ja / czekać / na / Ewa → Czekam na Ewę.
+wy / lubić / Ola? → (…)
+ja / myć / samochód → (…)
+ty / oglądać / film / z / Adam → (…)
+oni / siedzieć / z / dziadek → (…)
+my / chcieć / ciasto / z / czekolada → (…)
+ty / słyszeć / ptak? → (…)
+my / mieć / kot / i / ryba → (…)
+Sven / kupować / chleb / i / masło → (…)
+oni / pamiętać / babcia → (…)
+ja / robić / kolacja / z / Ola → (…)
+wy / pić / herbata / z / cytryna → (…)
+ja / śpiewać / z / siostra → (…)
+
+--- pytania ---
+
+Dlaczego Sven i Ewa nie mogą spać? | *bo sąsiad gra i śpiewa | bo Ewa jest zła | bo Sven pije kawę
+Dlaczego Ewa jest zła? | *bo jest zmęczona i chce spać | bo Sven nie lubi problemów | bo Kuba gra w parku
+Dlaczego Sven nie chce iść do sąsiada? | *bo nie lubi problemów | bo jest już noc | bo nie lubi muzyki
+Dlaczego Sven idzie do sąsiada? | *bo Ewa patrzy na Svena | bo chce pić kawę | bo lubi muzykę
+Co robi Kuba, kiedy Sven przychodzi? | *robi kawę i daje Svenowi ciasto | gra koncert w parku | zamyka okno
+Dlaczego Sven nie mówi o muzyce? | *bo Kuba mówi i mówi | bo Ewa czeka | bo Kuba śpiewa ładnie
+Dlaczego Ewa nie śpi, kiedy Sven wraca? | *bo czeka na Svena | bo pije kawę | bo jest w parku
+Co Sven ma teraz? | *dwa bilety na koncert | gitarę | ciasto
+
+--- lemmas ---
+Od = od
+piątku = piątek
+nad = nad
+Svenem = -
+i = i
+Ewą = -
+mieszka = mieszkać
+nowy = nowy
+sąsiad = sąsiad
+Jest = być
+młody = młody
+wysoki = wysoki
+ma = mieć
+gitarę = gitara ?
+W = w
+piątek = piątek
+wieczorem = wieczór
+Sven = -
+Ewa = -
+chcą = chcieć
+spać = spać
+ale = ale
+nie = nie
+mogą = móc
+bo = bo
+gra = grać
+na = na
+gitarze = gitara ?
+głośno = głośno
+śpiewa = śpiewać
+Co = co
+to = to
+pyta = pytać
+już = już
+bardzo = bardzo
+późno = późno
+muzyka = muzyka ?
+mówi = mówić
+sobotę = sobota
+rano = rano
+widzi = widzieć
+sąsiada = sąsiad
+ulicy = ulica
+niesie = nieść
+dzień = dzień
+dobry = dobry
+tylko = tylko
+patrzy = patrzeć
+zmęczony = zmęczony
+znowu = znowu
+zła = zły
+zmęczona = zmęczony
+chce = chcieć
+musisz = musieć
+iść = iść
+do = do
+lubi = lubić
+problemów = problem
+Svena = -
+nic = nic
+więc = więc
+bierze = brać
+klucz = klucz
+idzie = iść
+dzwoni = dzwonić
+drzwi = drzwi
+otwiera = otwierać
+ręce = ręka
+szczęśliwy = szczęśliwy
+Jestem = być
+Kuba = -
+Pan = pan
+tak = tak
+Proszę = proszę
+Mieszkanie = mieszkanie
+Kuby = -
+małe = mały
+ładne = ładny
+pokoju = pokój
+stół = stół
+dwa = dwa
+krzesła = krzesło
+dużo = dużo
+gitar = gitara ?
+mówić = mówić
+o = o
+muzyce = muzyka ?
+Robi = robić
+kawę = kawa
+z = z
+mlekiem = mleko
+daje = dawać
+Svenowi = -
+ciasto = ciasto
+czy = czy
+muzykę = muzyka ?
+wie = wiedzieć
+że = że
+Ja = ja
+też = też
+Gram = grać
+codziennie = codziennie
+Potem = potem
+siedzi = siedzieć
+pije = pić
+je = jeść
+ładnie = ładny
+Kiedy = kiedy
+wraca = wracać
+domu = dom
+noc = noc
+śpi = spać
+czeka = czekać
+imię = imię
+dobrą = dobry
+A = a
+Mówisz = mówić
+niedzielę = niedziela
+koncert = koncert
+parku = park
+mam = mieć
+bilety = bilet
+zamyka = zamknąć
+okno = okno
+nimi = oni
+czekać = czekać
+Czekam = czekać
+Ewę = -
+wy = wy
+lubić = lubić
+Ola = -
+myć = myć
+samochód = samochód
+ty = ty
+oglądać = oglądać
+film = film
+Adam = -
+oni = oni
+siedzieć = siedzieć
+dziadek = dziadek
+my = my
+chcieć = chcieć
+czekolada = czekolada
+słyszeć = słyszeć
+ptak = ptak
+mieć = mieć
+kot = kot
+ryba = ryba
+kupować = kupować
+chleb = chleb
+masło = masło
+pamiętać = pamiętać
+babcia = babcia
+robić = robić
+kolacja = kolacja
+pić = pić
+herbata = herbata
+cytryna = cytryna
+śpiewać = śpiewać
+siostra = siostra
+pytania = pytanie
+Dlaczego = dlaczego
+muzyki = muzyka ?
+przychodzi = przychodzić
+teraz = teraz

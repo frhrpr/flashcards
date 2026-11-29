@@ -2,6 +2,93 @@
   "schema": 1,
   "episodes": [
     {
+      "id": "07-jezioro",
+      "title": "Jezioro",
+      "date": "2026-11-30",
+      "audio": "listen/07-jezioro.mp3",
+      "seconds": 62,
+      "text": [
+        "W sobotę jest ciepło i jest słońce. Marek i Ania chcą jechać rowerem nad jezioro. Ania bierze chleb, ser i wodę, a Marek bierze piłkę i książkę. Kot nie jedzie, bo nie lubi rowerów. Śpi w domu na łóżku.",
+        "Nad jeziorem jest dużo ludzi i dzieci. Ania idzie do wody i długo pływa. Marek nie pływa, bo myśli, że woda jest bardzo zimna. Więc siedzi na ławce i czyta książkę, a potem gra z dziećmi w piłkę.",
+        "Kiedy Ania wraca, są głodni, więc jedzą chleb z serem. Ptaki też są głodne i patrzą na ser, ale Ania mówi, że ser jest dla kota.",
+        "Wieczorem Marek i Ania wracają do domu. Są zmęczeni, ale szczęśliwi. Kot nie śpi, ale czeka w kuchni, bo jest bardzo głodny. Dostaje ser i jest bardzo szczęśliwy."
+      ],
+      "questions": [
+        {
+          "q": "Dlaczego Marek i Ania jadą nad jezioro?",
+          "options": [
+            "bo jest ciepło i jest słońce",
+            "bo kot lubi jezioro",
+            "bo są zmęczeni"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co bierze Ania?",
+          "options": [
+            "chleb, ser i wodę",
+            "piłkę i książkę",
+            "rower"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Dlaczego kot nie jedzie nad jezioro?",
+          "options": [
+            "bo nie lubi rowerów",
+            "bo jest głodny",
+            "bo jest zmęczony"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kto pływa w jeziorze?",
+          "options": [
+            "Ania",
+            "Marek",
+            "kot"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Dlaczego Marek nie pływa?",
+          "options": [
+            "bo myśli, że woda jest zimna",
+            "bo czyta książkę",
+            "bo gra w piłkę"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co Marek robi nad jeziorem?",
+          "options": [
+            "czyta i gra w piłkę",
+            "pływa",
+            "śpi"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Na co patrzą ptaki?",
+          "options": [
+            "na ser",
+            "na chleb",
+            "na wodę"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Dlaczego kot czeka w kuchni?",
+          "options": [
+            "bo jest głodny",
+            "bo nie lubi rowerów",
+            "bo jest szczęśliwy"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
       "id": "06-parasol",
       "title": "Parasol",
       "date": "2026-11-23",

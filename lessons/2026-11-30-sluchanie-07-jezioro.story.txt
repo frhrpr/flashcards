@@ -1,0 +1,104 @@
+W sobotę jest ciepło i jest słońce. Marek i Ania chcą jechać rowerem nad jezioro. Ania bierze chleb, ser i wodę, a Marek bierze piłkę i książkę. Kot nie jedzie, bo nie lubi rowerów. Śpi w domu na łóżku.
+
+Nad jeziorem jest dużo ludzi i dzieci. Ania idzie do wody i długo pływa. Marek nie pływa, bo myśli, że woda jest bardzo zimna. Więc siedzi na ławce i czyta książkę, a potem gra z dziećmi w piłkę.
+
+Kiedy Ania wraca, są głodni, więc jedzą chleb z serem. Ptaki też są głodne i patrzą na ser, ale Ania mówi, że ser jest dla kota.
+
+Wieczorem Marek i Ania wracają do domu. Są zmęczeni, ale szczęśliwi. Kot nie śpi, ale czeka w kuchni, bo jest bardzo głodny. Dostaje ser i jest bardzo szczęśliwy.
+
+--- pytania ---
+
+Dlaczego Marek i Ania jadą nad jezioro? | *bo jest ciepło i jest słońce | bo kot lubi jezioro | bo są zmęczeni
+Co bierze Ania? | *chleb, ser i wodę | piłkę i książkę | rower
+Dlaczego kot nie jedzie nad jezioro? | *bo nie lubi rowerów | bo jest głodny | bo jest zmęczony
+Kto pływa w jeziorze? | *Ania | Marek | kot
+Dlaczego Marek nie pływa? | *bo myśli, że woda jest zimna | bo czyta książkę | bo gra w piłkę
+Co Marek robi nad jeziorem? | *czyta i gra w piłkę | pływa | śpi
+Na co patrzą ptaki? | *na ser | na chleb | na wodę
+Dlaczego kot czeka w kuchni? | *bo jest głodny | bo nie lubi rowerów | bo jest szczęśliwy
+
+--- lemmas ---
+W = w
+sobotę = sobota
+jest = być
+ciepło = ciepły
+i = i
+słońce = słońce
+więc = więc
+Marek = -
+Ania = -
+chcą = chcieć
+jechać = jechać
+rowerem = rower
+nad = nad
+jezioro = jezioro
+bierze = brać
+chleb = chleb
+ser = ser
+wodę = woda
+a = a
+piłkę = piłka
+książkę = książka
+Kot = kot
+nie = nie
+jedzie = jechać
+bo = bo
+lubi = lubić
+rowerów = rower
+Śpi = spać
+domu = dom
+na = na
+łóżku = łóżko
+jeziorem = jezioro
+dużo = dużo
+ludzi = ludzie
+dzieci = dziecko
+idzie = iść
+do = do
+wody = woda
+długo = długi
+pływa = pływać
+myśli = myśleć
+że = że
+woda = woda
+bardzo = bardzo
+zimna = zimny
+siedzi = siedzieć
+ławce = ławka
+czyta = czytać
+potem = potem
+gra = grać
+z = z
+dziećmi = dziecko
+Kiedy = kiedy
+wraca = wracać
+są = być
+głodni = głodny
+jedzą = jeść
+serem = ser
+Ptaki = ptak
+też = też
+głodne = głodny
+patrzą = patrzeć
+ale = ale
+mówi = mówić
+dla = dla
+kota = kot
+Wieczorem = wieczór
+wracają = wracać
+zmęczeni = zmęczony
+szczęśliwi = szczęśliwy
+czeka = czekać
+kuchni = kuchnia
+głodny = głodny
+Dostaje = dostać
+szczęśliwy = szczęśliwy
+pytania = pytanie
+Dlaczego = dlaczego
+jadą = jechać
+Co = co
+rower = rower
+zmęczony = zmęczony
+Kto = kto
+jeziorze = jezioro
+robi = robić
