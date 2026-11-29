@@ -802,6 +802,19 @@ Decided so far:
   billing enabled on the Gemini key (the free tier reports `limit: 0` for
   every image model — it has never been free). Flash not pro: these render
   at 800px on a phone.
+- **Search before generating** (since 2026-11-30, asked by the teacher).
+  `images.py --fetch` searches Unsplash, Pixabay, Openverse and Wikipedia
+  (keys in `.env`; Pexels was not issuing keys). A note's `image_query`
+  is the search term; a scene ("friends watching football on tv") beats the
+  bare gloss. Claude looks through every candidate, narrows each word to three
+  or four with `--shortlist`, and the teacher picks. Generate only what no
+  photo covers. Stock photos are strongest for objects, food, places and
+  plain scenes; leave out any with legible text, and any that would cue
+  another card's word (a ball on grass is `piłka`, not `gol`).
+- **Every image is square.** `convert()` cuts the centre square and never
+  letterboxes; the picker previews the same crop. Crop an off-centre
+  subject by hand before `--assign`. 11 images from before this rule are
+  not square and were left alone.
 
 **`validate.py` prints the queue of words wanted but not carded**, split into
 those already used in a sentence — he is reading them now, so they come first

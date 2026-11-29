@@ -83,13 +83,19 @@ def probe(path):
 
 
 def convert(src, dest, width=MAX_WIDTH):
-    """Whatever came off the web -> a consistent, small, metadata-free WebP."""
+    """Whatever came off the web -> a consistent, small, metadata-free WebP.
+
+    Always square: the centre square is cut out, never letterboxed. Every
+    generated image is square, and a mixed deck looked bad (asked 2026-11-30).
+    Thumbnails are cut the same way, so the picker shows exactly what will be
+    kept. A picture whose subject is off-centre wants cropping by hand first
+    (--assign from the inbox)."""
     w, h = probe(src)
     if not w:
         raise RuntimeError("not a readable image (ffprobe found no video stream)")
     r = subprocess.run(
         ["ffmpeg", "-v", "error", "-y", "-i", str(src),
-         "-vf", f"scale='min({width},iw)':-2",
+         "-vf", f"crop='min(iw,ih)':'min(iw,ih)',scale='min({width},iw)':-2",
          "-c:v", "libwebp", "-quality", str(QUALITY), "-compression_level", "5",
          "-map_metadata", "-1", "-frames:v", "1", "-f", "image2", str(dest)],
         capture_output=True, text=True)
@@ -146,7 +152,8 @@ def unsplash(q, want):
     except Exception as e:
         print(f"      unsplash failed: {e}")
         return []
-    return [{"src": r["urls"]["small"], "full": r["urls"]["regular"], "source": "unsplash",
+    return [{"src": r["urls"]["small"], "full": r["urls"]["raw"] + "&w=1600&fm=jpg&q=85",
+             "source": "unsplash",
              "title": r.get("alt_description") or r.get("description") or "",
              "author": (r.get("user") or {}).get("name") or "unknown",
              "licence": "Unsplash License",
@@ -389,7 +396,10 @@ def cmd_generate(deck, notes, manifest, dest, only, go):
 
 def cmd_fetch(notes, dest, only, count):
     cand_root = dest / "candidates"
-    index = {}
+    idx_path = cand_root / "index.json"
+    # Merge, so re-searching one word keeps every other word's shortlist.
+    index = (json.loads(idx_path.read_text(encoding="utf-8"))
+             if idx_path.exists() else {})
     targets = [n for n in notes if "image" not in n and (not only or n["id"] in only)]
     if not targets:
         print("every note already has an image")
@@ -487,7 +497,7 @@ h2{{font-size:1.5rem;font-weight:300;margin:0 0 .3rem}}
 .sent em{{display:block;font-style:normal;font-size:.82rem;color:var(--dim)}}
 .row{{display:flex;gap:.7rem;overflow-x:auto;padding-bottom:.3rem}}
 figure{{margin:0;flex:0 0 12rem}}
-figure img{{width:12rem;height:9rem;object-fit:contain;background:var(--mount);
+figure img{{width:12rem;height:12rem;object-fit:cover;background:var(--mount);
 border:1px solid var(--line)}}
 figcaption{{font-family:ui-monospace,monospace;font-size:.6rem;color:var(--dim);
 margin-top:.25rem;line-height:1.4}}
