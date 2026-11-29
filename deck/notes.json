@@ -14450,6 +14450,918 @@
         "listening"
       ],
       "reviewed": true
+    },
+    {
+      "id": "koncert",
+      "word": "koncert",
+      "gloss": "concert",
+      "pos": "noun",
+      "ipa": "ˈkɔnt͡sɛrt",
+      "note": null,
+      "image": "media/img/koncert.webp",
+      "image_alt": "a crowd at a concert in front of a lit stage",
+      "image_basis": "sentence",
+      "image_prompt": "A crowd of people at an evening concert, seen from behind, a brightly lit stage with a band in the distance. No text or lettering. Square image.",
+      "audio": "media/audio/koncert.mp3",
+      "sentence": {
+        "pl": "W sobotę idziemy na koncert.",
+        "en": "On Saturday we are going to a concert.",
+        "gap": "W sobotę idziemy na ___.",
+        "answer": "koncert",
+        "answer_lemma": "koncert",
+        "audio": "media/audio/koncert__sentence.mp3",
+        "lemmas": [
+          "w",
+          "sobota",
+          "iść",
+          "na",
+          "koncert"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "concert crowd stage lights",
+      "priority": true
+    },
+    {
+      "id": "mecz",
+      "word": "mecz",
+      "gloss": "match (sport)",
+      "pos": "noun",
+      "ipa": "mɛt͡ʂ",
+      "note": null,
+      "image": "media/img/mecz.webp",
+      "image_alt": "football players on the pitch in a full stadium",
+      "image_basis": "sentence",
+      "image_prompt": "Football players on the pitch during a match in a full stadium, floodlights on. No text or lettering. Square image.",
+      "audio": "media/audio/mecz.mp3",
+      "sentence": {
+        "pl": "Dzisiaj Polska gra mecz.",
+        "en": "Poland is playing a match today.",
+        "gap": "Dzisiaj Polska gra ___.",
+        "answer": "mecz",
+        "answer_lemma": "mecz",
+        "audio": "media/audio/mecz__sentence.mp3",
+        "lemmas": [
+          "dzisiaj",
+          "Polska",
+          "grać",
+          "mecz"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "football match stadium players",
+      "priority": true
+    },
+    {
+      "id": "pizza",
+      "word": "pizza",
+      "gloss": "pizza",
+      "pos": "noun",
+      "ipa": "ˈpit͡sa",
+      "note": null,
+      "image": "media/img/pizza.webp",
+      "image_alt": "a pizza on a wooden table",
+      "image_basis": "word",
+      "image_prompt": "A whole pizza on a wooden table. No text or lettering. Square image.",
+      "audio": "media/audio/pizza.mp3",
+      "sentence": {
+        "pl": "Na kolację jemy pizzę.",
+        "en": "We are having pizza for dinner.",
+        "gap": "Na kolację jemy ___.",
+        "answer": "pizzę",
+        "answer_lemma": "pizza",
+        "audio": "media/audio/pizza__sentence.mp3",
+        "lemmas": [
+          "na",
+          "kolacja",
+          "jeść",
+          "pizza"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "pizza on table",
+      "priority": true
+    },
+    {
+      "id": "gol",
+      "word": "gol",
+      "gloss": "goal (football)",
+      "pos": "noun",
+      "ipa": "ɡɔl",
+      "note": null,
+      "image": "media/img/gol.webp",
+      "image_alt": "a football in the back of the net",
+      "image_basis": "word",
+      "image_prompt": "A football hitting the back of the goal net. No text or lettering. Square image.",
+      "audio": "media/audio/gol.mp3",
+      "sentence": {
+        "pl": "Ludzie krzyczą: gol!",
+        "en": "People are shouting: goal!",
+        "gap": "Ludzie krzyczą: ___!",
+        "answer": "gol",
+        "answer_lemma": "gol",
+        "audio": "media/audio/gol__sentence.mp3",
+        "lemmas": [
+          "ludzie",
+          "krzyczeć",
+          "gol"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "soccer ball in goal net",
+      "priority": true
+    },
+    {
+      "id": "fantastyczny",
+      "word": "fantastyczny",
+      "gloss": "fantastic",
+      "pos": "adjective",
+      "ipa": "fantaˈstɨt͡ʂnɨ",
+      "note": null,
+      "image": "media/img/fantastyczny.webp",
+      "image_alt": "a woman on a mountain top with her arms raised",
+      "image_basis": "sentence",
+      "image_prompt": "A woman standing on a mountain top with her arms raised in joy, sunny sky. No text or lettering. Square image.",
+      "audio": "media/audio/fantastyczny.mp3",
+      "sentence": {
+        "pl": "To jest fantastyczny dzień!",
+        "en": "This is a fantastic day!",
+        "gap": "To jest ___ dzień!",
+        "answer": "fantastyczny",
+        "answer_lemma": "fantastyczny",
+        "audio": "media/audio/fantastyczny__sentence.mp3",
+        "lemmas": [
+          "to",
+          "być",
+          "fantastyczny",
+          "dzień"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "happy woman arms raised mountain top",
+      "priority": true
+    },
+    {
+      "id": "lista",
+      "word": "lista",
+      "gloss": "list",
+      "pos": "noun",
+      "ipa": "ˈlista",
+      "note": "a list of things to buy or do, not a letter you post",
+      "image": "media/img/lista.webp",
+      "image_alt": "a hand writing a shopping list on a notepad",
+      "image_basis": "sentence",
+      "image_prompt": "A hand writing a short shopping list on a notepad on a kitchen table, the handwriting indistinct. No text or lettering. Square image.",
+      "audio": "media/audio/lista.mp3",
+      "sentence": {
+        "pl": "Piszę listę zakupów.",
+        "en": "I am writing a shopping list.",
+        "gap": "Piszę ___ zakupów.",
+        "answer": "listę",
+        "answer_lemma": "lista",
+        "audio": "media/audio/lista__sentence.mp3",
+        "lemmas": [
+          "pisać",
+          "lista",
+          "zakupy"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "writing shopping list notepad",
+      "priority": true
+    },
+    {
+      "id": "telewizja",
+      "word": "telewizja",
+      "gloss": "television (what is on TV)",
+      "pos": "noun",
+      "ipa": "tɛlɛˈvizja",
+      "note": null,
+      "image": "media/img/telewizja.webp",
+      "image_alt": "a hand pointing a remote control at a TV",
+      "image_basis": "sentence",
+      "image_prompt": "A hand pointing a remote control at a television, the screen glowing. No text or lettering. Square image.",
+      "audio": "media/audio/telewizja.mp3",
+      "sentence": {
+        "pl": "Co jest dzisiaj w telewizji?",
+        "en": "What is on TV today?",
+        "gap": "Co jest dzisiaj w ___?",
+        "answer": "telewizji",
+        "answer_lemma": "telewizja",
+        "audio": "media/audio/telewizja__sentence.mp3",
+        "lemmas": [
+          "co",
+          "być",
+          "dzisiaj",
+          "w",
+          "telewizja"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "hand holding tv remote control",
+      "priority": true
+    },
+    {
+      "id": "gitara",
+      "word": "gitara",
+      "gloss": "guitar",
+      "pos": "noun",
+      "ipa": "ɡʲiˈtara",
+      "note": null,
+      "image": "media/img/gitara.webp",
+      "image_alt": "a young man playing an acoustic guitar",
+      "image_basis": "sentence",
+      "image_prompt": "A young man sitting on a sofa playing an acoustic guitar. No text or lettering. Square image.",
+      "audio": "media/audio/gitara.mp3",
+      "sentence": {
+        "pl": "Mój brat gra na gitarze.",
+        "en": "My brother plays the guitar.",
+        "gap": "Mój brat gra na ___.",
+        "answer": "gitarze",
+        "answer_lemma": "gitara",
+        "audio": "media/audio/gitara__sentence.mp3",
+        "lemmas": [
+          "mój",
+          "brat",
+          "grać",
+          "na",
+          "gitara"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man playing acoustic guitar",
+      "priority": true
+    },
+    {
+      "id": "muzyka",
+      "word": "muzyka",
+      "gloss": "music",
+      "pos": "noun",
+      "ipa": "muˈzɨka",
+      "note": null,
+      "image": "media/img/muzyka.webp",
+      "image_alt": "a painted guitarist on a glowing stage, rising out of a young man's head",
+      "image_basis": "word",
+      "image_prompt": "A woman wearing headphones, eyes closed, smiling, enjoying music. No text or lettering. Square image.",
+      "audio": "media/audio/muzyka.mp3",
+      "sentence": {
+        "pl": "Lubię muzykę.",
+        "en": "I like music.",
+        "gap": "Lubię ___.",
+        "answer": "muzykę",
+        "answer_lemma": "muzyka",
+        "audio": "media/audio/muzyka__sentence.mp3",
+        "lemmas": [
+          "lubić",
+          "muzyka"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "woman listening to music headphones",
+      "priority": true
+    },
+    {
+      "id": "sluchac",
+      "word": "słuchać",
+      "gloss": "to listen (to)",
+      "pos": "verb",
+      "ipa": "ˈswuxat͡ɕ",
+      "note": null,
+      "image": "media/img/sluchac.webp",
+      "image_alt": "a bronze statue of a man in a chair listening to an old radio",
+      "image_basis": "sentence",
+      "image_prompt": "An old man sitting in an armchair, leaning towards an old radio, listening. No text or lettering. Square image.",
+      "audio": "media/audio/sluchac.mp3",
+      "sentence": {
+        "pl": "Dziadek słucha radia.",
+        "en": "Grandpa is listening to the radio.",
+        "gap": "Dziadek ___ radia.",
+        "answer": "słucha",
+        "answer_lemma": "słuchać",
+        "audio": "media/audio/sluchac__sentence.mp3",
+        "lemmas": [
+          "dziadek",
+          "słuchać",
+          "radio"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man listening to vintage radio",
+      "priority": true
+    },
+    {
+      "id": "tanczyc",
+      "word": "tańczyć",
+      "gloss": "to dance",
+      "pos": "verb",
+      "ipa": "ˈtaɲt͡ʂɨt͡ɕ",
+      "note": null,
+      "image": "media/img/tanczyc.webp",
+      "image_alt": "a couple dancing in a kitchen doorway",
+      "image_basis": "sentence",
+      "image_prompt": "A man and a woman dancing together in their kitchen, laughing. No text or lettering. Square image.",
+      "audio": "media/audio/tanczyc.mp3",
+      "sentence": {
+        "pl": "Ewa i Sven tańczą w kuchni.",
+        "en": "Ewa and Sven are dancing in the kitchen.",
+        "gap": "Ewa i Sven ___ w kuchni.",
+        "answer": "tańczą",
+        "answer_lemma": "tańczyć",
+        "audio": "media/audio/tanczyc__sentence.mp3",
+        "lemmas": [
+          "i",
+          "tańczyć",
+          "w",
+          "kuchnia"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "couple dancing in kitchen",
+      "priority": true
+    },
+    {
+      "id": "gazeta",
+      "word": "gazeta",
+      "gloss": "newspaper",
+      "pos": "noun",
+      "ipa": "ɡaˈzɛta",
+      "note": null,
+      "image": "media/img/gazeta.webp",
+      "image_alt": "an old man in a hat reading a newspaper in the street",
+      "image_basis": "sentence",
+      "image_prompt": "A man reading a folded newspaper at the breakfast table, a cup of coffee beside him, the print too small to read. No text or lettering. Square image.",
+      "audio": "media/audio/gazeta.mp3",
+      "sentence": {
+        "pl": "Rano ojciec czyta gazetę.",
+        "en": "In the morning my father reads the newspaper.",
+        "gap": "Rano ojciec czyta ___.",
+        "answer": "gazetę",
+        "answer_lemma": "gazeta",
+        "audio": "media/audio/gazeta__sentence.mp3",
+        "lemmas": [
+          "rano",
+          "ojciec",
+          "czytać",
+          "gazeta"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man reading newspaper breakfast",
+      "priority": true
+    },
+    {
+      "id": "kolega",
+      "word": "kolega",
+      "gloss": "colleague, mate",
+      "pos": "noun",
+      "ipa": "kɔˈlɛɡa",
+      "note": null,
+      "image": "media/img/kolega.webp",
+      "image_alt": "two colleagues, a man and a woman, chatting over coffee in a staff canteen",
+      "image_basis": "sentence",
+      "image_prompt": "Two male colleagues standing in an office kitchen, chatting over cups of coffee. No text or lettering. Square image.",
+      "audio": "media/audio/kolega.mp3",
+      "sentence": {
+        "pl": "Piję kawę z kolegą z pracy.",
+        "en": "I am having coffee with a colleague from work.",
+        "gap": "Piję kawę z ___ z pracy.",
+        "answer": "kolegą",
+        "answer_lemma": "kolega",
+        "audio": "media/audio/kolega__sentence.mp3",
+        "lemmas": [
+          "pić",
+          "kawa",
+          "z",
+          "kolega",
+          "praca"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "two men talking coffee office kitchen",
+      "priority": true
+    },
+    {
+      "id": "szef",
+      "word": "szef",
+      "gloss": "boss",
+      "pos": "noun",
+      "ipa": "ʂɛf",
+      "note": null,
+      "image": "media/img/szef.webp",
+      "image_alt": "a man in a suit shouting angrily into a phone",
+      "image_basis": "sentence",
+      "image_prompt": "An angry boss in a suit at his office desk, frowning and pointing. No text or lettering. Square image.",
+      "audio": "media/audio/szef.mp3",
+      "sentence": {
+        "pl": "Mój szef jest dzisiaj zły.",
+        "en": "My boss is angry today.",
+        "gap": "Mój ___ jest dzisiaj zły.",
+        "answer": "szef",
+        "answer_lemma": "szef",
+        "audio": "media/audio/szef__sentence.mp3",
+        "lemmas": [
+          "mój",
+          "szef",
+          "być",
+          "dzisiaj",
+          "zły"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "angry boss office",
+      "priority": true
+    },
+    {
+      "id": "prawda",
+      "word": "prawda",
+      "gloss": "truth",
+      "pos": "noun",
+      "ipa": "ˈpravda",
+      "note": null,
+      "image": "media/img/prawda.webp",
+      "image_alt": "a pencil sketch of a hand pressed to a chest",
+      "image_basis": "sentence",
+      "image_prompt": "A man with his hand on his heart and an earnest expression, as if promising something. No text or lettering. Square image.",
+      "audio": "media/audio/prawda.mp3",
+      "sentence": {
+        "pl": "Mówię prawdę!",
+        "en": "I am telling the truth!",
+        "gap": "Mówię ___!",
+        "answer": "prawdę",
+        "answer_lemma": "prawda",
+        "audio": "media/audio/prawda__sentence.mp3",
+        "lemmas": [
+          "mówić",
+          "prawda"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man hand on heart honest",
+      "priority": true
+    },
+    {
+      "id": "dziewczyna",
+      "word": "dziewczyna",
+      "gloss": "girl, girlfriend",
+      "pos": "noun",
+      "ipa": "d͡ʑɛfˈt͡ʂɨna",
+      "note": null,
+      "image": "media/img/dziewczyna.webp",
+      "image_alt": "a young couple walking arm in arm in a park",
+      "image_basis": "sentence",
+      "image_prompt": "A young couple walking hand in hand down a street, smiling at each other. No text or lettering. Square image.",
+      "audio": "media/audio/dziewczyna.mp3",
+      "sentence": {
+        "pl": "Adam ma nową dziewczynę.",
+        "en": "Adam has a new girlfriend.",
+        "gap": "Adam ma nową ___.",
+        "answer": "dziewczynę",
+        "answer_lemma": "dziewczyna",
+        "audio": "media/audio/dziewczyna__sentence.mp3",
+        "lemmas": [
+          "mieć",
+          "nowy",
+          "dziewczyna"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "young couple walking holding hands",
+      "priority": true
+    },
+    {
+      "id": "opowiadac",
+      "word": "opowiadać",
+      "gloss": "to tell (a story)",
+      "pos": "verb",
+      "ipa": "ɔpɔˈvʲjadat͡ɕ",
+      "note": null,
+      "image": "media/img/opowiadac.webp",
+      "image_alt": "a grandmother by the fire telling a story to three children",
+      "image_basis": "sentence",
+      "image_prompt": "A grandmother on a sofa telling a story to two children who listen closely. No text or lettering. Square image.",
+      "audio": "media/audio/opowiadac.mp3",
+      "sentence": {
+        "pl": "Babcia opowiada, a dzieci słuchają.",
+        "en": "Grandma is telling a story and the children are listening.",
+        "gap": "Babcia ___, a dzieci słuchają.",
+        "answer": "opowiada",
+        "answer_lemma": "opowiadać",
+        "audio": "media/audio/opowiadac__sentence.mp3",
+        "lemmas": [
+          "babcia",
+          "opowiadać",
+          "a",
+          "dziecko",
+          "słuchać"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "grandfather telling story to children sofa",
+      "priority": true
+    },
+    {
+      "id": "spotkanie",
+      "word": "spotkanie",
+      "gloss": "meeting",
+      "pos": "noun",
+      "ipa": "spɔtˈkaɲɛ",
+      "note": null,
+      "image": "media/img/spotkanie.webp",
+      "image_alt": "people round a meeting table, seen from above",
+      "image_basis": "sentence",
+      "image_prompt": "Five people sitting round a table in a meeting room, one of them talking. No text or lettering. Square image.",
+      "audio": "media/audio/spotkanie.mp3",
+      "sentence": {
+        "pl": "Dzisiaj mam ważne spotkanie.",
+        "en": "Today I have an important meeting.",
+        "gap": "Dzisiaj mam ważne ___.",
+        "answer": "spotkanie",
+        "answer_lemma": "spotkanie",
+        "audio": "media/audio/spotkanie__sentence.mp3",
+        "lemmas": [
+          "dzisiaj",
+          "mieć",
+          "ważny",
+          "spotkanie"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "business meeting table",
+      "priority": true
+    },
+    {
+      "id": "wolny",
+      "word": "wolny",
+      "gloss": "free (not busy)",
+      "pos": "adjective",
+      "ipa": "ˈvɔlnɨ",
+      "note": null,
+      "image": "media/img/wolny.webp",
+      "image_alt": "a man asleep in a hammock with a book over his face",
+      "image_basis": "sentence",
+      "image_prompt": "A man lying in a hammock between two trees, relaxing, eyes closed. No text or lettering. Square image.",
+      "audio": "media/audio/wolny.mp3",
+      "sentence": {
+        "pl": "Jutro mam wolny dzień.",
+        "en": "Tomorrow I have a day off.",
+        "gap": "Jutro mam ___ dzień.",
+        "answer": "wolny",
+        "answer_lemma": "wolny",
+        "audio": "media/audio/wolny__sentence.mp3",
+        "lemmas": [
+          "jutro",
+          "mieć",
+          "wolny",
+          "dzień"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man relaxing hammock",
+      "priority": true
+    },
+    {
+      "id": "wakacje",
+      "word": "wakacje",
+      "gloss": "holiday(s), vacation",
+      "pos": "noun",
+      "ipa": "vaˈkat͡sjɛ",
+      "note": null,
+      "image": "media/img/wakacje.webp",
+      "image_alt": "a family unloading their car on a beach",
+      "image_basis": "sentence",
+      "image_prompt": "A family loading suitcases and a beach bag into the boot of a car on a sunny day. No text or lettering. Square image.",
+      "audio": "media/audio/wakacje.mp3",
+      "sentence": {
+        "pl": "Latem jedziemy na wakacje nad morze.",
+        "en": "In summer we go on holiday to the seaside.",
+        "gap": "Latem jedziemy na ___ nad morze.",
+        "answer": "wakacje",
+        "answer_lemma": "wakacje",
+        "audio": "media/audio/wakacje__sentence.mp3",
+        "lemmas": [
+          "lato",
+          "jechać",
+          "na",
+          "wakacje",
+          "nad",
+          "morze"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "family packing car summer vacation",
+      "priority": true
+    },
+    {
+      "id": "plaza",
+      "word": "plaża",
+      "gloss": "beach",
+      "pos": "noun",
+      "ipa": "ˈplaʐa",
+      "note": null,
+      "image": "media/img/plaza.webp",
+      "image_alt": "a crowded beach full of umbrellas",
+      "image_basis": "sentence",
+      "image_prompt": "A crowded sandy beach on a summer day, umbrellas and people by the sea. No text or lettering. Square image.",
+      "audio": "media/audio/plaza.mp3",
+      "sentence": {
+        "pl": "Na plaży jest dużo ludzi.",
+        "en": "There are a lot of people on the beach.",
+        "gap": "Na ___ jest dużo ludzi.",
+        "answer": "plaży",
+        "answer_lemma": "plaża",
+        "audio": "media/audio/plaza__sentence.mp3",
+        "lemmas": [
+          "na",
+          "plaża",
+          "być",
+          "dużo",
+          "ludzie"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "crowded beach summer",
+      "priority": true
+    },
+    {
+      "id": "impreza",
+      "word": "impreza",
+      "gloss": "party",
+      "pos": "noun",
+      "ipa": "imˈprɛza",
+      "note": null,
+      "image": "media/img/impreza.webp",
+      "image_alt": "friends at a party squeezed onto a sofa under bunting",
+      "image_basis": "sentence",
+      "image_prompt": "Friends at a party in a living room, talking and laughing with drinks in their hands. No text or lettering. Square image.",
+      "audio": "media/audio/impreza.mp3",
+      "sentence": {
+        "pl": "W sobotę jest impreza u Adama.",
+        "en": "On Saturday there is a party at Adam's.",
+        "gap": "W sobotę jest ___ u Adama.",
+        "answer": "impreza",
+        "answer_lemma": "impreza",
+        "audio": "media/audio/impreza__sentence.mp3",
+        "lemmas": [
+          "w",
+          "sobota",
+          "być",
+          "impreza",
+          "u"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "friends party living room",
+      "priority": true
+    },
+    {
+      "id": "wiadomosc",
+      "word": "wiadomość",
+      "gloss": "message",
+      "pos": "noun",
+      "ipa": "vʲjaˈdɔmɔɕt͡ɕ",
+      "note": null,
+      "image": "media/img/wiadomosc.webp",
+      "image_alt": "a man in a suit typing a message on his phone",
+      "image_basis": "sentence",
+      "image_prompt": "Close up of two hands typing a message on a phone, the screen too blurred to read. No text or lettering. Square image.",
+      "audio": "media/audio/wiadomosc.mp3",
+      "sentence": {
+        "pl": "Piszę wiadomość do Ewy.",
+        "en": "I am writing a message to Ewa.",
+        "gap": "Piszę ___ do Ewy.",
+        "answer": "wiadomość",
+        "answer_lemma": "wiadomość",
+        "audio": "media/audio/wiadomosc__sentence.mp3",
+        "lemmas": [
+          "pisać",
+          "wiadomość",
+          "do"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "hands typing message on phone",
+      "priority": true
+    },
+    {
+      "id": "przyjaciolka",
+      "word": "przyjaciółka",
+      "gloss": "friend (a woman)",
+      "pos": "noun",
+      "ipa": "pʂɨjaˈt͡ɕuwka",
+      "note": null,
+      "image": "media/img/przyjaciolka.webp",
+      "image_alt": "two women friends laughing at a café table",
+      "image_basis": "sentence",
+      "image_prompt": "Two women friends laughing together over cups of coffee. No text or lettering. Square image.",
+      "audio": "media/audio/przyjaciolka.mp3",
+      "sentence": {
+        "pl": "Ewa idzie do kawiarni z przyjaciółką.",
+        "en": "Ewa is going to a café with her friend.",
+        "gap": "Ewa idzie do kawiarni z ___.",
+        "answer": "przyjaciółką",
+        "answer_lemma": "przyjaciółka",
+        "audio": "media/audio/przyjaciolka__sentence.mp3",
+        "lemmas": [
+          "iść",
+          "do",
+          "kawiarnia",
+          "z",
+          "przyjaciółka"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "two women friends laughing coffee",
+      "priority": true
+    },
+    {
+      "id": "nauczyciel",
+      "word": "nauczyciel",
+      "gloss": "teacher",
+      "pos": "noun",
+      "ipa": "nawˈt͡ʂɨt͡ɕɛl",
+      "note": null,
+      "image": "media/img/nauczyciel.webp",
+      "image_alt": "a teacher talking in front of a whiteboard",
+      "image_basis": "sentence",
+      "image_prompt": "A teacher standing in front of a class, explaining something. No text or lettering. Square image.",
+      "audio": "media/audio/nauczyciel.mp3",
+      "sentence": {
+        "pl": "Mój nauczyciel mówi po polsku.",
+        "en": "My teacher speaks Polish.",
+        "gap": "Mój ___ mówi po polsku.",
+        "answer": "nauczyciel",
+        "answer_lemma": "nauczyciel",
+        "audio": "media/audio/nauczyciel__sentence.mp3",
+        "lemmas": [
+          "mój",
+          "nauczyciel",
+          "mówić",
+          "po polsku"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "teacher talking to class",
+      "priority": true
+    },
+    {
+      "id": "muzeum",
+      "word": "muzeum",
+      "gloss": "museum",
+      "pos": "noun",
+      "ipa": "muˈzɛum",
+      "note": null,
+      "image": "media/img/muzeum.webp",
+      "image_alt": "a woman on a bench in a museum looking at large paintings",
+      "image_basis": "sentence",
+      "image_prompt": "Visitors walking through a museum gallery, looking at paintings on the walls. No text or lettering. Square image.",
+      "audio": "media/audio/muzeum.mp3",
+      "sentence": {
+        "pl": "W niedzielę idziemy do muzeum.",
+        "en": "On Sunday we are going to a museum.",
+        "gap": "W niedzielę idziemy do ___.",
+        "answer": "muzeum",
+        "answer_lemma": "muzeum",
+        "audio": "media/audio/muzeum__sentence.mp3",
+        "lemmas": [
+          "w",
+          "niedziela",
+          "iść",
+          "do",
+          "muzeum"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "people in art museum gallery",
+      "priority": true
     }
   ]
 }

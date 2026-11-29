@@ -1795,6 +1795,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/dziewczyna.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-dziewczyna.ogg",
+    "fingerprint": "b1f89b046ee8cc92",
+    "gain_db": -0.3,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-dziewczyna.ogg",
+    "seconds": 0.84,
+    "source": "commons",
+    "text": "dziewczyna"
+  },
+  "media/audio/dziewczyna__sentence.mp3": {
+    "fingerprint": "44b38743bb069e69",
+    "gain_db": -0.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.49,
+    "source": "tts",
+    "text": "Adam ma nową dziewczynę.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/dziewiec.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-dziewięć.ogg",
@@ -1879,6 +1900,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/fantastyczny.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-fantastyczny.ogg",
+    "fingerprint": "69f19feba642bf2e",
+    "gain_db": -0.7,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-fantastyczny.ogg",
+    "seconds": 1.54,
+    "source": "commons",
+    "text": "fantastyczny"
+  },
+  "media/audio/fantastyczny__sentence.mp3": {
+    "fingerprint": "76f8c2f134798cee",
+    "gain_db": -0.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.59,
+    "source": "tts",
+    "text": "To jest fantastyczny dzień!",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/film.mp3": {
     "author": "Kajervi",
     "commons_file": "Pl-film.ogg",
@@ -1897,6 +1939,48 @@
     "seconds": 1.44,
     "source": "tts",
     "text": "Wieczorem oglądam film.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/gazeta.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-gazeta.ogg",
+    "fingerprint": "718d06e4c6644482",
+    "gain_db": -2.6,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-gazeta.ogg",
+    "seconds": 0.94,
+    "source": "commons",
+    "text": "gazeta"
+  },
+  "media/audio/gazeta__sentence.mp3": {
+    "fingerprint": "7deaa5a7baa0ebe1",
+    "gain_db": -0.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.54,
+    "source": "tts",
+    "text": "Rano ojciec czyta gazetę.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/gitara.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-gitara.ogg",
+    "fingerprint": "ea9aa50c2182dd59",
+    "gain_db": -0.3,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-gitara.ogg",
+    "seconds": 1.49,
+    "source": "commons",
+    "text": "gitara"
+  },
+  "media/audio/gitara__sentence.mp3": {
+    "fingerprint": "dafe1e23322068a1",
+    "gain_db": -0.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.41,
+    "source": "tts",
+    "text": "Mój brat gra na gitarze.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -2002,6 +2086,27 @@
     "seconds": 1.2,
     "source": "tts",
     "text": "Czekam godzinę w parku.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/gol.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-gol.ogg",
+    "fingerprint": "a6daaa9297cf0d75",
+    "gain_db": -0.6,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-gol.ogg",
+    "seconds": 1.28,
+    "source": "commons",
+    "text": "gol"
+  },
+  "media/audio/gol__sentence.mp3": {
+    "fingerprint": "773a91803edb59ec",
+    "gain_db": -1.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.18,
+    "source": "tts",
+    "text": "Ludzie krzyczą: gol!",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -2212,6 +2317,27 @@
     "seconds": 1.04,
     "source": "tts",
     "text": "Jak masz na imię?",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/impreza.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-impreza.ogg",
+    "fingerprint": "327b5db15829f6b1",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-impreza.ogg",
+    "seconds": 1.59,
+    "source": "commons",
+    "text": "impreza"
+  },
+  "media/audio/impreza__sentence.mp3": {
+    "fingerprint": "0b1796aa290ba72d",
+    "gain_db": -1.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.83,
+    "source": "tts",
+    "text": "W sobotę jest impreza u Adama.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -2807,6 +2933,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/kolega.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-kolega.ogg",
+    "fingerprint": "5baeec47a47b074f",
+    "gain_db": -1.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-kolega.ogg",
+    "seconds": 1.28,
+    "source": "commons",
+    "text": "kolega"
+  },
+  "media/audio/kolega__sentence.mp3": {
+    "fingerprint": "f41717b82c1605e7",
+    "gain_db": 1.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.72,
+    "source": "tts",
+    "text": "Piję kawę z kolegą z pracy.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/komputer.mp3": {
     "author": "Wyksztalcioch",
     "commons_file": "Pl-komputer.ogg",
@@ -2825,6 +2972,27 @@
     "seconds": 1.12,
     "source": "tts",
     "text": "Mam nowy komputer.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/koncert.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-koncert.ogg",
+    "fingerprint": "39e7985e9e2e6a39",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-koncert.ogg",
+    "seconds": 1.38,
+    "source": "commons",
+    "text": "koncert"
+  },
+  "media/audio/koncert__sentence.mp3": {
+    "fingerprint": "17304e93d44d24f5",
+    "gain_db": 0.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.33,
+    "source": "tts",
+    "text": "W sobotę idziemy na koncert.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -3418,6 +3586,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/lista.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-lista.ogg",
+    "fingerprint": "60730d6f3f5e7c4f",
+    "gain_db": 3.1,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-lista.ogg",
+    "seconds": 0.76,
+    "source": "commons",
+    "text": "lista"
+  },
+  "media/audio/lista__sentence.mp3": {
+    "fingerprint": "4cd7a13433da27ec",
+    "gain_db": 0.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.12,
+    "source": "tts",
+    "text": "Piszę listę zakupów.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/lodowka.mp3": {
     "author": "Frizabela",
     "commons_file": "Pl-lodówka.ogg",
@@ -3689,6 +3878,27 @@
     "seconds": 1.49,
     "source": "tts",
     "text": "Mój mąż gotuje obiad.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/mecz.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-mecz.ogg",
+    "fingerprint": "5c1108451f8f966f",
+    "gain_db": 0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-mecz.ogg",
+    "seconds": 1.1,
+    "source": "commons",
+    "text": "mecz"
+  },
+  "media/audio/mecz__sentence.mp3": {
+    "fingerprint": "a313c820b9900d9e",
+    "gain_db": -1.1,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.33,
+    "source": "tts",
+    "text": "Dzisiaj Polska gra mecz.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -4288,6 +4498,48 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/muzeum.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-muzeum.ogg",
+    "fingerprint": "35a7b27aa73730a8",
+    "gain_db": -1.9,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-muzeum.ogg",
+    "seconds": 1.7,
+    "source": "commons",
+    "text": "muzeum"
+  },
+  "media/audio/muzeum__sentence.mp3": {
+    "fingerprint": "3d7a893873d11cb5",
+    "gain_db": -1.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.67,
+    "source": "tts",
+    "text": "W niedzielę idziemy do muzeum.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/muzyka.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-muzyka.ogg",
+    "fingerprint": "527631956722f0d1",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-muzyka.ogg",
+    "seconds": 0.94,
+    "source": "commons",
+    "text": "muzyka"
+  },
+  "media/audio/muzyka__sentence.mp3": {
+    "fingerprint": "6623c73ec83f455d",
+    "gain_db": -2.4,
+    "model": "eleven_multilingual_v2",
+    "seconds": 0.89,
+    "source": "tts",
+    "text": "Lubię muzykę.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/myc.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-myć.ogg",
@@ -4433,6 +4685,27 @@
     "seconds": 1.36,
     "source": "tts",
     "text": "To jest naprawdę dobra zupa.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/nauczyciel.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-nauczyciel.ogg",
+    "fingerprint": "db1f0e8bc6937a63",
+    "gain_db": -0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-nauczyciel.ogg",
+    "seconds": 2.04,
+    "source": "commons",
+    "text": "nauczyciel"
+  },
+  "media/audio/nauczyciel__sentence.mp3": {
+    "fingerprint": "466fe1fbe8113333",
+    "gain_db": -0.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.67,
+    "source": "tts",
+    "text": "Mój nauczyciel mówi po polsku.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -5004,6 +5277,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/opowiadac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-opowiadać.ogg",
+    "fingerprint": "24fa97a4c9beac62",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-opowiada%C4%87.ogg",
+    "seconds": 1.99,
+    "source": "commons",
+    "text": "opowiadać"
+  },
+  "media/audio/opowiadac__sentence.mp3": {
+    "fingerprint": "eb0f1b4c78464e10",
+    "gain_db": -0.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.01,
+    "source": "tts",
+    "text": "Babcia opowiada, a dzieci słuchają.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/osiem.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-osiem.ogg",
@@ -5531,6 +5825,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/pizza.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-pizza.ogg",
+    "fingerprint": "2442557b79d126b1",
+    "gain_db": -0.3,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-pizza.ogg",
+    "seconds": 1.65,
+    "source": "commons",
+    "text": "pizza"
+  },
+  "media/audio/pizza__sentence.mp3": {
+    "fingerprint": "27523186e1485e56",
+    "gain_db": -0.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.36,
+    "source": "tts",
+    "text": "Na kolację jemy pizzę.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/placic.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-płacić.ogg",
@@ -5570,6 +5885,27 @@
     "seconds": 1.31,
     "source": "tts",
     "text": "Mężczyzna płacze w kinie.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/plaza.mp3": {
+    "author": "Frizabela",
+    "commons_file": "Pl-plaża.ogg",
+    "fingerprint": "5ba1f50354c1f93d",
+    "gain_db": -3.0,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-pla%C5%BCa.ogg",
+    "seconds": 0.65,
+    "source": "commons",
+    "text": "plaża"
+  },
+  "media/audio/plaza__sentence.mp3": {
+    "fingerprint": "8ca257b3116b1c79",
+    "gain_db": 1.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.28,
+    "source": "tts",
+    "text": "Na plaży jest dużo ludzi.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -5974,6 +6310,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/prawda.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-prawda.ogg",
+    "fingerprint": "635e208883048519",
+    "gain_db": -2.6,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-prawda.ogg",
+    "seconds": 0.71,
+    "source": "commons",
+    "text": "prawda"
+  },
+  "media/audio/prawda__sentence.mp3": {
+    "fingerprint": "fe326bc70955020e",
+    "gain_db": -3.4,
+    "model": "eleven_multilingual_v2",
+    "seconds": 0.81,
+    "source": "tts",
+    "text": "Mówię prawdę!",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/prezent.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-prezent.ogg",
@@ -6139,6 +6496,27 @@
     "seconds": 1.1,
     "source": "tts",
     "text": "Czekam na przyjaciela.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/przyjaciolka.mp3": {
+    "author": "Kajervi",
+    "commons_file": "Pl-przyjaciółka.ogg",
+    "fingerprint": "045d2c266a06977f",
+    "gain_db": 0.7,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-przyjaci%C3%B3%C5%82ka.ogg",
+    "seconds": 1.15,
+    "source": "commons",
+    "text": "przyjaciółka"
+  },
+  "media/audio/przyjaciolka__sentence.mp3": {
+    "fingerprint": "e1cf84baa8505e8a",
+    "gain_db": -0.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.93,
+    "source": "tts",
+    "text": "Ewa idzie do kawiarni z przyjaciółką.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -6859,6 +7237,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/sluchac.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-słuchać.ogg",
+    "fingerprint": "2b9c100b248141b9",
+    "gain_db": 3.4,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-s%C5%82ucha%C4%87.ogg",
+    "seconds": 1.23,
+    "source": "commons",
+    "text": "słuchać"
+  },
+  "media/audio/sluchac__sentence.mp3": {
+    "fingerprint": "500b137c80a1d7ad",
+    "gain_db": 0.4,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.25,
+    "source": "tts",
+    "text": "Dziadek słucha radia.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/slyszec.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-słyszeć.ogg",
@@ -7154,6 +7553,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/spotkanie.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-spotkanie.ogg",
+    "fingerprint": "964e85a30e950c35",
+    "gain_db": 0.2,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-spotkanie.ogg",
+    "seconds": 1.1,
+    "source": "commons",
+    "text": "spotkanie"
+  },
+  "media/audio/spotkanie__sentence.mp3": {
+    "fingerprint": "f81fe1bc80d94119",
+    "gain_db": -1.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.67,
+    "source": "tts",
+    "text": "Dzisiaj mam ważne spotkanie.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/sprzatac.mp3": {
     "fingerprint": "247e4fcb1e17c5b9",
     "gain_db": -3.0,
@@ -7428,6 +7848,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/szef.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-szef.ogg",
+    "fingerprint": "8ff3b5727ba29c9e",
+    "gain_db": -1.0,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-szef.ogg",
+    "seconds": 0.63,
+    "source": "commons",
+    "text": "szef"
+  },
+  "media/audio/szef__sentence.mp3": {
+    "fingerprint": "8ac4e5649b3d05ca",
+    "gain_db": -3.1,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.38,
+    "source": "tts",
+    "text": "Mój szef jest dzisiaj zły.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/szesc.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-sześć.ogg",
@@ -7638,6 +8079,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/tanczyc.mp3": {
+    "author": "Ewczy",
+    "commons_file": "Pl-tańczyć.ogg",
+    "fingerprint": "0733d649fc44907e",
+    "gain_db": 15.5,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-ta%C5%84czy%C4%87.ogg",
+    "seconds": 1.31,
+    "source": "commons",
+    "text": "tańczyć"
+  },
+  "media/audio/tanczyc__sentence.mp3": {
+    "fingerprint": "92ff2d44abef758a",
+    "gain_db": -0.7,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.75,
+    "source": "tts",
+    "text": "Ewa i Sven tańczą w kuchni.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/tani.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-tani.ogg",
@@ -7678,6 +8140,27 @@
     "seconds": 1.07,
     "source": "tts",
     "text": "Mój telefon jest nowy.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/telewizja.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-telewizja.ogg",
+    "fingerprint": "6c8ce019e16bfb8f",
+    "gain_db": -3.9,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-telewizja.ogg",
+    "seconds": 0.86,
+    "source": "commons",
+    "text": "telewizja"
+  },
+  "media/audio/telewizja__sentence.mp3": {
+    "fingerprint": "4dc75b4510820363",
+    "gain_db": -1.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.59,
+    "source": "tts",
+    "text": "Co jest dzisiaj w telewizji?",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -8104,6 +8587,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/wakacje.mp3": {
+    "author": "Frizabela",
+    "commons_file": "Pl-wakacje.ogg",
+    "fingerprint": "371d6711ea7951e7",
+    "gain_db": -1.0,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-wakacje.ogg",
+    "seconds": 0.89,
+    "source": "commons",
+    "text": "wakacje"
+  },
+  "media/audio/wakacje__sentence.mp3": {
+    "fingerprint": "a746e710787be057",
+    "gain_db": -1.7,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.91,
+    "source": "tts",
+    "text": "Latem jedziemy na wakacje nad morze.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/walizka.mp3": {
     "fingerprint": "2267eec66b35360d",
     "gain_db": -1.7,
@@ -8207,6 +8711,27 @@
     "seconds": 1.85,
     "source": "tts",
     "text": "Przychodzę do pracy bardzo wcześnie.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/wiadomosc.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-wiadomość.ogg",
+    "fingerprint": "c0b9f549bdc43260",
+    "gain_db": -0.5,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-wiadomo%C5%9B%C4%87.ogg",
+    "seconds": 1.2,
+    "source": "commons",
+    "text": "wiadomość"
+  },
+  "media/audio/wiadomosc__sentence.mp3": {
+    "fingerprint": "90fc3358d23dc11b",
+    "gain_db": -0.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.33,
+    "source": "tts",
+    "text": "Piszę wiadomość do Ewy.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -8397,6 +8922,27 @@
     "seconds": 0.94,
     "source": "tts",
     "text": "Pies pije wodę.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/wolny.mp3": {
+    "author": "Frizabela",
+    "commons_file": "Pl-wolny.ogg",
+    "fingerprint": "c0507420105272b7",
+    "gain_db": -2.9,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-wolny.ogg",
+    "seconds": 0.68,
+    "source": "commons",
+    "text": "wolny"
+  },
+  "media/audio/wolny__sentence.mp3": {
+    "fingerprint": "d682e0433f8a9e43",
+    "gain_db": -2.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.18,
+    "source": "tts",
+    "text": "Jutro mam wolny dzień.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -10477,6 +11023,18 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/dziewczyna.webp": {
+    "author": "Allen Taylor",
+    "bytes": 109066,
+    "fingerprint": "f4717a4c770aeebc",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/man-in-white-dress-shirt-and-woman-in-orange-long-sleeve-shirt-standing-on-green-grass-21H2_zcDEhc",
+    "title": "man in white dress shirt and woman in orange long sleeve shirt standing on green grass"
+  },
   "media/img/dziewiec.webp": {
     "bytes": 38314,
     "check": {
@@ -10520,6 +11078,18 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/fantastyczny.webp": {
+    "author": "742787",
+    "bytes": 53330,
+    "fingerprint": "3163911666a2197b",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x853",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/happiness-back-side-woman-young-824419/",
+    "title": "happiness, back side, woman, young, girl, person, attractive, cheerful, joy, lady, raising hands, fun, expression, emotions, expressing, happiness, happiness, happiness, happiness, happiness, person, joy, joy, joy, joy, lady, lady, lady, fun, fun, fun, fun, emotions"
+  },
   "media/img/film.webp": {
     "bytes": 24660,
     "check": {
@@ -10535,6 +11105,30 @@
     "prompt": "Two people on a sofa in a dark living room, faces lit by the glow of a television, a bowl of popcorn between them. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/gazeta.webp": {
+    "author": "balouriarajesh",
+    "bytes": 122914,
+    "fingerprint": "c9191af9ed95999a",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x853",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/old-couple-reading-newspaper-5051770/",
+    "title": "old couple, reading, newspaper, bookworm, grandparents, pensioner, read, pensioners, old, glasses, education, couple, study, bestsellers, creative, old couple, newspaper, newspaper, newspaper, newspaper, newspaper, education"
+  },
+  "media/img/gitara.webp": {
+    "author": "Gabriel Gurrola",
+    "bytes": 30272,
+    "fingerprint": "bb8a374c635f8632",
+    "licence": "Unsplash License",
+    "original_size": "1600x1068",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/person-playing-guitar-2UuhMZEChdc",
+    "title": "person playing guitar"
   },
   "media/img/glodny.webp": {
     "bytes": 37498,
@@ -10610,6 +11204,18 @@
     "process_version": 1,
     "size": "800x534",
     "source": "supplied"
+  },
+  "media/img/gol.webp": {
+    "author": "Chaos Soccer Gear",
+    "bytes": 64102,
+    "fingerprint": "0b10eddcad09590c",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/white-and-black-ball-on-white-metal-frame-Cjfl8r_eYxY",
+    "title": "white and black ball on white metal frame"
   },
   "media/img/gora.webp": {
     "bytes": 45302,
@@ -10770,6 +11376,18 @@
     "prompt": "A person pointing at their own chest with one hand while speaking, introducing themselves to someone off to the side. Plain background. Absolutely no text, lettering, badges or signage anywhere in the image. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/impreza.webp": {
+    "author": "Apartment Life",
+    "bytes": 40766,
+    "fingerprint": "4f1b9908b232d386",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/friends-laughing-while-watching-a-sports-game-at-home-fNH9-MP2ueI",
+    "title": "Friends laughing while watching a sports game at home"
   },
   "media/img/inny.webp": {
     "bytes": 21388,
@@ -11211,6 +11829,23 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/kolega.webp": {
+    "author": "supplied by user",
+    "bytes": 162752,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "148b626edd6c7d4a",
+    "licence": "n/a",
+    "original": "kolega-full.webp",
+    "original_size": "1254x1254",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "supplied"
+  },
   "media/img/komputer.webp": {
     "bytes": 23746,
     "check": {
@@ -11226,6 +11861,18 @@
     "prompt": "An open laptop on a bare wooden desk, screen dark, seen at an angle. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/koncert.webp": {
+    "author": "ActionVance",
+    "bytes": 29684,
+    "fingerprint": "463fbd5c5e153de6",
+    "licence": "Unsplash License",
+    "original_size": "1080x810",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/crowd-facing-lighted-stage-eXVd7gDPO9A",
+    "title": "crowd facing lighted stage"
   },
   "media/img/konczyc.webp": {
     "bytes": 18336,
@@ -11659,6 +12306,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/lista.webp": {
+    "author": "Torbjørn Helgesen",
+    "bytes": 72368,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "084ab892f5dcc73e",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-notepad-with-a-green-pen-on-top-of-it-dz35efCT3ZA",
+    "title": "a notepad with a green pen on top of it"
+  },
   "media/img/lodowka.webp": {
     "bytes": 30032,
     "check": {
@@ -11861,6 +12526,18 @@
     "prompt": "A man in an apron cooking at a stove, a woman standing beside him talking to him. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/mecz.webp": {
+    "author": "Fancy Crave",
+    "bytes": 57524,
+    "fingerprint": "dcfceb1e137d06e5",
+    "licence": "Unsplash License",
+    "original_size": "1080x810",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/people-watching-soccer-arena-qowyMze7jqg",
+    "title": "people watching soccer arena"
   },
   "media/img/metr.webp": {
     "bytes": 111526,
@@ -12305,6 +12982,35 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/muzeum.webp": {
+    "author": "Pexels",
+    "bytes": 52778,
+    "fingerprint": "203c4dd3a9d1bc46",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x853",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/woman-art-creative-relaxation-girl-1283009/",
+    "title": "woman, art, creative, relaxation, girl, gallery, creativity, old, museum, exhibition, pictures, louvre, paintings, vernissage, inspiration, zoom background, brown background, brown art, brown relax, brown zoom, brown painting, brown paint, brown creative, brown old, brown inspiration, art, gallery, museum, museum, museum, museum, museum"
+  },
+  "media/img/muzyka.webp": {
+    "author": "supplied by user",
+    "bytes": 27150,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "d6ae07c35e5fef38",
+    "licence": "n/a",
+    "original": "muzyka-supplied.png",
+    "original_size": "350x350",
+    "process_version": 1,
+    "size": "350x350",
+    "source": "supplied"
+  },
   "media/img/myc.webp": {
     "bytes": 24084,
     "check": {
@@ -12411,6 +13117,24 @@
     "prompt": "A person tasting soup from a spoon at the table, eyes closed in delight. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/nauczyciel.webp": {
+    "author": "Centre for Ageing Better",
+    "bytes": 48076,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "The sentence specifies a male teacher ('mój nauczyciel'), but the picture shows a woman.",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "ec643c2d5a4e4348",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-person-writing-on-a-whiteboard-cPyO3GEYjZ4",
+    "title": "a person writing on a whiteboard"
   },
   "media/img/nic.webp": {
     "author": "supplied by user",
@@ -12832,6 +13556,17 @@
     "size": "800x800",
     "source": "supplied"
   },
+  "media/img/opowiadac.webp": {
+    "author": "supplied by user",
+    "bytes": 46328,
+    "fingerprint": "4cdcf24ebca08287",
+    "licence": "n/a",
+    "original": "opowiadac-supplied.webp",
+    "original_size": "1254x1254",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "supplied"
+  },
   "media/img/osiem.webp": {
     "bytes": 53778,
     "check": {
@@ -13211,6 +13946,18 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/pizza.webp": {
+    "author": "Dr-john",
+    "bytes": 116658,
+    "fingerprint": "d8546880ab3ee666",
+    "licence": "BY-SA",
+    "original_size": "1200x900",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "openverse",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=76525493",
+    "title": "Thin crust Roman style pizza on table"
+  },
   "media/img/placic.webp": {
     "bytes": 31210,
     "check": {
@@ -13238,6 +13985,18 @@
     "process_version": 1,
     "size": "800x800",
     "source": "supplied"
+  },
+  "media/img/plaza.webp": {
+    "author": "Josh Duke",
+    "bytes": 123260,
+    "fingerprint": "312b2892490632e7",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/people-on-beach-during-daytime-SPjqx18O-Hg",
+    "title": "people on beach during daytime"
   },
   "media/img/plywac.webp": {
     "bytes": 56144,
@@ -13533,6 +14292,17 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/prawda.webp": {
+    "author": "supplied by user",
+    "bytes": 80022,
+    "fingerprint": "402d53c06f1d836c",
+    "licence": "n/a",
+    "original": "prawda-supplied.webp",
+    "original_size": "1254x1254",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "supplied"
+  },
   "media/img/prezent.webp": {
     "bytes": 38466,
     "check": {
@@ -13650,6 +14420,18 @@
     "prompt": "Two young men greeting each other with a hug outside a cafe, both smiling. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/przyjaciolka.webp": {
+    "author": "Brooke Cagle",
+    "bytes": 72688,
+    "fingerprint": "33d4c02e6af2370b",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/two-women-sitting-at-a-table-with-drinks-uzxx6p4CHdQ",
+    "title": "two women sitting at a table with drinks"
   },
   "media/img/ptak.webp": {
     "bytes": 38936,
@@ -14174,6 +14956,18 @@
     "size": "800x534",
     "source": "supplied"
   },
+  "media/img/sluchac.webp": {
+    "author": "Roselie",
+    "bytes": 127936,
+    "fingerprint": "20e9aacfb14aa7e4",
+    "licence": "Pixabay Content License",
+    "original_size": "1088x1280",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/statue-man-sitting-chair-2456036/",
+    "title": "statue, man, sitting, chair"
+  },
   "media/img/slyszec.webp": {
     "bytes": 172974,
     "check": {
@@ -14371,6 +15165,18 @@
     "prompt": "Two men greeting each other on a street, shaking hands and smiling, having just met. Morning daylight. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/spotkanie.webp": {
+    "author": "mwitt1337",
+    "bytes": 124852,
+    "fingerprint": "3ae5720e280776f0",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x800",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/meeting-business-architect-office-2284501/",
+    "title": "meeting, business, architect, office, team, plan, blueprints, teamwork, group, people, project, workplace, table, desk, meeting, meeting, meeting, business, business, business, business, business, architect, office, office, office, office, team, team, teamwork, project, workplace"
   },
   "media/img/sprzatac.webp": {
     "bytes": 124488,
@@ -14575,6 +15381,18 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/szef.webp": {
+    "author": "Icons8 Team",
+    "bytes": 54490,
+    "fingerprint": "168835816f0bce8f",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/man-holding-telephone-screaming-r-enAOPw8Rs",
+    "title": "man holding telephone screaming"
+  },
   "media/img/szesc.webp": {
     "bytes": 9964,
     "check": {
@@ -14730,6 +15548,18 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/tanczyc.webp": {
+    "author": "Hanna Lazar",
+    "bytes": 80340,
+    "fingerprint": "d5dd98f8e42e978d",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/couple-dancing-in-a-kitchen-doorway-1Nm3DpE8g-o",
+    "title": "Couple dancing in a kitchen doorway"
+  },
   "media/img/tani.webp": {
     "bytes": 84790,
     "check": {
@@ -14761,6 +15591,18 @@
     "prompt": "One modern smartphone lying face up on a plain wooden table, screen dark. Nothing else in frame. No readable text. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/telewizja.webp": {
+    "author": "afra32",
+    "bytes": 59320,
+    "fingerprint": "42d51d280d7ae83d",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x848",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/netflix-peliculas-youtube-digital-3733812/",
+    "title": "netflix, peliculas, youtube, digital, video, movie, internet, network, television, multimedia, technology, social, communication, web, app, global, marketing, information, networks, service, cinema, audiovisual, netflix, netflix, netflix, netflix, netflix, television"
   },
   "media/img/telewizor.webp": {
     "bytes": 40624,
@@ -15077,6 +15919,18 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/wakacje.webp": {
+    "author": "Merve Kalafat Yılmaz",
+    "bytes": 69608,
+    "fingerprint": "142f02ea34ec9604",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/woman-helps-child-at-the-beach-next-to-car-Hap65w0c9qQ",
+    "title": "Woman helps child at the beach next to car"
+  },
   "media/img/walizka.webp": {
     "author": "supplied by user",
     "bytes": 87046,
@@ -15142,6 +15996,18 @@
     "prompt": "A woman alone at her desk in a large empty open-plan office, all the lights off except her desk lamp, dawn just starting at the windows. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/wiadomosc.webp": {
+    "author": "ThorstenF",
+    "bytes": 49382,
+    "fingerprint": "cdabe4c58341e547",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x853",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/phone-business-person-lifestyle-4060860/",
+    "title": "phone, business, person, lifestyle, males, people, man, mobile, technology, suit, busy, smartphone, work, job, adult, phone, phone, business, mobile, mobile, suit, suit, suit, suit, smartphone, smartphone, job, job, job, job, job"
   },
   "media/img/wiatr.webp": {
     "bytes": 101390,
@@ -15281,6 +16147,18 @@
     "prompt": "A clear glass of water on a plain light surface, plain background, no text. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/wolny.webp": {
+    "author": "Toa Heftiba",
+    "bytes": 38290,
+    "fingerprint": "0aa4564818c7da42",
+    "licence": "Unsplash License",
+    "original_size": "1600x1101",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/woman-in-black-hijab-reading-book-9GFyyS-Rl2M",
+    "title": "woman in black hijab reading book"
   },
   "media/img/wracac.webp": {
     "bytes": 130098,
