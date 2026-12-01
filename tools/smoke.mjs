@@ -185,12 +185,27 @@ try {
               `${n.id} ${t} back shows parts`);
     }
   }
+  // back_note (the plural is uszy) is about the answer's form: backs only.
+  for (const n of deck.notes.filter(n => n.back_note)) {
+    for (const t of n.cards || []) {
+      check(!says(text(m.face(`${n.id}__${t}`, "front")), n.back_note),
+            `${n.id} ${t} front hides back_note`);
+      if (t !== "form")
+        check(says(text(m.face(`${n.id}__${t}`, "back")), n.back_note),
+              `${n.id} ${t} back shows back_note`);
+    }
+  }
   for (const n of deck.notes) {
     // Skipped where the English gloss IS the Polish word (park, park) — the
     // card is fine, the string check simply cannot tell them apart.
     if ((n.cards || []).includes("production") && n.gloss !== n.word) {
       const f = text(m.face(`${n.id}__production`, "front"));
       check(!says(f, n.word), `${n.id} production front hides the word`);
+      // ...and the form the gap wants, which is not always the headword. The
+      // check above passed "the plural is uszy" above "Pies ma duże ___."
+      const ans = (n.sentence || {}).answer;
+      if (ans && ans.toLowerCase() !== n.word.toLowerCase())
+        check(!says(f, ans), `${n.id} production front hides the gap's answer`);
     }
     if ((n.cards || []).includes("listening") && n.audio) {
       const f = text(m.face(`${n.id}__listening`, "front"));

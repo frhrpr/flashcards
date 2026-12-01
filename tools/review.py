@@ -62,6 +62,9 @@ def shown_hash(n, manifest):
     for rel in (n.get("image"), n.get("audio"), s.get("audio")):
         parts.append(rel or "")
         parts.append((manifest.get(rel) or {}).get("fingerprint", ""))
+    # Only when present, so adding the field left every other note's hash as it was.
+    if n.get("back_note"):
+        parts += ["back_note", n["back_note"]]
     return hashlib.sha256("\x00".join(parts).encode("utf-8")).hexdigest()[:16]
 
 
@@ -170,7 +173,7 @@ def build(notes, manifest, dest, name="review.html", write_state=True,
   <div class="pl">{esc(s.get('pl',''))}</div>
   <div class="en">{esc(s.get('en',''))}</div>
   <div class="gap">gap: {esc(s.get('gap',''))} &nbsp;→&nbsp; <b>{esc(s.get('answer',''))}</b>
-</div>{f'<div class="en">note: {esc(n["note"])}</div>' if n.get("note") else ""}{f'<div class="en">parts: {esc(n["parts"])}</div>' if n.get("parts") else ""}{(extra or {}).get(n["id"], "")}
+</div>{f'<div class="en">note: {esc(n["note"])}</div>' if n.get("note") else ""}{f'<div class="en">after answering: {esc(n["back_note"])}</div>' if n.get("back_note") else ""}{f'<div class="en">parts: {esc(n["parts"])}</div>' if n.get("parts") else ""}{(extra or {}).get(n["id"], "")}
   </div>
 </div>'''
 

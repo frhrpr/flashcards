@@ -1343,6 +1343,10 @@ const pieces = {
   image:   n => n.image
     ? `<img src="${esc(n.image)}" alt="${esc(n.image_alt || "")}">` : "",
   note:    n => n.note ? `<div class="note">${esc(n.note)}</div>` : "",
+  // About the form of the answer (the plural is uszy). Backs only: on the
+  // production front it would hand over the form the gap wants. The note is
+  // for telling a confusable pair apart, which he needs before answering.
+  back_note: n => n.back_note ? `<div class="note">${esc(n.back_note)}</div>` : "",
   // How the word is built (na + prawda). Backs only, every type: on any
   // front it would hand over the meaning, the word, or its spelling.
   parts:   n => n.parts ? `<div class="parts">${esc(n.parts)}</div>` : "",
@@ -1369,15 +1373,15 @@ const LAYOUT = {
   },
   recognition: {
     front: ["word", "audio", "ipa"],
-    back:  ["word", "audio", "ipa", "gloss", "image", "sentence", "note", "parts"],
+    back:  ["word", "audio", "ipa", "gloss", "image", "sentence", "note", "back_note", "parts"],
   },
   production: {
     front: ["image", "gloss", "note", "gapped"],
-    back:  ["word", "audio", "ipa", "image", "gloss", "sentence", "note", "parts"],
+    back:  ["word", "audio", "ipa", "image", "gloss", "sentence", "note", "back_note", "parts"],
   },
   listening: {
     front: ["audioOnly"],
-    back:  ["word", "audio", "ipa", "gloss", "image", "sentence", "note", "parts"],
+    back:  ["word", "audio", "ipa", "gloss", "image", "sentence", "note", "back_note", "parts"],
   },
 };
 

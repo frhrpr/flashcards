@@ -61,6 +61,7 @@ data; they do not build the app. Keep `index.html` a single static file.
 { "id": "kot",              // == a note_id in vocab.csv, [a-z0-9_]+
   "word": "kot", "gloss": "cat", "pos": "noun", "ipa": "kɔt",
   "note": null,             // English, short, only when it earns its place
+  "back_note": "the plural is uszy, not ucha",  // optional; backs only, see below
   "parts": "na + prawda (truth): 'in truth'",  // optional; how the word is built
   "image": "media/img/kot.webp",  // omit the key until the file exists
   "image_alt": "a cat",           // required whenever image is set
@@ -1027,6 +1028,17 @@ the other and says what distinguishes them. Where the student's own language
 already carries the distinction, say so: `znać`/`wiedzieć` cite Dutch
 *kennen*/*weten*, which is an exact match and does more than any English
 paraphrase can.
+
+**A note about the answer's form goes in `back_note`, never in `note`.**
+`note` is shown on the production front, which is right for its job: he
+needs *siadać, not siedzieć* before he answers. But "the plural is uszy, not
+ucha" sat above `Pies ma duże ___.` and handed over the answer, and
+`dziękować`'s note on *dziękuję* did the same above `___ ojcu.` (the teacher
+caught it, 2026-12-01). `back_note` is drawn on every back, in the same place
+and style, and on no front. So sort every new note by its job: separating a
+confusable pair goes in `note`, and explaining a form goes in `back_note`.
+`smoke.mjs` checks both fields' placement, and checks that the production front
+does not contain the gap's answer, which it did not do before.
 
 **A `note` must never name its own word.** It is shown on the production
 *front*, where the word is the answer — so `musieć: "stronger than móc, musieć

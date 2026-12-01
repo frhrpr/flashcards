@@ -11390,20 +11390,15 @@
     "title": "Friends laughing while watching a sports game at home"
   },
   "media/img/inny.webp": {
-    "bytes": 21388,
-    "check": {
-      "model": "gemini-flash-latest",
-      "problem": "",
-      "verdict": "ok",
-      "why": ""
-    },
-    "fingerprint": "43936e89f395b073",
-    "model": "gemini-2.5-flash-image",
-    "original_size": "1024x1024",
+    "author": "supplied by user",
+    "bytes": 120298,
+    "fingerprint": "f95fd0d60954b154",
+    "licence": "n/a",
+    "original": "inny-birds.webp",
+    "original_size": "1254x1254",
     "process_version": 1,
-    "prompt": "A row of black birds sitting on a wire, with one bright yellow bird among them. No text or lettering. Square image.",
     "size": "800x800",
-    "source": "generated"
+    "source": "supplied"
   },
   "media/img/isc.webp": {
     "bytes": 163050,
