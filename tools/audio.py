@@ -31,6 +31,66 @@ ENV_PATH = ROOT / ".env"
 
 VOICE_ID = "ErXwobaYiN019PkySvjV"
 VOICE_NAME = "Antoni"
+
+# Sentence voices (2026-12-02). Antoni read every sentence until then, and
+# still does for every sentence that has no `voice`: the fingerprint uses the
+# voice's id, so an unset voice hashes exactly as before and no existing clip
+# is ever re-recorded or un-approved by this. A new sentence, one whose clip
+# has never existed, is given a voice from SENTENCE_POOL when it is first
+# recorded, and the name is written into the sentence so it stays put.
+#
+# `sentence.speaker` ("f" or "m") limits the choice to that gender. Set it
+# whenever the sentence speaks in the first person with a gendered form:
+# byłam, zmęczona, sama (f); byłem, zmęczony, sam (m). `voice` can also be
+# set by hand to choose one outright.
+#
+# The teacher judges the voices on the review page. A voice that sounds bad
+# leaves SENTENCE_POOL but stays in VOICES, so clips already made with it
+# still resolve. All are English premade voices reading Polish; only Antoni,
+# Sarah and River had been heard in Polish before this.
+VOICES = {   # name: (voice id, gender)
+    "Antoni":  ("ErXwobaYiN019PkySvjV", "m"),
+    "George":  ("JBFqnCBsd6RMkjVDRZzb", "m"),
+    "Daniel":  ("onwK4e9ZLuTAKqWW03F9", "m"),
+    "Brian":   ("nPczCjzI2devNBz1zQrb", "m"),
+    "Sarah":   ("EXAVITQu4vr4xnSDxMaL", "f"),
+    "Alice":   ("Xb7hH8MSUJpSbSDYk0k2", "f"),
+    "Lily":    ("pFZP5JQG7iQjIQuC4Bku", "f"),
+    "Matilda": ("XrExE9yKIg1WjnnlVkGX", "f"),
+    "River":   ("SAz9YHcvj6GT2YYXdXww", "n"),
+}
+SENTENCE_POOL = ["Antoni", "George", "Daniel", "Brian",
+                 "Sarah", "Alice", "Lily", "Matilda", "River"]
+assert VOICE_NAME in VOICES and VOICES[VOICE_NAME][0] == VOICE_ID
+assert all(v in VOICES for v in SENTENCE_POOL)
+
+
+def sentence_voice(s):
+    """(name, id) of the voice a sentence is read in: its own, or Antoni."""
+    name = s.get("voice") or VOICE_NAME
+    if name not in VOICES:
+        die(f"unknown voice {name!r}; known: {', '.join(VOICES)}")
+    return name, VOICES[name][0]
+
+
+def pick_voice(nid, s, notes):
+    """A voice for a sentence recorded for the first time. Respects `speaker`,
+    then takes the voice used least so far among sentences that have one, so
+    the pool is spread evenly; ties are broken by the note id, so a dry run and
+    the real run choose alike."""
+    want = s.get("speaker")
+    if want not in (None, "f", "m"):
+        die(f"{nid}: speaker must be 'f' or 'm', not {want!r}")
+    cands = [v for v in SENTENCE_POOL if not want or VOICES[v][1] == want]
+    if not cands:
+        die(f"{nid}: no voice in SENTENCE_POOL for speaker {want!r}")
+    used = {v: 0 for v in cands}
+    for n in notes:
+        v = (n.get("sentence") or {}).get("voice")
+        if v in used:
+            used[v] += 1
+    h = int(hashlib.sha256(nid.encode()).hexdigest(), 16)
+    return min(cands, key=lambda v: (used[v], (h + cands.index(v)) % len(cands)))
 # Sentences: highest quality, and enough context to infer Polish unaided.
 SENTENCE_MODEL = "eleven_multilingual_v2"
 # Isolated words: language must be pinned, which multilingual_v2 cannot do.
@@ -126,7 +186,7 @@ def fetch_commons(word, dest_tmp):
     return {"source": "commons", "commons_file": name, **commons_meta(name)}
 
 
-def synthesise(key, text, model, lang=None, seed=None):
+def synthesise(key, text, model, lang=None, seed=None, voice_id=VOICE_ID):
     body = {"text": text, "model_id": model}
     if lang:
         body["language_code"] = lang
@@ -137,7 +197,7 @@ def synthesise(key, text, model, lang=None, seed=None):
     # every clip stale the moment the default changed.
     if seed is not None:
         body["seed"] = seed
-    req = urllib.request.Request(TTS_API + VOICE_ID, data=json.dumps(body).encode(),
+    req = urllib.request.Request(TTS_API + voice_id, data=json.dumps(body).encode(),
                                  headers={"xi-api-key": key, "Content-Type": "application/json",
                                           "Accept": "audio/mpeg"})
     try:
@@ -227,12 +287,22 @@ def plan(notes, only, tts_words):
         targets = [(n["word"], f"{n['id']}.mp3", n, "audio", "word", want)]
         s = n.get("sentence")
         if s and s.get("pl"):
+            rel = f"media/audio/{n['id']}__sentence.mp3"
+            # Never-recorded sentences get a voice now. One whose clip exists,
+            # or ever existed, keeps what it has, which is Antoni if unset.
+            if not s.get("voice") and rel not in manifest and not (ROOT / rel).exists():
+                s["voice"] = pick_voice(n["id"], s, notes)
+                s["_voice_new"] = True
             targets.append((s["pl"], f"{n['id']}__sentence.mp3", s, "audio", "sentence", "tts"))
         for text, name, holder, key, kind, want in targets:
             rel = f"media/audio/{name}"
             model = SENTENCE_MODEL if kind == "sentence" else WORD_MODEL
+            vname, vid = sentence_voice(holder) if kind == "sentence" else (VOICE_NAME, VOICE_ID)
+            if kind == "sentence" and holder.get("speaker") and VOICES[vname][1] != holder["speaker"]:
+                die(f"{n['id']}: speaker {holder['speaker']!r} but voice {vname} is "
+                    f"{ {'f': 'female', 'm': 'male', 'n': 'neutral'}[VOICES[vname][1]] }")
             fp = fingerprint(kind, want, text,
-                             VOICE_ID if want == "tts" else "commons",
+                             vid if want == "tts" else "commons",
                              model if want == "tts" else "-",
                              PROCESS_VERSION, NORM_MEAN_DB, NORM_PEAK_DB, TRIM_DB)
             entry = manifest.get(rel)
@@ -245,10 +315,10 @@ def plan(notes, only, tts_words):
             if entry and entry.get("fingerprint") == fp and (ROOT / rel).exists():
                 if holder.get(key) != rel:
                     jobs.append(dict(rel=rel, text=text, holder=holder, key=key, kind=kind,
-                                     want=want, fp=fp, note=n, relink=True))
+                                     want=want, fp=fp, note=n, relink=True, voice=vname))
                 continue
             jobs.append(dict(rel=rel, text=text, holder=holder, key=key, kind=kind,
-                             want=want, fp=fp, note=n, relink=False))
+                             want=want, fp=fp, note=n, relink=False, voice=vname))
     return jobs, manifest
 
 
@@ -275,13 +345,15 @@ def main():
     relink = [j for j in jobs if j["relink"]]
 
     print(f"words: {'TTS' if args.tts_words else 'Commons, falling back to TTS'}"
-          f"  |  sentences: {SENTENCE_MODEL}, voice {VOICE_NAME}")
+          f"  |  sentences: {SENTENCE_MODEL}, voice per sentence (unset = {VOICE_NAME})")
     if not todo and not relink:
         print("nothing to do — every clip is present and current")
         return 0
     for j in todo:
-        print(f"  build  {j['rel']:<38} {('commons?' if j['want']=='commons' else 'tts'):<9} "
-              f"{j['text'][:40]!r}")
+        how = ("commons?" if j["want"] == "commons"
+               else j["voice"] + (" (new)" if j["holder"].get("_voice_new") else "")
+               if j["kind"] == "sentence" else "tts")
+        print(f"  build  {j['rel']:<38} {how:<15} {j['text'][:40]!r}")
     for j in relink:
         print(f"  relink {j['rel']:<38} (file already correct)")
     tts_chars = sum(len(j["text"]) for j in todo if j["want"] == "tts")
@@ -290,6 +362,8 @@ def main():
     if not args.go:
         print("\ndry run. Re-run with --go.")
         return 0
+    for n in notes:   # chosen voices are kept only once a clip is made with them
+        (n.get("sentence") or {}).pop("_voice_new", None)
 
     key = load_key()
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
@@ -318,8 +392,10 @@ def main():
             else:
                 model = SENTENCE_MODEL if j["kind"] == "sentence" else WORD_MODEL
                 lang = None if j["kind"] == "sentence" else WORD_LANG
-                raw.write_bytes(synthesise(key, j["text"], model, lang, args.seed))
-                prov = {"source": "tts", "voice": VOICE_ID, "voice_name": VOICE_NAME,
+                vname = j["voice"] if j["kind"] == "sentence" else VOICE_NAME
+                raw.write_bytes(synthesise(key, j["text"], model, lang, args.seed,
+                                           VOICES[vname][0]))
+                prov = {"source": "tts", "voice": VOICES[vname][0], "voice_name": vname,
                             **({"seed": args.seed} if args.seed is not None else {}),
                         "model": model, **({"language_code": lang} if lang else {})}
             gain, before, after = postprocess(raw, tmp)

@@ -9,6 +9,9 @@ Warnings (exit 0) are things worth a human look. Run it after every edit:
 import csv, json, re, sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from audio import VOICES  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 NOTES, VOCAB = ROOT / "deck/notes.json", ROOT / "deck/vocab.csv"
 MANIFEST = ROOT / "media/manifest.json"
@@ -75,6 +78,14 @@ def check_sentence(nid, s, word, vocab, kind=None):
         if not s.get(field):
             err(nid, f"sentence.{field} is missing or empty")
             return
+    # Who reads it (see VOICES in audio.py). Unset means Antoni.
+    if s.get("speaker") not in (None, "f", "m"):
+        err(nid, f"sentence.speaker must be 'f' or 'm', not {s['speaker']!r}")
+    if s.get("voice") is not None:
+        if s["voice"] not in VOICES:
+            err(nid, f"sentence.voice {s['voice']!r} is not a voice audio.py knows")
+        elif s.get("speaker") in ("f", "m") and VOICES[s["voice"]][1] != s["speaker"]:
+            err(nid, f"sentence.speaker is {s['speaker']!r} but {s['voice']} is not")
     if "___" not in s["gap"]:
         err(nid, "sentence.gap has no ___ placeholder")
     # More than one blank is allowed, but only when every blank takes the same

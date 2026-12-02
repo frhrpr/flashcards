@@ -44,7 +44,8 @@ def source_label(manifest, rel):
     if m.get("source") == "tts":
         lang = " · lang pinned" if m.get("language_code") else ""
         why = " · no human recording" if m.get("why") else ""
-        return f"synthetic · {esc(m.get('model', '?'))}{lang}{why}"
+        voice = f" · voice {esc(m['voice_name'])}" if m.get("voice_name") else ""
+        return f"synthetic{voice} · {esc(m.get('model', '?'))}{lang}{why}"
     return '<span class="bad">no manifest entry</span>'
 
 

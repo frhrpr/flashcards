@@ -5,6 +5,7 @@
     python3 tools/listen.py lessons/<date>-sluchanie-<slug>.story.txt --go     # synthesise
     python3 tools/listen.py --index                                            # rebuild the list only
     python3 tools/listen.py <story> --go --retake     # ask for a new take of the whole story
+    python3 tools/listen.py <story> --go --voice Sarah  # read by another voice (audio.VOICES)
     python3 tools/listen.py <story> --go --per-sentence [--redo 3,7]   # the old way, see below
 
 **The default since 2026-10-25 is one take of the whole story** (`main_whole`):
@@ -73,7 +74,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audio  # noqa: E402  (load_key, TTS_API)
 from deckio import out_dir  # noqa: E402
 
-VOICE = "SAz9YHcvj6GT2YYXdXww"   # River
+VOICE = "SAz9YHcvj6GT2YYXdXww"   # River; main() replaces it with the episode's voice
+DEFAULT_VOICE = "River"
 MODEL = "eleven_turbo_v2_5"
 SETTINGS = {"stability": 0.6, "similarity_boost": 0.75, "speed": 0.85}
 SENT_GAP, PARA_GAP = 0.7, 1.5
@@ -231,6 +233,8 @@ def main():
     ap.add_argument("--redo", default="", help="sentence numbers to take again, e.g. 3,7")
     ap.add_argument("--per-sentence", action="store_true", help="the old way: one request per sentence")
     ap.add_argument("--retake", action="store_true", help="ask for a new take of the whole story")
+    ap.add_argument("--voice", help="who reads it, a name from audio.VOICES; "
+                    "remembered per episode in listen/voices.json (default River)")
     a = ap.parse_args()
     if a.index:
         write_index()
@@ -238,6 +242,27 @@ def main():
     if not a.story:
         ap.error("give a story file, or --index")
     paras = sentences(a.story)
+    # Each episode's voice is remembered in listen/voices.json (2026-12-02), so
+    # a later --redo or --retake keeps it without anyone having to recall it.
+    # Episodes made before that file existed are River, the default.
+    global VOICE
+    vpath = LISTEN / "voices.json"
+    vmap = json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else {}
+    slug = slug_of(a.story)
+    name = a.voice or vmap.get(slug, DEFAULT_VOICE)
+    if name not in audio.VOICES:
+        sys.exit(f"listen: unknown voice {name!r}; known: {', '.join(audio.VOICES)}")
+    # The voice an existing episode was made in: listed, or River from before.
+    current = vmap.get(slug, DEFAULT_VOICE if (LISTEN / f"{slug}.mp3").exists() else None)
+    if current and name != current and not a.retake:
+        sys.exit(f"listen: {slug} is read by {current}; add --retake to re-record it as {name}")
+    if a.per_sentence and current and name != current:
+        sys.exit("listen: --per-sentence caches takes without their voice; change voice in the default mode")
+    VOICE = audio.VOICES[name][0]
+    print(f"voice: {name}")
+    if a.go and (slug in vmap or name != DEFAULT_VOICE):
+        vmap[slug] = name
+        vpath.write_text(json.dumps(dict(sorted(vmap.items())), indent=2) + "\n", encoding="utf-8")
     if not a.per_sentence:
         return main_whole(a, paras)
     qs = questions(a.story)
@@ -321,7 +346,8 @@ def main_whole(a, paras):
     cache = parts_dir / "whole.json"
     text_key = json.dumps(paras, ensure_ascii=False)
     have = (not a.retake and cache.exists()
-            and json.loads(cache.read_text(encoding="utf-8")).get("paras") == text_key)
+            and json.loads(cache.read_text(encoding="utf-8")).get("paras") == text_key
+            and json.loads(cache.read_text(encoding="utf-8")).get("voice", audio.VOICES[DEFAULT_VOICE][0]) == VOICE)
     print(f"{len(flat)} sentences, {sum(map(len, flat))} characters; "
           + ("reusing the saved take" if have else "one new take"))
     if not a.go:
@@ -333,7 +359,7 @@ def main_whole(a, paras):
         mp3, times, para_of = base64.b64decode(saved["mp3"]), saved["times"], saved["para_of"]
     else:
         mp3, times, para_of = whole_take(audio.load_key(), paras)
-        cache.write_text(json.dumps({"paras": text_key, "times": times, "para_of": para_of,
+        cache.write_text(json.dumps({"paras": text_key, "voice": VOICE, "times": times, "para_of": para_of,
                                      "mp3": base64.b64encode(mp3).decode()}), encoding="utf-8")
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)

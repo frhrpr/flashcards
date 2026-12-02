@@ -13,7 +13,7 @@ ATTRIB_PATH = ROOT / "media/ATTRIBUTION.md"
 
 KEY_ORDER = ["id", "word", "gloss", "pos", "ipa", "note", "back_note", "parts", "image", "image_alt",
              "image_basis", "image_prompt", "audio", "sentence", "cards", "reviewed"]
-SENT_KEY_ORDER = ["pl", "en", "gap", "answer", "answer_lemma", "audio"]
+SENT_KEY_ORDER = ["pl", "en", "gap", "answer", "answer_lemma", "audio", "voice", "speaker"]
 
 # Everything the tools write for a person to open goes under one gitignored
 # root inside the repo. Windows reaches it as \\wsl.localhost\Ubuntu\home\

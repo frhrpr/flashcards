@@ -544,6 +544,11 @@ audio, not the words.
   first sentences together); that sounded stitched — tone reset, in-breaths
   at every join, and stray end-of-take blips — and the teacher chose the
   single take. `--per-sentence` still exists.
+  **`--voice <name>` reads an episode in another voice** (2026-12-02), and
+  `listen/voices.json` remembers it per episode, so a later retake keeps it.
+  Episodes 1–7 are River. Changing a finished episode's voice needs
+  `--retake`. Per-character voices in dialogue are not built: a take per
+  speaker would bring back the stitched sound the single take replaced.
 - **Own cast: Marek, Ania and their cat.** Not Sven and Ewa. A foreign name
   makes the model switch to English even when pinned to Polish — "Swen" got
   an English W. Reading stories keep their cast; a name on paper is harmless.
@@ -1203,6 +1208,20 @@ Deferred on purpose: 4 grades instead of 2, and a stats screen.
   (`ErXwobaYiN019PkySvjV`), `eleven_multilingual_v2`. Key in `.env`,
   gitignored. Free-tier keys **cannot use Voice Library voices via the API**,
   only certain built-ins.
+
+  **New sentences get varied voices, from 2026-12-02.** It was the teacher's
+  idea, and their workflow: they catch a bad voice while reviewing a batch.
+  `VOICES` and `SENTENCE_POOL` in `audio.py` list them, four male, four female
+  and River, all English premade voices reading Polish. A sentence's
+  `voice` is stored on it. **Unset means Antoni and hashes exactly as
+  before**, so no existing clip was re-recorded or un-approved, and the teacher
+  asked that nothing existing change. A voice is picked only for a clip that
+  has never existed, so a corrected old sentence also stays Antoni. Set
+  `sentence.speaker` (`f`/`m`) on any first-person sentence with a gendered
+  form (*byłam*, *zmęczony*), and the pick keeps to that gender. The validator
+  refuses a mismatch. The review page names the voice on every sentence. When
+  the teacher rejects a voice, take it out of `SENTENCE_POOL` but leave it in
+  `VOICES`.
 
   Synthesised **words** work, mostly. Nineteen of them are in the deck and
   only one has ever been objected to. The model is already right and is not
