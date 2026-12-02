@@ -296,6 +296,25 @@ notes`. `status` is `queued` → `known` → `carded`.
   eight cards a day to nine, which moves the one-year load from ~13.8 to
   ~16.7 min/day. The lever for spending less is `NEW_WORDS_PER_DAY`, not the
   sibling headroom — cutting the headroom only hides the shortfall again.
+- **A profile can choose its own new-words-per-day: ⚙ Settings, 1 to 5.**
+  Added 2026-12-02, when a friend of the teacher's started using the site;
+  shown to every profile, Evert's included, by the teacher's choice. Stored as
+  `settings: {newWords, at}` on the learner's own document, so it follows them
+  across devices and touches nobody else. `NEW_WORDS_PER_DAY` stays as the
+  default, and `progress.py` reports a profile's own rate and when it changed.
+
+  **Only the word rate is offered, and the card total follows it**:
+  `cardsForWords(w) = 10 + 3 * (w - 3)`, three cards a word plus the same one
+  of headroom that ten is to three. Exposing the card total on its own would
+  make the backlog described in the intake point above one tap away. Scheduling,
+  relearning and retirement are not settings: they were measured, and a knob
+  on them would mostly let someone make them worse. Other candidates were
+  discussed (card types on/off, ear training on/off, IPA) and deliberately
+  left out for now.
+
+  The budgets are worked out once at load, so Save reloads the page. A test
+  or peek session shows the sheet with its buttons disabled.
+
 - **Conjugation drills are notes with `kind: "form"`.** `być` and `mieć` are
   his worst cards precisely because the deck teaches a headword he will never
   utter — he says *jestem*, *jest*, *są*. Each form is therefore its own note

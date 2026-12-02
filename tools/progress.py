@@ -84,7 +84,8 @@ def load_remote(key, user):
     return (doc["name"].split("/")[-1], fields.get("cards") or {},
             fields.get("log") or [], fields.get("ear") or {},
             fields.get("done") or {}, fields.get("hints") or {}, withdrawn,
-            fields.get("listen") or {}, fields.get("reading") or {})
+            fields.get("listen") or {}, fields.get("reading") or {},
+            fields.get("settings") or {})
 
 
 def retire_ivl():
@@ -202,7 +203,7 @@ def sessions(log):
     return out
 
 
-def analyse(cards, log, notes, done, hints, withdrawn=None):
+def analyse(cards, log, notes, done, hints, withdrawn=None, settings=None):
     global RETIRE_IVL
     RETIRE_IVL = retire_ivl()
     withdrawn = withdrawn or {}
@@ -271,7 +272,12 @@ def analyse(cards, log, notes, done, hints, withdrawn=None):
     # How much new vocabulary is left. Conjugation drills are not new words —
     # they draw on the sibling allowance — so they are excluded, exactly as
     # the app excludes them from the daily word budget.
-    rate = intake_rate()
+    # The app's default, unless this learner chose their own in the settings
+    # sheet. A value the app would not accept falls back the same way it does.
+    rate, own_rate = intake_rate(), None
+    chosen = (settings or {}).get("newWords")
+    if isinstance(chosen, (int, float)) and 1 <= chosen <= 5:
+        rate = own_rate = int(chosen)
     unseen = [n for n in notes
               if n.get("kind") != "form" and n["id"] not in started_notes]
     runway = len(unseen) / rate if rate else 0
@@ -330,7 +336,8 @@ def analyse(cards, log, notes, done, hints, withdrawn=None):
         usual_hour=hours.most_common(1)[0][0] if hours else None,
         last_seen=days[-1] if days else None, today=today,
         type_of=type_of, reviews=len(log), vocab_reviews=len(vocab), light=light,
-        unseen=len(unseen), runway=runway, rate=rate, hints=hint_days,
+        unseen=len(unseen), runway=runway, rate=rate,
+        own_rate=own_rate, rate_set=(settings or {}).get("at"), hints=hint_days,
         records=records, total_cards=sum(len(n.get("cards", [])) for n in notes),
     )
 
@@ -399,6 +406,10 @@ def report(uid, a, e):
           + "THE DECK NEEDS NEW WORDS.")
     else:
         p(f"  new words     {a['unseen']} left, about {a['runway']:.0f} days at {a['rate']}/day")
+    if a["own_rate"] is not None:
+        when = (f" on {fmt_day(a['rate_set'])}"
+                if isinstance(a["rate_set"], (int, float)) else "")
+        p(f"                their own setting, changed{when}; the default is {intake_rate()}")
     b = a["buckets"]
     p(f"  maturity      {b['learning']} learning, {b['young']} young, {b['mature']} mature"
       + (f", {b['retired']} retired" if b["retired"] else ""))
@@ -682,10 +693,10 @@ def main():
                   f"{len(f.get('cards') or {}):>4} cards  {len(f.get('log') or []):>5} reviews")
         return 0
 
-    uid, cards, log, ear, done, hints, withdrawn, listen, reading = load_remote(key, args.user)
+    uid, cards, log, ear, done, hints, withdrawn, listen, reading, settings = load_remote(key, args.user)
     notes = json.loads((ROOT / "deck/notes.json").read_text(encoding="utf-8"))["notes"]
     spell, sound, label = ear_content()
-    a = analyse(cards, log, notes, done, hints, withdrawn)
+    a = analyse(cards, log, notes, done, hints, withdrawn, settings)
     e = analyse_ear(ear, log, spell, sound, label)
     report(uid, a, e)
     report_listen(listen)

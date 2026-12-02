@@ -112,6 +112,10 @@ button{font-family:inherit;cursor:pointer;border-radius:4px}
 .urge-note{margin:0 0 .2rem;padding:.6rem .8rem;background:var(--card);
   border-left:2px solid var(--ok);color:var(--dim);font-size:.8rem;line-height:1.5}
 /* The drill is an <a>, not a <button>, so it needs the type reset too. */
+.lighter.settings-link{margin-top:1.5rem;text-align:center}
+.set-words button.on{border-color:var(--ink)}
+.set-words button:disabled{opacity:.5}
+.set-why{color:var(--dim);font-size:.82rem;line-height:1.5;margin-top:.8rem}
 .lighter.drill{text-decoration:none;text-align:center;margin-top:.6rem}
 
 /* ── listening ────────────────────────────────────────────────────── */
@@ -548,6 +552,16 @@ function typesFor(note){
 const NEW_WORDS_PER_DAY = 3;
 const NEW_CARDS_PER_DAY = 10;
 const FIRST_SESSION_WORDS = 10;
+/* Those two are the defaults. A profile can choose its own word rate in the
+   settings sheet (2026-12-02, when a second learner started), stored as
+   `settings: {newWords, at}` on that learner's document. Only the word
+   rate is offered. The card total follows it at three cards a word, plus the
+   one of headroom that ten is to three: siblings arrive at about two a word
+   for ever, and a card budget set below the arrival rate is the backlog
+   described above. Exposing the card total separately would make that
+   mistake one tap away. */
+const NEW_WORDS_CHOICES = [1, 2, 3, 4, 5];
+const cardsForWords = w => NEW_CARDS_PER_DAY + 3 * (w - NEW_WORDS_PER_DAY);
 
 /* Firestore caps a document at 1 MiB. We warn well before that; see
    logBytes() for why the estimate errs high. */
@@ -680,6 +694,8 @@ let listenStates = {};
 /* Reading stories: read through, first answer per question, finished, and
    how often each headword was tapped. Outside the log for the same reason. */
 let readingStates = {};
+/* Per-profile choices from the settings sheet. Only `newWords` so far. */
+let settings = {};
 let docExists = false;
 try {
   const snap = await getDoc(docRef);
@@ -692,6 +708,7 @@ try {
   extraRuns = docExists ? (snap.data().extra || {}) : {};
   listenStates = docExists ? (snap.data().listen || {}) : {};
   readingStates = docExists ? (snap.data().reading || {}) : {};
+  settings  = docExists ? (snap.data().settings || {}) : {};
 } catch (e) {
   showError("Couldn't reach Firestore.\n\n" + e.message +
     "\n\nCheck: the config is correct, Firestore is enabled, and the\n" +
@@ -728,10 +745,14 @@ const wordsToday = Object.values(firstSeen).filter(d => d === t).length;
 const siblingsToday = Object.entries(cardStates)
   .filter(([k, st]) => st.introduced === t && firstSeen[noteOf(k)] < t).length;
 const everStudied = reviewLog.length > 0;
+// A stored value outside the choices (edited by hand, or a choice since
+// withdrawn) falls back to the default rather than to something unplanned.
+const newWordsPerDay = NEW_WORDS_CHOICES.includes(settings.newWords)
+  ? settings.newWords : NEW_WORDS_PER_DAY;
 const wordBudget = Math.max(0,
-  (everStudied ? NEW_WORDS_PER_DAY : FIRST_SESSION_WORDS) - wordsToday);
+  (everStudied ? newWordsPerDay : FIRST_SESSION_WORDS) - wordsToday);
 const cardBudget = Math.max(0,
-  (everStudied ? NEW_CARDS_PER_DAY : FIRST_SESSION_WORDS)
+  (everStudied ? cardsForWords(newWordsPerDay) : FIRST_SESSION_WORDS)
   - wordsToday - siblingsToday);
 
 /* Order. Sorting by due date alone left the sequence identical every
@@ -962,7 +983,7 @@ async function firstWrite(){
   await write.set(docRef, {
     cards: cardStates, ear: earStates, done: doneDays, hints: hintOpens,
     extra: extraRuns, listen: listenStates, reading: readingStates,
-    log: reviewLog, logBytes: logBytes(), updated: Date.now()
+    settings, log: reviewLog, logBytes: logBytes(), updated: Date.now()
   });
   docExists = true;
 }
@@ -2004,6 +2025,59 @@ function addHintBtn(){
   appEl.appendChild(b);
 }
 
+/* ── settings ──────────────────────────────────────────────────────
+   One choice so far: new words per day (asked 2026-12-02). The budgets are
+   worked out once, when the page loads, so a saved change reloads the page
+   rather than patching today's queue in place. A read-only session shows the
+   sheet but cannot save, and says so. */
+function openSettings(){
+  const cur = newWordsPerDay;
+  let pick = cur;
+  const el = document.createElement("div");
+  el.className = "sheet";
+  const choices = () => NEW_WORDS_CHOICES.map(n =>
+    `<button data-n="${n}" class="${n === pick ? "on" : ""}"${READ_ONLY ? " disabled" : ""}>` +
+    `<span class="w">${n}</span>` +
+    `<span class="s">${n === NEW_WORDS_PER_DAY ? "usual" : "&nbsp;"}</span></button>`).join("");
+  el.innerHTML = `
+    <div class="sheet-in">
+      <h3>New words per day</h3>
+      <div class="three-up set-words">${choices()}</div>
+      <p class="set-why">Each new word brings three cards over its first week, and
+      a few reviews a month after that. More words a day means longer sessions,
+      starting about a week later.</p>
+      ${READ_ONLY ? `<p class="set-why">This session does not save, so this
+      cannot be changed here.</p>` : ""}
+      <p class="set-why" id="set-err"></p>
+      <button class="close" id="set-save">${READ_ONLY ? "Back" : "Save"}</button>
+      ${READ_ONLY ? "" : `<button class="lighter" id="set-back">Cancel</button>`}
+    </div>`;
+  document.body.appendChild(el);
+  const wire = () => el.querySelectorAll("[data-n]").forEach(b =>
+    b.addEventListener("click", () => {
+      pick = Number(b.dataset.n);
+      el.querySelector(".set-words").innerHTML = choices();
+      wire();
+    }));
+  wire();
+  const back = el.querySelector("#set-back");
+  if (back) back.addEventListener("click", () => el.remove());
+  el.querySelector("#set-save").addEventListener("click", async () => {
+    if (READ_ONLY || pick === cur) return el.remove();
+    settings = { ...settings, newWords: pick, at: Date.now() };
+    try {
+      await (docExists
+        ? write.update(docRef, "settings", settings, "updated", Date.now())
+        : firstWrite());
+      location.reload();
+    } catch (e) {
+      console.error("settings save failed", e);
+      el.querySelector("#set-err").textContent =
+        "Could not save — check the connection and try again.";
+    }
+  });
+}
+
 /* ══ listening ═════════════════════════════════════════════════════
    Short stories read by TTS, with multiple-choice questions. The list is
    listen/episodes.json, generated by tools/listen.py from the story files;
@@ -2464,6 +2538,13 @@ function renderLanding(){
   const gx = $("#go-extra");
   if (gx) gx.addEventListener("click", startExtra);
   addHintBtn();
+  // Last on the page: the least often wanted thing on it.
+  const gs = document.createElement("button");
+  gs.className = "lighter settings-link";
+  gs.id = "go-settings";
+  gs.textContent = "⚙ Settings";
+  gs.addEventListener("click", openSettings);
+  appEl.appendChild(gs);
 }
 
 /* ══ boot ══════════════════════════════════════════════════════════ */
