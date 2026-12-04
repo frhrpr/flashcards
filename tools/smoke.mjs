@@ -175,6 +175,9 @@ try {
     return want.length > 0 &&
       hay.some((_, i) => want.every((w, j) => hay[i + j] === w));
   };
+  const englishInGlosses = new Set(deck.notes.flatMap(n => toks(n.gloss || "")));
+  const otherHeads = [...new Set(deck.notes.filter(n => n.kind !== "form").map(n => n.word))]
+    .filter(w => w !== "nie" && !englishInGlosses.has(w.toLowerCase()));
   // parts (na + prawda) are back-only on every type, and must reach the back.
   for (const n of deck.notes.filter(n => n.parts)) {
     for (const t of n.cards || []) {
@@ -206,6 +209,20 @@ try {
       const ans = (n.sentence || {}).answer;
       if (ans && ans.toLowerCase() !== n.word.toLowerCase())
         check(!says(f, ans), `${n.id} production front hides the gap's answer`);
+    }
+    // A production front's note never names another Polish word (2026-12-04,
+    // the teacher's rule). "One trip, right now, is iść" on chodzić's front
+    // turns the card into "the other one from iść": he answers from the pair,
+    // not from the meaning. The front separates by meaning or by Dutch; the
+    // rival goes in back_note, where seeing it after answering is useful.
+    // Exempt: nie ("always with nie" is grammar, not a rival), and headwords
+    // spelled like an English word in some gloss (list, film, park), which
+    // the string check cannot tell from the English.
+    if ((n.cards || []).includes("production") && n.note) {
+      const named = otherHeads.filter(w => w !== n.word && says(n.note, w));
+      check(named.length === 0,
+            `${n.id} production front names no other Polish word` +
+            (named.length ? ` (names ${named.join(", ")})` : ""));
     }
     if ((n.cards || []).includes("listening") && n.audio) {
       const f = text(m.face(`${n.id}__listening`, "front"));
