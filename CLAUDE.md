@@ -496,8 +496,19 @@ notes`. `status` is `queued` → `known` → `carded`.
   **Standing rule (asked 2026-10-24): every word proposed for carding is put
   to that test, and the proposal says which card types each word gets.** Not
   a footnote for the odd case — a line per batch, naming any word that loses
-  production and why. Both failures count: two Polish answers to one gloss,
-  and one Polish word with no reliable English cue.
+  production and why.
+
+  **Amended 2026-12-04: a shared English gloss no longer costs a word its
+  production card.** The teacher's reasoning: he is Dutch, English is not
+  the language he thinks in, and two Polish words meaning the same in English
+  is not a problem in itself. Separate them with the gloss instead, e.g.
+  `zgubić` "to lose (something)" beside `przegrać` "to lose (a game)". A
+  bracket, the picture and the sentence on the front all do that job. Where
+  Dutch makes the distinction (*kennen*/*weten*, *gaan zitten*/*zitten*), it
+  is solved outright. The four notes above that lost production to a shared
+  gloss are reconsidered one at a time, not restored wholesale. The
+  no-stable-cue test (`już`, `chyba`) is a different failure and still
+  stands.
 
   **Do not drop production because a card is hard.** A low production score
   on a fair cue (`włączyć`, `wysoki`, `ciężki`) is memory or interference,

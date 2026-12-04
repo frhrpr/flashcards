@@ -10532,7 +10532,7 @@
     {
       "id": "zgubic",
       "word": "zgubić",
-      "gloss": "to lose",
+      "gloss": "to lose (something)",
       "pos": "verb",
       "ipa": "ˈzɡubʲit͡ɕ",
       "note": null,
@@ -16755,6 +16755,688 @@
       ],
       "reviewed": true,
       "image_query": "dark storm clouds in the sky"
+    },
+    {
+      "id": "dzialac",
+      "word": "działać",
+      "gloss": "to work, function (of a machine)",
+      "pos": "verb",
+      "ipa": "ˈd͡ʑawat͡ɕ",
+      "note": null,
+      "image": "media/img/dzialac.webp",
+      "image_alt": "a man with his head in his hands in front of a laptop",
+      "image_basis": "sentence",
+      "audio": "media/audio/dzialac.mp3",
+      "sentence": {
+        "pl": "Komputer znowu nie działa!",
+        "en": "The computer isn't working again!",
+        "gap": "Komputer znowu nie ___!",
+        "answer": "działa",
+        "answer_lemma": "działać",
+        "audio": "media/audio/dzialac__sentence.mp3",
+        "voice": "Brian",
+        "lemmas": [
+          "komputer",
+          "znowu",
+          "nie",
+          "działać"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "frustrated man at a computer that is not working"
+    },
+    {
+      "id": "kanapa",
+      "word": "kanapa",
+      "gloss": "sofa",
+      "pos": "noun",
+      "ipa": "kaˈnapa",
+      "note": null,
+      "image": "media/img/kanapa.webp",
+      "image_alt": "a cat asleep on a brown sofa",
+      "image_basis": "sentence",
+      "audio": "media/audio/kanapa.mp3",
+      "sentence": {
+        "pl": "Kot śpi na kanapie.",
+        "en": "The cat is sleeping on the sofa.",
+        "gap": "Kot śpi na ___.",
+        "answer": "kanapie",
+        "answer_lemma": "kanapa",
+        "audio": "media/audio/kanapa__sentence.mp3",
+        "voice": "River",
+        "lemmas": [
+          "kot",
+          "spać",
+          "na",
+          "kanapa"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "cat sleeping on a sofa"
+    },
+    {
+      "id": "lustro",
+      "word": "lustro",
+      "gloss": "mirror",
+      "pos": "noun",
+      "ipa": "ˈlustrɔ",
+      "note": null,
+      "image": "media/img/lustro.webp",
+      "image_alt": "a man looking into an old framed mirror",
+      "image_basis": "sentence",
+      "audio": "media/audio/lustro.mp3",
+      "sentence": {
+        "pl": "Rano patrzę w lustro.",
+        "en": "In the morning I look in the mirror.",
+        "gap": "Rano patrzę w ___.",
+        "answer": "lustro",
+        "answer_lemma": "lustro",
+        "audio": "media/audio/lustro__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "rano",
+          "patrzeć",
+          "w",
+          "lustro"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man looking at himself in a bathroom mirror"
+    },
+    {
+      "id": "szafa",
+      "word": "szafa",
+      "gloss": "wardrobe",
+      "pos": "noun",
+      "ipa": "ˈʂafa",
+      "note": null,
+      "image": "media/img/szafa.webp",
+      "image_alt": "an open wardrobe with clothes on hangers",
+      "image_basis": "sentence",
+      "audio": "media/audio/szafa.mp3",
+      "sentence": {
+        "pl": "Kurtka jest w szafie.",
+        "en": "The jacket is in the wardrobe.",
+        "gap": "Kurtka jest w ___.",
+        "answer": "szafie",
+        "answer_lemma": "szafa",
+        "audio": "media/audio/szafa__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "kurtka",
+          "być",
+          "w",
+          "szafa"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "open wardrobe with clothes hanging"
+    },
+    {
+      "id": "prysznic",
+      "word": "prysznic",
+      "gloss": "shower",
+      "pos": "noun",
+      "ipa": "ˈprɨʂɲit͡s",
+      "note": null,
+      "image": "media/img/prysznic.webp",
+      "image_alt": "a shower in a tiled bathroom",
+      "image_basis": "sentence",
+      "audio": "media/audio/prysznic.mp3",
+      "sentence": {
+        "pl": "Rano biorę prysznic.",
+        "en": "In the morning I take a shower.",
+        "gap": "Rano biorę ___.",
+        "answer": "prysznic",
+        "answer_lemma": "prysznic",
+        "audio": "media/audio/prysznic__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "rano",
+          "brać",
+          "prysznic"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "shower running in a bathroom"
+    },
+    {
+      "id": "recznik",
+      "word": "ręcznik",
+      "gloss": "towel",
+      "pos": "noun",
+      "ipa": "ˈrɛnt͡ʂɲik",
+      "note": null,
+      "image": "media/img/recznik.webp",
+      "image_alt": "a towel hanging on a bathroom door",
+      "image_basis": "sentence",
+      "audio": "media/audio/recznik.mp3",
+      "sentence": {
+        "pl": "Gdzie jest mój ręcznik?",
+        "en": "Where is my towel?",
+        "gap": "Gdzie jest mój ___?",
+        "answer": "ręcznik",
+        "answer_lemma": "ręcznik",
+        "audio": "media/audio/recznik__sentence.mp3",
+        "voice": "Antoni",
+        "lemmas": [
+          "gdzie",
+          "być",
+          "mój",
+          "ręcznik"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "towels hanging in a bathroom"
+    },
+    {
+      "id": "szary",
+      "word": "szary",
+      "gloss": "grey",
+      "pos": "adjective",
+      "ipa": "ˈʂarɨ",
+      "note": null,
+      "image": "media/img/szary.webp",
+      "image_alt": "a grey cat",
+      "image_basis": "sentence",
+      "audio": "media/audio/szary.mp3",
+      "sentence": {
+        "pl": "Mój kot jest szary.",
+        "en": "My cat is grey.",
+        "gap": "Mój kot jest ___.",
+        "answer": "szary",
+        "answer_lemma": "szary",
+        "audio": "media/audio/szary__sentence.mp3",
+        "voice": "River",
+        "lemmas": [
+          "mój",
+          "kot",
+          "być",
+          "szary"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "grey cat"
+    },
+    {
+      "id": "brazowy",
+      "word": "brązowy",
+      "gloss": "brown",
+      "pos": "adjective",
+      "ipa": "brɔ̃ˈzɔvɨ",
+      "note": null,
+      "image": "media/img/brazowy.webp",
+      "image_alt": "a brown dog",
+      "image_basis": "sentence",
+      "audio": "media/audio/brazowy.mp3",
+      "sentence": {
+        "pl": "Mój pies jest brązowy.",
+        "en": "My dog is brown.",
+        "gap": "Mój pies jest ___.",
+        "answer": "brązowy",
+        "answer_lemma": "brązowy",
+        "audio": "media/audio/brazowy__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "mój",
+          "pies",
+          "być",
+          "brązowy"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "brown dog"
+    },
+    {
+      "id": "trzydziesci",
+      "word": "trzydzieści",
+      "gloss": "thirty",
+      "pos": "numeral",
+      "ipa": "tʂɨˈd͡ʑɛɕt͡ɕi",
+      "note": null,
+      "image": "media/img/trzydziesci.webp",
+      "image_alt": "a 30 painted on a road",
+      "image_basis": "word",
+      "audio": "media/audio/trzydziesci.mp3",
+      "sentence": {
+        "pl": "Ta koszula kosztuje trzydzieści złotych.",
+        "en": "This shirt costs thirty złoty.",
+        "gap": "Ta koszula kosztuje ___ złotych.",
+        "answer": "trzydzieści",
+        "answer_lemma": "trzydzieści",
+        "audio": "media/audio/trzydziesci__sentence.mp3",
+        "voice": "Daniel",
+        "lemmas": [
+          "ten",
+          "koszula",
+          "kosztować",
+          "trzydzieści",
+          "złoty"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "number 30"
+    },
+    {
+      "id": "piecdziesiat",
+      "word": "pięćdziesiąt",
+      "gloss": "fifty",
+      "pos": "numeral",
+      "ipa": "pʲjɛɲˈd͡ʑɛɕɔnt",
+      "note": null,
+      "image": "media/img/piecdziesiat.webp",
+      "image_alt": "a 50 painted on a tree trunk",
+      "image_basis": "word",
+      "audio": "media/audio/piecdziesiat.mp3",
+      "sentence": {
+        "pl": "Mój ojciec ma pięćdziesiąt lat.",
+        "en": "My father is fifty.",
+        "gap": "Mój ojciec ma ___ lat.",
+        "answer": "pięćdziesiąt",
+        "answer_lemma": "pięćdziesiąt",
+        "audio": "media/audio/piecdziesiat__sentence.mp3",
+        "voice": "Brian",
+        "lemmas": [
+          "mój",
+          "ojciec",
+          "mieć",
+          "pięćdziesiąt",
+          "rok"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "number 50"
+    },
+    {
+      "id": "bogaty",
+      "word": "bogaty",
+      "gloss": "rich",
+      "pos": "adjective",
+      "ipa": "bɔˈɡatɨ",
+      "note": null,
+      "image": "media/img/bogaty.webp",
+      "image_alt": "a man in a suit beside a luxury car outside a villa",
+      "image_basis": "sentence",
+      "audio": "media/audio/bogaty.mp3",
+      "sentence": {
+        "pl": "Mój sąsiad jest bardzo bogaty.",
+        "en": "My neighbour is very rich.",
+        "gap": "Mój sąsiad jest bardzo ___.",
+        "answer": "bogaty",
+        "answer_lemma": "bogaty",
+        "audio": "media/audio/bogaty__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "mój",
+          "sąsiad",
+          "być",
+          "bardzo",
+          "bogaty"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "rich man next to a luxury car"
+    },
+    {
+      "id": "biedny",
+      "word": "biedny",
+      "gloss": "poor",
+      "pos": "adjective",
+      "ipa": "ˈbʲɛdnɨ",
+      "note": null,
+      "image": "media/img/biedny.webp",
+      "image_alt": "a wet cat sitting in the rain at night",
+      "image_basis": "sentence",
+      "audio": "media/audio/biedny.mp3",
+      "sentence": {
+        "pl": "Biedny kot! Jest mokry i głodny.",
+        "en": "Poor cat! It is wet and hungry.",
+        "gap": "___ kot! Jest mokry i głodny.",
+        "answer": "Biedny",
+        "answer_lemma": "biedny",
+        "audio": "media/audio/biedny__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "biedny",
+          "kot",
+          "być",
+          "mokry",
+          "i",
+          "głodny"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "wet cat in the rain"
+    },
+    {
+      "id": "policjant",
+      "word": "policjant",
+      "gloss": "police officer",
+      "pos": "noun",
+      "ipa": "pɔˈlʲit͡sjant",
+      "note": null,
+      "image": "media/img/policjant.webp",
+      "image_alt": "a police officer in a busy street",
+      "image_basis": "sentence",
+      "audio": "media/audio/policjant.mp3",
+      "sentence": {
+        "pl": "Policjant stoi na ulicy.",
+        "en": "A police officer is standing in the street.",
+        "gap": "___ stoi na ulicy.",
+        "answer": "Policjant",
+        "answer_lemma": "policjant",
+        "audio": "media/audio/policjant__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "policjant",
+          "stać",
+          "na",
+          "ulica"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "police officer standing in a city street"
+    },
+    {
+      "id": "plecy",
+      "word": "plecy",
+      "gloss": "back (of the body)",
+      "pos": "noun",
+      "ipa": "ˈplɛt͡sɨ",
+      "note": null,
+      "image": "media/img/plecy.webp",
+      "image_alt": "a man holding his aching back",
+      "image_basis": "sentence",
+      "audio": "media/audio/plecy.mp3",
+      "sentence": {
+        "pl": "Bolą mnie plecy.",
+        "en": "My back hurts.",
+        "gap": "Bolą mnie ___.",
+        "answer": "plecy",
+        "answer_lemma": "plecy",
+        "audio": "media/audio/plecy__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "boleć",
+          "ja",
+          "plecy"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man holding his aching lower back"
+    },
+    {
+      "id": "skarpetki",
+      "word": "skarpetki",
+      "gloss": "socks",
+      "pos": "noun",
+      "ipa": "skarˈpɛtkʲi",
+      "note": null,
+      "image": "media/img/skarpetki.webp",
+      "image_alt": "feet in patterned woolly socks",
+      "image_basis": "sentence",
+      "audio": "media/audio/skarpetki.mp3",
+      "sentence": {
+        "pl": "Zimą noszę ciepłe skarpetki.",
+        "en": "In winter I wear warm socks.",
+        "gap": "Zimą noszę ciepłe ___.",
+        "answer": "skarpetki",
+        "answer_lemma": "skarpetki",
+        "audio": "media/audio/skarpetki__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "zima",
+          "nosić",
+          "ciepły",
+          "skarpetki"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "feet in warm woolly socks"
+    },
+    {
+      "id": "weekend",
+      "word": "weekend",
+      "gloss": "weekend",
+      "pos": "noun",
+      "ipa": "ˈwikɛnt",
+      "note": null,
+      "image": "media/img/weekend.webp",
+      "image_alt": "a woman in bed with a mug of coffee",
+      "image_basis": "sentence",
+      "audio": "media/audio/weekend.mp3",
+      "sentence": {
+        "pl": "W weekend nie pracuję.",
+        "en": "At the weekend I don't work.",
+        "gap": "W ___ nie pracuję.",
+        "answer": "weekend",
+        "answer_lemma": "weekend",
+        "audio": "media/audio/weekend__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "w",
+          "weekend",
+          "nie",
+          "pracować"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "relaxed weekend morning in bed with coffee"
+    },
+    {
+      "id": "lekarstwo",
+      "word": "lekarstwo",
+      "gloss": "medicine",
+      "pos": "noun",
+      "ipa": "lɛˈkarstfɔ",
+      "note": null,
+      "image": "media/img/lekarstwo.webp",
+      "image_alt": "pills spilling out of a medicine bottle",
+      "image_basis": "sentence",
+      "audio": "media/audio/lekarstwo.mp3",
+      "sentence": {
+        "pl": "Kupuję lekarstwo w aptece.",
+        "en": "I am buying medicine at the chemist.",
+        "gap": "Kupuję ___ w aptece.",
+        "answer": "lekarstwo",
+        "answer_lemma": "lekarstwo",
+        "audio": "media/audio/lekarstwo__sentence.mp3",
+        "voice": "Daniel",
+        "lemmas": [
+          "kupować",
+          "lekarstwo",
+          "w",
+          "apteka"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "pills and a medicine bottle"
+    },
+    {
+      "id": "jedzenie",
+      "word": "jedzenie",
+      "gloss": "food",
+      "pos": "noun",
+      "ipa": "jɛˈd͡zɛɲɛ",
+      "note": null,
+      "image": "media/img/jedzenie.webp",
+      "image_alt": "a table full of dishes of food",
+      "image_basis": "sentence",
+      "audio": "media/audio/jedzenie.mp3",
+      "sentence": {
+        "pl": "Polskie jedzenie jest bardzo smaczne.",
+        "en": "Polish food is very tasty.",
+        "gap": "Polskie ___ jest bardzo smaczne.",
+        "answer": "jedzenie",
+        "answer_lemma": "jedzenie",
+        "audio": "media/audio/jedzenie__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "polski",
+          "jedzenie",
+          "być",
+          "bardzo",
+          "smaczny"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "table full of food dishes"
+    },
+    {
+      "id": "rzadko",
+      "word": "rzadko",
+      "gloss": "rarely",
+      "pos": "adverb",
+      "ipa": "ˈʐatkɔ",
+      "note": null,
+      "image": "media/img/rzadko.webp",
+      "image_alt": "sixteen plates of vegetarian food glowing green, one plate with a steak glowing red",
+      "image_basis": "sentence",
+      "audio": "media/audio/rzadko.mp3",
+      "sentence": {
+        "pl": "Rzadko jem mięso.",
+        "en": "I rarely eat meat.",
+        "gap": "___ jem mięso.",
+        "answer": "Rzadko",
+        "answer_lemma": "rzadko",
+        "audio": "media/audio/rzadko__sentence.mp3",
+        "voice": "Brian",
+        "lemmas": [
+          "rzadko",
+          "jeść",
+          "mięso"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "plate of vegetables instead of meat"
+    },
+    {
+      "id": "przegrac",
+      "word": "przegrać",
+      "gloss": "to lose (a game)",
+      "pos": "verb",
+      "ipa": "ˈpʂɛɡrat͡ɕ",
+      "note": null,
+      "image": "media/img/przegrac.webp",
+      "image_alt": "football players sitting dejected on the pitch",
+      "image_basis": "sentence",
+      "audio": "media/audio/przegrac.mp3",
+      "sentence": {
+        "pl": "Polska przegrała mecz.",
+        "en": "Poland lost the match.",
+        "gap": "Polska ___ mecz.",
+        "answer": "przegrała",
+        "answer_lemma": "przegrać",
+        "audio": "media/audio/przegrac__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "Polska",
+          "przegrać",
+          "mecz"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "disappointed football players after losing"
     }
   ]
 }

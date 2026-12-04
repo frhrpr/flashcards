@@ -210,6 +210,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/biedny.mp3": {
+    "author": "Wyksztalcioch",
+    "commons_file": "Pl-biedny.ogg",
+    "fingerprint": "2c9cdb9857250d9b",
+    "gain_db": -8.4,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-biedny.ogg",
+    "seconds": 0.81,
+    "source": "commons",
+    "text": "biedny"
+  },
+  "media/audio/biedny__sentence.mp3": {
+    "fingerprint": "8a9525e36e7f3a27",
+    "gain_db": 2.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.69,
+    "source": "tts",
+    "text": "Biedny kot! Jest mokry i głodny.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
+  },
   "media/audio/bilet.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-bilet.ogg",
@@ -272,6 +293,27 @@
     "text": "Apteka jest blisko.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/bogaty.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-bogaty.ogg",
+    "fingerprint": "148c4049dcf9c677",
+    "gain_db": -0.3,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-bogaty.ogg",
+    "seconds": 1.33,
+    "source": "commons",
+    "text": "bogaty"
+  },
+  "media/audio/bogaty__sentence.mp3": {
+    "fingerprint": "0a2bf892f98daba3",
+    "gain_db": -2.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.8,
+    "source": "tts",
+    "text": "Mój sąsiad jest bardzo bogaty.",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
   },
   "media/audio/bolec.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -336,6 +378,27 @@
     "text": "Mój brat mieszka w mieście.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/brazowy.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-brązowy.ogg",
+    "fingerprint": "2ff516b5fd122360",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-br%C4%85zowy.ogg",
+    "seconds": 1.33,
+    "source": "commons",
+    "text": "brązowy"
+  },
+  "media/audio/brazowy__sentence.mp3": {
+    "fingerprint": "50238a77c624a6d1",
+    "gain_db": 2.6,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.36,
+    "source": "tts",
+    "text": "Mój pies jest brązowy.",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
   },
   "media/audio/brudny.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -1880,6 +1943,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/dzialac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-działać.ogg",
+    "fingerprint": "1ee24d1f0a8a2cdc",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-dzia%C5%82a%C4%87.ogg",
+    "seconds": 1.15,
+    "source": "commons",
+    "text": "działać"
+  },
+  "media/audio/dzialac__sentence.mp3": {
+    "fingerprint": "9d6f0c4c54ac79c1",
+    "gain_db": 2.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.49,
+    "source": "tts",
+    "text": "Komputer znowu nie działa!",
+    "voice": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian"
+  },
   "media/audio/dziecko.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-dziecko.ogg",
@@ -2636,6 +2720,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/jedzenie.mp3": {
+    "author": "Frizabela",
+    "commons_file": "Pl-jedzenie.ogg",
+    "fingerprint": "2c1092f706c505fb",
+    "gain_db": -2.7,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-jedzenie.ogg",
+    "seconds": 1.31,
+    "source": "commons",
+    "text": "jedzenie"
+  },
+  "media/audio/jedzenie__sentence.mp3": {
+    "fingerprint": "522dadc83948a334",
+    "gain_db": 3.1,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.99,
+    "source": "tts",
+    "text": "Polskie jedzenie jest bardzo smaczne.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
+  },
   "media/audio/jesc.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-jeść.ogg",
@@ -2761,6 +2866,27 @@
     "text": "Już idę!",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/kanapa.mp3": {
+    "author": "Wyksztalcioch",
+    "commons_file": "Pl-kanapa.ogg",
+    "fingerprint": "c87208784ab189fb",
+    "gain_db": -0.8,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-kanapa.ogg",
+    "seconds": 0.63,
+    "source": "commons",
+    "text": "kanapa"
+  },
+  "media/audio/kanapa__sentence.mp3": {
+    "fingerprint": "25f3d307707dc14f",
+    "gain_db": 0.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.15,
+    "source": "tts",
+    "text": "Kot śpi na kanapie.",
+    "voice": "SAz9YHcvj6GT2YYXdXww",
+    "voice_name": "River"
   },
   "media/audio/karta.mp3": {
     "fingerprint": "43705ca9695d7294",
@@ -3755,6 +3881,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/lekarstwo.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-lekarstwo.ogg",
+    "fingerprint": "3ab0f000f74fc511",
+    "gain_db": -0.4,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-lekarstwo.ogg",
+    "seconds": 1.75,
+    "source": "commons",
+    "text": "lekarstwo"
+  },
+  "media/audio/lekarstwo__sentence.mp3": {
+    "fingerprint": "982bfd33d22c61b2",
+    "gain_db": 2.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.72,
+    "source": "tts",
+    "text": "Kupuję lekarstwo w aptece.",
+    "voice": "onwK4e9ZLuTAKqWW03F9",
+    "voice_name": "Daniel"
+  },
   "media/audio/lekarz.mp3": {
     "author": "Wyksztalcioch",
     "commons_file": "Pl-lekarz.ogg",
@@ -3985,6 +4132,27 @@
     "text": "W pracy spotykam nowych ludzi.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/lustro.mp3": {
+    "author": "Wyksztalcioch",
+    "commons_file": "Pl-lustro.ogg",
+    "fingerprint": "ee53f6c2f2525343",
+    "gain_db": 7.9,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-lustro.ogg",
+    "seconds": 0.71,
+    "source": "commons",
+    "text": "lustro"
+  },
+  "media/audio/lustro__sentence.mp3": {
+    "fingerprint": "d9273a764bae98e0",
+    "gain_db": 1.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.33,
+    "source": "tts",
+    "text": "Rano patrzę w lustro.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
   },
   "media/audio/lyzka.mp3": {
     "author": "Derbeth",
@@ -6077,6 +6245,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/piecdziesiat.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-pięćdziesiąt.ogg",
+    "fingerprint": "4b638c862880f812",
+    "gain_db": -0.3,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-pi%C4%99%C4%87dziesi%C4%85t.ogg",
+    "seconds": 1.44,
+    "source": "commons",
+    "text": "pięćdziesiąt"
+  },
+  "media/audio/piecdziesiat__sentence.mp3": {
+    "fingerprint": "27841331310f9368",
+    "gain_db": 4.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.09,
+    "source": "tts",
+    "text": "Mój ojciec ma pięćdziesiąt lat.",
+    "voice": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian"
+  },
   "media/audio/piekny.mp3": {
     "fingerprint": "0efa0ea326e85140",
     "gain_db": 2.3,
@@ -6351,6 +6540,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/plecy.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-plecy.ogg",
+    "fingerprint": "0348de420dca7fff",
+    "gain_db": 0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-plecy.ogg",
+    "seconds": 1.12,
+    "source": "commons",
+    "text": "plecy"
+  },
+  "media/audio/plecy__sentence.mp3": {
+    "fingerprint": "1c0e52ea4ffc13dd",
+    "gain_db": 1.1,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.18,
+    "source": "tts",
+    "text": "Bolą mnie plecy.",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
+  },
   "media/audio/plywac.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-pływać.ogg",
@@ -6519,6 +6729,28 @@
     "text": "W pokoju jest łóżko.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/policjant.mp3": {
+    "fingerprint": "fda3dbf7d4a27bab",
+    "gain_db": -1.3,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.65,
+    "source": "tts",
+    "text": "policjant",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/policjant__sentence.mp3": {
+    "fingerprint": "5ca3f83f680ef831",
+    "gain_db": 7.1,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.41,
+    "source": "tts",
+    "text": "Policjant stoi na ulicy.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
   },
   "media/audio/polski.mp3": {
     "author": "Tsca",
@@ -6920,6 +7152,48 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/prysznic.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-prysznic.ogg",
+    "fingerprint": "757194e71a3ac36b",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-prysznic.ogg",
+    "seconds": 1.59,
+    "source": "commons",
+    "text": "prysznic"
+  },
+  "media/audio/prysznic__sentence.mp3": {
+    "fingerprint": "5e2311441f2de4a3",
+    "gain_db": 0.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.15,
+    "source": "tts",
+    "text": "Rano biorę prysznic.",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
+  },
+  "media/audio/przegrac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-przegrać.ogg",
+    "fingerprint": "91f90ed7389fe52d",
+    "gain_db": -0.5,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-przegra%C4%87.ogg",
+    "seconds": 1.44,
+    "source": "commons",
+    "text": "przegrać"
+  },
+  "media/audio/przegrac__sentence.mp3": {
+    "fingerprint": "d98da024af806d0d",
+    "gain_db": 3.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.38,
+    "source": "tts",
+    "text": "Polska przegrała mecz.",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
+  },
   "media/audio/przepraszam.mp3": {
     "author": "odder",
     "commons_file": "Pl-przepraszam.ogg",
@@ -7215,6 +7489,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/recznik.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-ręcznik.ogg",
+    "fingerprint": "8d1ef208fbb13c2e",
+    "gain_db": -0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-r%C4%99cznik.ogg",
+    "seconds": 1.75,
+    "source": "commons",
+    "text": "ręcznik"
+  },
+  "media/audio/recznik__sentence.mp3": {
+    "fingerprint": "2c5e5cd53330f8f0",
+    "gain_db": 0.0,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.2,
+    "source": "tts",
+    "text": "Gdzie jest mój ręcznik?",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/reka.mp3": {
     "author": "Wyksztalcioch",
     "commons_file": "Pl-ręka.ogg",
@@ -7445,6 +7740,27 @@
     "text": "Ryba z ryżem jest bardzo dobra.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/rzadko.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-rzadko.ogg",
+    "fingerprint": "675ba221a1edcd1d",
+    "gain_db": 0.5,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-rzadko.ogg",
+    "seconds": 0.78,
+    "source": "commons",
+    "text": "rzadko"
+  },
+  "media/audio/rzadko__sentence.mp3": {
+    "fingerprint": "ff33405625b1c057",
+    "gain_db": 5.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.23,
+    "source": "tts",
+    "text": "Rzadko jem mięso.",
+    "voice": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian"
   },
   "media/audio/rzeka.mp3": {
     "author": "Frizabela",
@@ -7741,6 +8057,28 @@
     "text": "Kot skacze na ławkę.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/skarpetki.mp3": {
+    "fingerprint": "ddae013081ca1d72",
+    "gain_db": -0.4,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.89,
+    "source": "tts",
+    "text": "skarpetki",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/skarpetki__sentence.mp3": {
+    "fingerprint": "417b11acd3ebd6b3",
+    "gain_db": 3.1,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.56,
+    "source": "tts",
+    "text": "Zimą noszę ciepłe skarpetki.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
   },
   "media/audio/sklep.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -8417,6 +8755,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/szafa.mp3": {
+    "author": "unknown",
+    "commons_file": "Pl-szafa.ogg",
+    "fingerprint": "f19257146c568121",
+    "gain_db": 5.8,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-szafa.ogg",
+    "seconds": 1.15,
+    "source": "commons",
+    "text": "szafa"
+  },
+  "media/audio/szafa__sentence.mp3": {
+    "fingerprint": "3d739a7611a122b3",
+    "gain_db": 4.6,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.28,
+    "source": "tts",
+    "text": "Kurtka jest w szafie.",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
+  },
   "media/audio/szalik.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-szalik.ogg",
@@ -8437,6 +8796,27 @@
     "text": "Mam nowy szalik.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/szary.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-szary.ogg",
+    "fingerprint": "4791db3150520c7c",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-szary.ogg",
+    "seconds": 1.38,
+    "source": "commons",
+    "text": "szary"
+  },
+  "media/audio/szary__sentence.mp3": {
+    "fingerprint": "d1e36db304f4012b",
+    "gain_db": 4.0,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.25,
+    "source": "tts",
+    "text": "Mój kot jest szary.",
+    "voice": "SAz9YHcvj6GT2YYXdXww",
+    "voice_name": "River"
   },
   "media/audio/szczesliwy.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -8985,6 +9365,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/trzydziesci.mp3": {
+    "author": "Marcowy zając",
+    "commons_file": "Pl-trzydzieści.ogg",
+    "fingerprint": "614d6ae8ad708d10",
+    "gain_db": 7.5,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-trzydzie%C5%9Bci.ogg",
+    "seconds": 1.15,
+    "source": "commons",
+    "text": "trzydzieści"
+  },
+  "media/audio/trzydziesci__sentence.mp3": {
+    "fingerprint": "a9c136c61c8f48dd",
+    "gain_db": 1.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.06,
+    "source": "tts",
+    "text": "Ta koszula kosztuje trzydzieści złotych.",
+    "voice": "onwK4e9ZLuTAKqWW03F9",
+    "voice_name": "Daniel"
+  },
   "media/audio/trzymac.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-trzymać.ogg",
@@ -9409,6 +9810,28 @@
     "text": "Przychodzę do pracy bardzo wcześnie.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/weekend.mp3": {
+    "fingerprint": "cad0589c2b98107d",
+    "gain_db": -0.6,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.81,
+    "source": "tts",
+    "text": "weekend",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/weekend__sentence.mp3": {
+    "fingerprint": "aa549560a149a50a",
+    "gain_db": -1.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.38,
+    "source": "tts",
+    "text": "W weekend nie pracuję.",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
   },
   "media/audio/wiadomosc.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -10720,6 +11143,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/biedny.webp": {
+    "author": "Tolga deniz Aran",
+    "bytes": 27460,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "The cat appears dry and healthy, contradicting the sentence that describes it as wet and hungry.",
+      "verdict": "flag",
+      "why": "does not clearly show the word"
+    },
+    "fingerprint": "5a3607a01e888f61",
+    "licence": "Unsplash License",
+    "original_size": "1600x900",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-black-and-white-cat-sits-on-a-wet-street-3pUUDQLXbFo",
+    "title": "A black and white cat sits on a wet street"
+  },
   "media/img/bilet.webp": {
     "bytes": 18974,
     "check": {
@@ -10770,6 +11211,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/bogaty.webp": {
+    "author": "Fortune Vieyra",
+    "bytes": 92886,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "b89cb9b9a989bf03",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/man-in-white-dress-shirt-and-black-pants-standing-beside-black-car-7R8yuhtmF8I",
+    "title": "man in white dress shirt and black pants standing beside black car"
+  },
   "media/img/bolec.webp": {
     "bytes": 26484,
     "check": {
@@ -10801,6 +11260,24 @@
     "prompt": "Two young men with similar faces standing side by side on a city street, one with an arm across the other's shoulders. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/brazowy.webp": {
+    "author": "mstabbycat",
+    "bytes": 88510,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "99f8f5cce26ebec9",
+    "licence": "BY-SA",
+    "original_size": "1024x972",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "openverse",
+    "source_url": "https://www.flickr.com/photos/67649626@N00/3481578922",
+    "title": "Brown Dog"
   },
   "media/img/brudny.webp": {
     "bytes": 47200,
@@ -11946,6 +12423,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/dzialac.webp": {
+    "author": "Edemekong Andem",
+    "bytes": 26390,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "fe9fd65f29e79b34",
+    "licence": "Unsplash License",
+    "original_size": "1600x2129",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/person-with-hands-over-face-at-laptop-S32ulDfL5ZA",
+    "title": "Person with hands over face at laptop"
+  },
   "media/img/dziecko.webp": {
     "bytes": 14018,
     "check": {
@@ -12467,6 +12962,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/jedzenie.webp": {
+    "author": "Stefan Vladimirov",
+    "bytes": 101004,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "d6aaa625d5613a76",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/white-plates-with-assorted-foods-Q_Moi2xjieU",
+    "title": "white plates with assorted foods"
+  },
   "media/img/jesc.webp": {
     "bytes": 34286,
     "check": {
@@ -12562,6 +13075,24 @@
     "prompt": "A person hurrying to put on their shoes by the front door, calling out over their shoulder. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/kanapa.webp": {
+    "author": "Alexandros Giannakakis",
+    "bytes": 32244,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "1d17be2837f1e4a3",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-cat-naps-on-a-sun-drenched-leather-couch-CEZ4i32VfhU",
+    "title": "A cat naps on a sun-drenched leather couch"
   },
   "media/img/karta.webp": {
     "bytes": 110396,
@@ -13294,6 +13825,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/lekarstwo.webp": {
+    "author": "Alexander Grey",
+    "bytes": 43738,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "b847bb376fa50abd",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/shallow-focus-photography-of-prescription-bottle-with-capsules-FEPfs43yiPE",
+    "title": "shallow focus photography of prescription bottle with capsules"
+  },
   "media/img/lekarz.webp": {
     "bytes": 34952,
     "check": {
@@ -13475,6 +14024,24 @@
     "prompt": "Six colleagues of different ages standing together in an office talking, whole group in frame. Daylight. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/lustro.webp": {
+    "author": "Hà Nguyễn",
+    "bytes": 61738,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "114d8a9c7f8d44d9",
+    "licence": "Unsplash License",
+    "original_size": "1600x2844",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/man-in-black-long-sleeve-shirt-standing-beside-window-ITwdUF1jJwI",
+    "title": "man in black long sleeve shirt standing beside window"
   },
   "media/img/lyzka.webp": {
     "bytes": 18624,
@@ -15031,6 +15598,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/piecdziesiat.webp": {
+    "author": "Julien Photo",
+    "bytes": 96742,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "9f06f3bfd600d718",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-close-up-of-a-tree-with-a-sign-on-it-1AZBofbVjoU",
+    "title": "a close up of a tree with a sign on it"
+  },
   "media/img/pieniadze.webp": {
     "bytes": 24184,
     "check": {
@@ -15213,6 +15798,24 @@
     "source_url": "https://unsplash.com/photos/people-on-beach-during-daytime-SPjqx18O-Hg",
     "title": "people on beach during daytime"
   },
+  "media/img/plecy.webp": {
+    "author": "Adrian \"Rosco\" Stef",
+    "bytes": 16114,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "52cc73aa9f848659",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/topless-woman-standing-near-window-rGBCP9MKZfo",
+    "title": "topless woman standing near window"
+  },
   "media/img/plywac.webp": {
     "bytes": 56144,
     "check": {
@@ -15342,6 +15945,24 @@
     "prompt": "A tidy bedroom seen from the doorway with a made bed, a wardrobe and a window, nobody in it. Daylight. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/policjant.webp": {
+    "author": "Vong Vathanak",
+    "bytes": 72370,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "33adb4b9227367da",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-traffic-police-officer-stands-on-a-busy-city-street-SaoyHtqmQGM",
+    "title": "A traffic police officer stands on a busy city street"
   },
   "media/img/polski.webp": {
     "bytes": 9822,
@@ -15624,6 +16245,42 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/prysznic.webp": {
+    "author": "Mayur Roxan",
+    "bytes": 51570,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "0c2fa82cb6d4ccec",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-bathroom-with-tiled-walls-and-a-shower-su0bkpknYpU",
+    "title": "a bathroom with tiled walls and a shower"
+  },
+  "media/img/przegrac.webp": {
+    "author": "Joppe Spaa",
+    "bytes": 43648,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "fb56427ff41f03ab",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/group-of-men-in-black-and-yellow-crew-neck-t-shirts-sitting-on-green-grass-field-eWgizGfJJ7M",
+    "title": "group of men in black and yellow crew neck t-shirts sitting on green grass field"
+  },
   "media/img/przepraszam.webp": {
     "bytes": 35712,
     "check": {
@@ -15848,6 +16505,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/recznik.webp": {
+    "author": "Giorgio Trovato",
+    "bytes": 37360,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "4e5025c4094b9654",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/green-towel-on-white-wall-cx21NT5QeFY",
+    "title": "green towel on white wall"
+  },
   "media/img/reka.webp": {
     "bytes": 14290,
     "check": {
@@ -16025,6 +16700,24 @@
     "prompt": "A close-up of a bowl heaped with plain white cooked rice, filling most of the frame, on a wooden table. Nothing else on the plate. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/rzadko.webp": {
+    "author": "Claude, at the teacher's request",
+    "bytes": 45846,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "9b81a977c2c47c9d",
+    "licence": "emoji glyphs from the Windows emoji font (Segoe UI Emoji), rendered in Edge",
+    "original": "rzadko-emoji.png",
+    "original_size": "800x800",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "made in session",
+    "title": "16 plates of food emoji, one with meat; green and red glows"
   },
   "media/img/rzeka.webp": {
     "bytes": 106368,
@@ -16235,6 +16928,24 @@
     "prompt": "A cat in mid-air directly above a wooden park bench, legs extended, just about to land on the bench seat. Side view, green park in daylight, no people, no text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/skarpetki.webp": {
+    "author": "Maksim ŠiŠlo",
+    "bytes": 79312,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "af674fb8cf846a42",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/macro-photography-of-person-wearing-multicolored-printed-socks-9jJj_8JwKYA",
+    "title": "macro photography of person wearing multicolored printed socks"
   },
   "media/img/sklep.webp": {
     "bytes": 128284,
@@ -16710,6 +17421,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/szafa.webp": {
+    "author": "Egor Myznik",
+    "bytes": 20368,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "The image shows clothes on an open wall-mounted rail rather than inside a wardrobe.",
+      "verdict": "flag",
+      "why": "does not clearly show the word"
+    },
+    "fingerprint": "d5c02e983b657114",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-room-that-has-a-bunch-of-clothes-hanging-on-a-rack-5iQrhv2iT0c",
+    "title": "A room that has a bunch of clothes hanging on a rack"
+  },
   "media/img/szalik.webp": {
     "bytes": 168574,
     "check": {
@@ -16725,6 +17454,24 @@
     "prompt": "A striped red and grey woollen scarf lying rolled on a wooden bench, fringed ends hanging over the edge. Daylight. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/szary.webp": {
+    "author": "Milada Vigerova",
+    "bytes": 53620,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "ccd65e8bef4f76fc",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/russian-blue-cat-on-white-floor-0TPAlZ87mzk",
+    "title": "russian blue cat on white floor"
   },
   "media/img/szczesliwy.webp": {
     "bytes": 111228,
@@ -17129,6 +17876,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/trzydziesci.webp": {
+    "author": "markusspiske",
+    "bytes": 270458,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "fec023757d1741a6",
+    "licence": "Pixabay Content License",
+    "original_size": "853x1280",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/thirty-sign-mark-road-zone-30-1500474/",
+    "title": "thirty, sign, mark, road, zone 30, speed limit, a notice, zone, gray, caution, traffic signs, street sign, thirty, thirty, thirty, thirty, thirty"
+  },
   "media/img/trzymac.webp": {
     "bytes": 46750,
     "check": {
@@ -17428,6 +18193,24 @@
     "prompt": "A woman alone at her desk in a large empty open-plan office, all the lights off except her desk lamp, dawn just starting at the windows. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/weekend.webp": {
+    "author": "allison christine",
+    "bytes": 137698,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "61d9748aeca14b66",
+    "licence": "Unsplash License",
+    "original_size": "1600x1068",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/woman-in-red-knit-sweater-holding-white-ceramic-mug-Wor4E7biO9A",
+    "title": "woman in red knit sweater holding white ceramic mug"
   },
   "media/img/wiadomosc.webp": {
     "author": "ThorstenF",
