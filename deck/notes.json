@@ -16061,6 +16061,700 @@
       ],
       "reviewed": true,
       "image_query": "indoor swimming pool"
+    },
+    {
+      "id": "taksowka",
+      "word": "taksówka",
+      "gloss": "taxi",
+      "pos": "noun",
+      "ipa": "takˈsufka",
+      "note": null,
+      "image": "media/img/taksowka.webp",
+      "image_alt": "a woman walking towards a yellow taxi at night",
+      "image_basis": "sentence",
+      "audio": "media/audio/taksowka.mp3",
+      "sentence": {
+        "pl": "Jest późno, więc biorę taksówkę.",
+        "en": "It's late, so I'm taking a taxi.",
+        "gap": "Jest późno, więc biorę ___.",
+        "answer": "taksówkę",
+        "answer_lemma": "taksówka",
+        "audio": "media/audio/taksowka__sentence.mp3",
+        "voice": "Brian",
+        "lemmas": [
+          "być",
+          "późno",
+          "więc",
+          "brać",
+          "taksówka"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "woman getting into a taxi at night"
+    },
+    {
+      "id": "cena",
+      "word": "cena",
+      "gloss": "price",
+      "pos": "noun",
+      "ipa": "ˈt͡sɛna",
+      "note": null,
+      "image": "media/img/cena.webp",
+      "image_alt": "price labels on oranges at a market stall",
+      "image_basis": "sentence",
+      "audio": "media/audio/cena.mp3",
+      "sentence": {
+        "pl": "To jest bardzo dobra cena!",
+        "en": "That is a very good price!",
+        "gap": "To jest bardzo dobra ___!",
+        "answer": "cena",
+        "answer_lemma": "cena",
+        "audio": "media/audio/cena__sentence.mp3",
+        "voice": "Brian",
+        "lemmas": [
+          "to",
+          "być",
+          "bardzo",
+          "dobry",
+          "cena"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "price labels on fruit at a market stall"
+    },
+    {
+      "id": "reszta",
+      "word": "reszta",
+      "gloss": "change (money back)",
+      "pos": "noun",
+      "ipa": "ˈrɛʂta",
+      "note": null,
+      "image": "media/img/reszta.webp",
+      "image_alt": "a customer paying at a café counter",
+      "image_basis": "sentence",
+      "audio": "media/audio/reszta.mp3",
+      "sentence": {
+        "pl": "Dziękuję, reszty nie trzeba.",
+        "en": "Thank you, keep the change.",
+        "gap": "Dziękuję, ___ nie trzeba.",
+        "answer": "reszty",
+        "answer_lemma": "reszta",
+        "audio": "media/audio/reszta__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "dziękuję",
+          "reszta",
+          "nie",
+          "trzeba"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "customer handing cash to a waiter"
+    },
+    {
+      "id": "tysiac",
+      "word": "tysiąc",
+      "gloss": "a thousand",
+      "pos": "numeral",
+      "ipa": "ˈtɨɕɔnt͡s",
+      "note": null,
+      "image": "media/img/tysiac.webp",
+      "image_alt": "a bicycle in a shop window with a 1000 PLN sign",
+      "image_basis": "word",
+      "audio": "media/audio/tysiac.mp3",
+      "sentence": {
+        "pl": "Ten rower kosztuje tysiąc złotych.",
+        "en": "This bike costs a thousand złoty.",
+        "gap": "Ten rower kosztuje ___ złotych.",
+        "answer": "tysiąc",
+        "answer_lemma": "tysiąc",
+        "audio": "media/audio/tysiac__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "ten",
+          "rower",
+          "kosztować",
+          "tysiąc",
+          "złoty"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "number 1000"
+    },
+    {
+      "id": "winda",
+      "word": "winda",
+      "gloss": "lift, elevator",
+      "pos": "noun",
+      "ipa": "ˈvʲinda",
+      "note": null,
+      "image": "media/img/winda.webp",
+      "image_alt": "red lift doors",
+      "image_basis": "sentence",
+      "audio": "media/audio/winda.mp3",
+      "sentence": {
+        "pl": "Winda nie działa!",
+        "en": "The lift isn't working!",
+        "gap": "___ nie działa!",
+        "answer": "Winda",
+        "answer_lemma": "winda",
+        "audio": "media/audio/winda__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "winda",
+          "nie",
+          "działać"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "elevator doors in a building"
+    },
+    {
+      "id": "schody",
+      "word": "schody",
+      "gloss": "stairs",
+      "pos": "noun",
+      "ipa": "ˈsxɔdɨ",
+      "note": null,
+      "image": "media/img/schody.webp",
+      "image_alt": "a small boy sitting on a staircase",
+      "image_basis": "sentence",
+      "audio": "media/audio/schody.mp3",
+      "sentence": {
+        "pl": "Dziecko siedzi na schodach.",
+        "en": "The child is sitting on the stairs.",
+        "gap": "Dziecko siedzi na ___.",
+        "answer": "schodach",
+        "answer_lemma": "schody",
+        "audio": "media/audio/schody__sentence.mp3",
+        "voice": "River",
+        "lemmas": [
+          "dziecko",
+          "siedzieć",
+          "na",
+          "schody"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "child sitting on stairs"
+    },
+    {
+      "id": "pietro",
+      "word": "piętro",
+      "gloss": "floor (of a building)",
+      "pos": "noun",
+      "ipa": "ˈpʲjɛntrɔ",
+      "note": null,
+      "image": "media/img/pietro.webp",
+      "image_alt": "a yellow block of flats, floor above floor",
+      "image_basis": "word",
+      "audio": "media/audio/pietro.mp3",
+      "sentence": {
+        "pl": "Mieszkam na drugim piętrze.",
+        "en": "I live on the second floor.",
+        "gap": "Mieszkam na drugim ___.",
+        "answer": "piętrze",
+        "answer_lemma": "piętro",
+        "audio": "media/audio/pietro__sentence.mp3",
+        "voice": "Antoni",
+        "lemmas": [
+          "mieszkać",
+          "na",
+          "drugi",
+          "piętro"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "apartment block with many floors"
+    },
+    {
+      "id": "balkon",
+      "word": "balkon",
+      "gloss": "balcony",
+      "pos": "noun",
+      "ipa": "ˈbalkɔn",
+      "note": null,
+      "image": "media/img/balkon.webp",
+      "image_alt": "a red mug on a balcony rail",
+      "image_basis": "sentence",
+      "audio": "media/audio/balkon.mp3",
+      "sentence": {
+        "pl": "Rano piję kawę na balkonie.",
+        "en": "In the morning I drink coffee on the balcony.",
+        "gap": "Rano piję kawę na ___.",
+        "answer": "balkonie",
+        "answer_lemma": "balkon",
+        "audio": "media/audio/balkon__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "rano",
+          "pić",
+          "kawa",
+          "na",
+          "balkon"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "coffee on a balcony in the morning"
+    },
+    {
+      "id": "makaron",
+      "word": "makaron",
+      "gloss": "pasta",
+      "pos": "noun",
+      "ipa": "maˈkarɔn",
+      "note": null,
+      "image": "media/img/makaron.webp",
+      "image_alt": "a plate of pasta with grated cheese",
+      "image_basis": "sentence",
+      "audio": "media/audio/makaron.mp3",
+      "sentence": {
+        "pl": "Dzisiaj na obiad jest makaron z serem.",
+        "en": "Today there's pasta with cheese for lunch.",
+        "gap": "Dzisiaj na obiad jest ___ z serem.",
+        "answer": "makaron",
+        "answer_lemma": "makaron",
+        "audio": "media/audio/makaron__sentence.mp3",
+        "voice": "Antoni",
+        "lemmas": [
+          "dzisiaj",
+          "na",
+          "obiad",
+          "być",
+          "makaron",
+          "z",
+          "ser"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "pasta with cheese on a plate"
+    },
+    {
+      "id": "wino",
+      "word": "wino",
+      "gloss": "wine",
+      "pos": "noun",
+      "ipa": "ˈvʲinɔ",
+      "note": null,
+      "image": "media/img/wino.webp",
+      "image_alt": "red wine being poured into a glass on a laid table",
+      "image_basis": "sentence",
+      "audio": "media/audio/wino.mp3",
+      "sentence": {
+        "pl": "Do kolacji pijemy czerwone wino.",
+        "en": "We drink red wine with supper.",
+        "gap": "Do kolacji pijemy czerwone ___.",
+        "answer": "wino",
+        "answer_lemma": "wino",
+        "audio": "media/audio/wino__sentence.mp3",
+        "voice": "Daniel",
+        "lemmas": [
+          "do",
+          "kolacja",
+          "pić",
+          "czerwony",
+          "wino"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "red wine glasses at a dinner table"
+    },
+    {
+      "id": "krotki",
+      "word": "krótki",
+      "gloss": "short (in length or time)",
+      "pos": "adjective",
+      "ipa": "ˈkrutkʲi",
+      "note": null,
+      "image": "media/img/krotki.webp",
+      "image_alt": "a woman with very short hair",
+      "image_basis": "sentence",
+      "audio": "media/audio/krotki.mp3",
+      "sentence": {
+        "pl": "Moja siostra ma krótkie włosy.",
+        "en": "My sister has short hair.",
+        "gap": "Moja siostra ma ___ włosy.",
+        "answer": "krótkie",
+        "answer_lemma": "krótki",
+        "audio": "media/audio/krotki__sentence.mp3",
+        "voice": "Brian",
+        "lemmas": [
+          "mój",
+          "siostra",
+          "mieć",
+          "krótki",
+          "włosy"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "woman with very short hair"
+    },
+    {
+      "id": "lekki",
+      "word": "lekki",
+      "gloss": "light (not heavy)",
+      "pos": "adjective",
+      "ipa": "ˈlɛkʲkʲi",
+      "note": null,
+      "image": "media/img/lekki.webp",
+      "image_alt": "a hand holding a light plastic bag",
+      "image_basis": "sentence",
+      "audio": "media/audio/lekki.mp3",
+      "sentence": {
+        "pl": "Moja torba jest bardzo lekka.",
+        "en": "My bag is very light.",
+        "gap": "Moja torba jest bardzo ___.",
+        "answer": "lekka",
+        "answer_lemma": "lekki",
+        "audio": "media/audio/lekki__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "mój",
+          "torba",
+          "być",
+          "bardzo",
+          "lekki"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "lifting a bag with one finger"
+    },
+    {
+      "id": "moze",
+      "word": "może",
+      "gloss": "maybe",
+      "pos": "adverb",
+      "ipa": "ˈmɔʐɛ",
+      "note": null,
+      "image": "media/img/moze.webp",
+      "image_alt": "a man shrugging, unsure",
+      "image_basis": "sentence",
+      "audio": "media/audio/moze.mp3",
+      "sentence": {
+        "pl": "— Idziesz jutro na imprezę? — Nie wiem, może.",
+        "en": "\"Are you going to the party tomorrow?\" \"I don't know, maybe.\"",
+        "gap": "— Idziesz jutro na imprezę? — Nie wiem, ___.",
+        "answer": "może",
+        "answer_lemma": "może",
+        "audio": "media/audio/moze__sentence.mp3",
+        "voice": "River",
+        "lemmas": [
+          "iść",
+          "jutro",
+          "na",
+          "impreza",
+          "nie",
+          "wiedzieć",
+          "może"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "person shrugging unsure"
+    },
+    {
+      "id": "odpoczywac",
+      "word": "odpoczywać",
+      "gloss": "to rest",
+      "pos": "verb",
+      "ipa": "ɔtpɔˈt͡ʂɨvat͡ɕ",
+      "note": null,
+      "image": "media/img/odpoczywac.webp",
+      "image_alt": "someone resting on a lounger in a garden",
+      "image_basis": "sentence",
+      "audio": "media/audio/odpoczywac.mp3",
+      "sentence": {
+        "pl": "W niedzielę odpoczywam w ogrodzie.",
+        "en": "On Sunday I rest in the garden.",
+        "gap": "W niedzielę ___ w ogrodzie.",
+        "answer": "odpoczywam",
+        "answer_lemma": "odpoczywać",
+        "audio": "media/audio/odpoczywac__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "w",
+          "niedziela",
+          "odpoczywać",
+          "w",
+          "ogród"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man relaxing in a garden chair"
+    },
+    {
+      "id": "budzic_sie",
+      "word": "budzić się",
+      "gloss": "to wake up",
+      "pos": "verb",
+      "ipa": "ˈbud͡ʑit͡ɕ ɕɛ",
+      "note": null,
+      "image": "media/img/budzic_sie.webp",
+      "image_alt": "a woman sitting up in bed, just woken, eye mask pushed up",
+      "image_basis": "sentence",
+      "audio": "media/audio/budzic_sie.mp3",
+      "sentence": {
+        "pl": "Budzę się bardzo wcześnie.",
+        "en": "I wake up very early.",
+        "gap": "___ się bardzo wcześnie.",
+        "answer": "Budzę",
+        "answer_lemma": "budzić się",
+        "audio": "media/audio/budzic_sie__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "budzić się",
+          "się",
+          "bardzo",
+          "wcześnie"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "woman waking up in bed with alarm clock"
+    },
+    {
+      "id": "ubierac_sie",
+      "word": "ubierać się",
+      "gloss": "to get dressed",
+      "pos": "verb",
+      "ipa": "uˈbʲɛrat͡ɕ ɕɛ",
+      "note": null,
+      "image": "media/img/ubierac_sie.webp",
+      "image_alt": "a young man pulling on a sweater",
+      "image_basis": "sentence",
+      "audio": "media/audio/ubierac_sie.mp3",
+      "sentence": {
+        "pl": "Rano szybko się ubieram.",
+        "en": "In the morning I get dressed quickly.",
+        "gap": "Rano szybko się ___.",
+        "answer": "ubieram",
+        "answer_lemma": "ubierać się",
+        "audio": "media/audio/ubierac_sie__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "rano",
+          "szybko",
+          "się",
+          "ubierać się"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man putting on a sweater"
+    },
+    {
+      "id": "wygrac",
+      "word": "wygrać",
+      "gloss": "to win",
+      "pos": "verb",
+      "ipa": "ˈvɨɡrat͡ɕ",
+      "note": null,
+      "image": "media/img/wygrac.webp",
+      "image_alt": "football players cheering after a win",
+      "image_basis": "sentence",
+      "audio": "media/audio/wygrac.mp3",
+      "sentence": {
+        "pl": "Polska wygrała mecz!",
+        "en": "Poland won the match!",
+        "gap": "Polska ___ mecz!",
+        "answer": "wygrała",
+        "answer_lemma": "wygrać",
+        "audio": "media/audio/wygrac__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "Polska",
+          "wygrać",
+          "mecz"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "football team celebrating a win"
+    },
+    {
+      "id": "kierowca",
+      "word": "kierowca",
+      "gloss": "driver",
+      "pos": "noun",
+      "ipa": "kʲɛˈrɔft͡sa",
+      "note": null,
+      "image": "media/img/kierowca.webp",
+      "image_alt": "a smiling bus driver at the wheel",
+      "image_basis": "sentence",
+      "audio": "media/audio/kierowca.mp3",
+      "sentence": {
+        "pl": "Kierowca autobusu jest bardzo miły.",
+        "en": "The bus driver is very kind.",
+        "gap": "___ autobusu jest bardzo miły.",
+        "answer": "Kierowca",
+        "answer_lemma": "kierowca",
+        "audio": "media/audio/kierowca__sentence.mp3",
+        "voice": "Antoni",
+        "lemmas": [
+          "kierowca",
+          "autobus",
+          "być",
+          "bardzo",
+          "miły"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "smiling bus driver at the wheel"
+    },
+    {
+      "id": "nos",
+      "word": "nos",
+      "gloss": "nose",
+      "pos": "noun",
+      "ipa": "nɔs",
+      "note": null,
+      "image": "media/img/nos.webp",
+      "image_alt": "a dog's nose close up",
+      "image_basis": "sentence",
+      "audio": "media/audio/nos.mp3",
+      "sentence": {
+        "pl": "Pies ma zimny nos.",
+        "en": "The dog has a cold nose.",
+        "gap": "Pies ma zimny ___.",
+        "answer": "nos",
+        "answer_lemma": "nos",
+        "audio": "media/audio/nos__sentence.mp3",
+        "voice": "Daniel",
+        "lemmas": [
+          "pies",
+          "mieć",
+          "zimny",
+          "nos"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "dog nose close up"
+    },
+    {
+      "id": "chmura",
+      "word": "chmura",
+      "gloss": "cloud",
+      "pos": "noun",
+      "ipa": "ˈxmura",
+      "note": null,
+      "image": "media/img/chmura.webp",
+      "image_alt": "dark clouds in the sky",
+      "image_basis": "sentence",
+      "audio": "media/audio/chmura.mp3",
+      "sentence": {
+        "pl": "Na niebie są czarne chmury.",
+        "en": "There are black clouds in the sky.",
+        "gap": "Na niebie są czarne ___.",
+        "answer": "chmury",
+        "answer_lemma": "chmura",
+        "audio": "media/audio/chmura__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "na",
+          "niebo",
+          "być",
+          "czarny",
+          "chmura"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "dark storm clouds in the sky"
     }
   ]
 }

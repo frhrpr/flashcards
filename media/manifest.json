@@ -83,6 +83,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/balkon.mp3": {
+    "author": "Wyksztalcioch",
+    "commons_file": "Pl-balkon.ogg",
+    "fingerprint": "e689fdaef97b76ae",
+    "gain_db": 1.1,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-balkon.ogg",
+    "seconds": 0.65,
+    "source": "commons",
+    "text": "balkon"
+  },
+  "media/audio/balkon__sentence.mp3": {
+    "fingerprint": "84719992ec8b3885",
+    "gain_db": 3.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.67,
+    "source": "tts",
+    "text": "Rano piję kawę na balkonie.",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
+  },
   "media/audio/bank.mp3": {
     "fingerprint": "4380afb0ad2ff890",
     "gain_db": -0.7,
@@ -358,6 +379,28 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/budzic_sie.mp3": {
+    "fingerprint": "50e06c771b6c115c",
+    "gain_db": 0.8,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.94,
+    "source": "tts",
+    "text": "budzić się",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/budzic_sie__sentence.mp3": {
+    "fingerprint": "b650994864192167",
+    "gain_db": 4.0,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.49,
+    "source": "tts",
+    "text": "Budzę się bardzo wcześnie.",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
+  },
   "media/audio/bulka.mp3": {
     "author": "Frizabela",
     "commons_file": "Pl-bułka.ogg",
@@ -573,6 +616,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/cena.mp3": {
+    "author": "Frizabela",
+    "commons_file": "Pl-cena.ogg",
+    "fingerprint": "9b912eafe497e5c3",
+    "gain_db": -1.9,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-cena.ogg",
+    "seconds": 0.78,
+    "source": "commons",
+    "text": "cena"
+  },
+  "media/audio/cena__sentence.mp3": {
+    "fingerprint": "5919b604069f8bcb",
+    "gain_db": 2.6,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.49,
+    "source": "tts",
+    "text": "To jest bardzo dobra cena!",
+    "voice": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian"
+  },
   "media/audio/chciec.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-chcieć.ogg",
@@ -656,6 +720,27 @@
     "text": "Chłopiec ma nową piłkę.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/chmura.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-chmura.ogg",
+    "fingerprint": "87155e485f381ee7",
+    "gain_db": -5.0,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-chmura.ogg",
+    "seconds": 0.89,
+    "source": "commons",
+    "text": "chmura"
+  },
+  "media/audio/chmura__sentence.mp3": {
+    "fingerprint": "ca3b804812a9c18d",
+    "gain_db": 0.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.49,
+    "source": "tts",
+    "text": "Na niebie są czarne chmury.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
   },
   "media/audio/chodzic.mp3": {
     "author": "Derbeth",
@@ -2891,6 +2976,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/kierowca.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-kierowca.ogg",
+    "fingerprint": "aa2bdb1ca56013cb",
+    "gain_db": -0.4,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-kierowca.ogg",
+    "seconds": 1.23,
+    "source": "commons",
+    "text": "kierowca"
+  },
+  "media/audio/kierowca__sentence.mp3": {
+    "fingerprint": "5b88280628d0fa22",
+    "gain_db": -4.0,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.85,
+    "source": "tts",
+    "text": "Kierowca autobusu jest bardzo miły.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/kino.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-kino.ogg",
@@ -3249,6 +3355,27 @@
     "text": "W domu mamy kota. Lubi ryby.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/krotki.mp3": {
+    "author": "Kajervi",
+    "commons_file": "Pl-krótki.ogg",
+    "fingerprint": "a20bb2286b0ebcbc",
+    "gain_db": 4.2,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-kr%C3%B3tki.ogg",
+    "seconds": 0.78,
+    "source": "commons",
+    "text": "krótki"
+  },
+  "media/audio/krotki__sentence.mp3": {
+    "fingerprint": "4a5c92eaa09eaea3",
+    "gain_db": 6.0,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.88,
+    "source": "tts",
+    "text": "Moja siostra ma krótkie włosy.",
+    "voice": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian"
   },
   "media/audio/krzeslo.mp3": {
     "author": "Derbeth",
@@ -3649,6 +3776,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/lekki.mp3": {
+    "author": "Rovdyr",
+    "commons_file": "Pl-lekki.ogg",
+    "fingerprint": "7a6adacb972be0dd",
+    "gain_db": 5.3,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-lekki.ogg",
+    "seconds": 0.94,
+    "source": "commons",
+    "text": "lekki"
+  },
+  "media/audio/lekki__sentence.mp3": {
+    "fingerprint": "2c31aa3f302c85fb",
+    "gain_db": -3.1,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.93,
+    "source": "tts",
+    "text": "Moja torba jest bardzo lekka.",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
+  },
   "media/audio/lezec.mp3": {
     "author": "tsca",
     "commons_file": "Pl-leżeć.ogg",
@@ -3856,6 +4004,27 @@
     "seconds": 1.07,
     "source": "tts",
     "text": "Jem zupę łyżką.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/makaron.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-makaron.ogg",
+    "fingerprint": "b83135cb33c76c61",
+    "gain_db": -0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-makaron.ogg",
+    "seconds": 1.54,
+    "source": "commons",
+    "text": "makaron"
+  },
+  "media/audio/makaron__sentence.mp3": {
+    "fingerprint": "ea32eafb48ac0336",
+    "gain_db": -0.4,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.3,
+    "source": "tts",
+    "text": "Dzisiaj na obiad jest makaron z serem.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -4582,6 +4751,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/moze.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-może.ogg",
+    "fingerprint": "d3faa9269b46a1e4",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-mo%C5%BCe.ogg",
+    "seconds": 1.15,
+    "source": "commons",
+    "text": "może"
+  },
+  "media/audio/moze__sentence.mp3": {
+    "fingerprint": "57d69198c9b99772",
+    "gain_db": 3.7,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.32,
+    "source": "tts",
+    "text": "— Idziesz jutro na imprezę? — Nie wiem, może.",
+    "voice": "SAz9YHcvj6GT2YYXdXww",
+    "voice_name": "River"
+  },
   "media/audio/mozna.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-można.ogg",
@@ -5130,6 +5320,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/nos.mp3": {
+    "author": "Frizabela",
+    "commons_file": "Pl-nos.ogg",
+    "fingerprint": "72530f72f7da30a7",
+    "gain_db": 1.9,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-nos.ogg",
+    "seconds": 0.68,
+    "source": "commons",
+    "text": "nos"
+  },
+  "media/audio/nos__sentence.mp3": {
+    "fingerprint": "9aa095a965076916",
+    "gain_db": 4.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.28,
+    "source": "tts",
+    "text": "Pies ma zimny nos.",
+    "voice": "onwK4e9ZLuTAKqWW03F9",
+    "voice_name": "Daniel"
+  },
   "media/audio/nosic.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-nosić.ogg",
@@ -5276,6 +5487,27 @@
     "text": "— Pomożesz mi? — Oczywiście!",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/odpoczywac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-odpoczywać.ogg",
+    "fingerprint": "e50a86188e33ee55",
+    "gain_db": 0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-odpoczywa%C4%87.ogg",
+    "seconds": 1.99,
+    "source": "commons",
+    "text": "odpoczywać"
+  },
+  "media/audio/odpoczywac__sentence.mp3": {
+    "fingerprint": "ef8d0c7eb2ed9317",
+    "gain_db": 3.6,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.27,
+    "source": "tts",
+    "text": "W niedzielę odpoczywam w ogrodzie.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
   },
   "media/audio/odpowiadac.mp3": {
     "author": "Derbeth",
@@ -5948,6 +6180,27 @@
     "seconds": 1.38,
     "source": "tts",
     "text": "Pod drzewem siedzi pies.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/pietro.mp3": {
+    "author": "Wyksztalcioch",
+    "commons_file": "Pl-piętro.ogg",
+    "fingerprint": "e86ff6d80dcd7245",
+    "gain_db": 0.0,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-pi%C4%99tro.ogg",
+    "seconds": 0.76,
+    "source": "commons",
+    "text": "piętro"
+  },
+  "media/audio/pietro__sentence.mp3": {
+    "fingerprint": "53d1acb7f52915dd",
+    "gain_db": 0.4,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.54,
+    "source": "tts",
+    "text": "Mieszkam na drugim piętrze.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -7004,6 +7257,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/reszta.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-reszta.ogg",
+    "fingerprint": "cea832a69610394a",
+    "gain_db": 2.4,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-reszta.ogg",
+    "seconds": 0.76,
+    "source": "commons",
+    "text": "reszta"
+  },
+  "media/audio/reszta__sentence.mp3": {
+    "fingerprint": "99852427f1673185",
+    "gain_db": -0.1,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.41,
+    "source": "tts",
+    "text": "Dziękuję, reszty nie trzeba.",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
+  },
   "media/audio/robic.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-robić.ogg",
@@ -7255,6 +7529,27 @@
     "text": "Mój sąsiad ma psa.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/schody.mp3": {
+    "author": "Wyksztalcioch",
+    "commons_file": "Pl-schody.ogg",
+    "fingerprint": "7275df2f8c02e5a9",
+    "gain_db": -1.0,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-schody.ogg",
+    "seconds": 0.84,
+    "source": "commons",
+    "text": "schody"
+  },
+  "media/audio/schody__sentence.mp3": {
+    "fingerprint": "c6b6cc136c50e4ec",
+    "gain_db": 5.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.31,
+    "source": "tts",
+    "text": "Dziecko siedzi na schodach.",
+    "voice": "SAz9YHcvj6GT2YYXdXww",
+    "voice_name": "River"
   },
   "media/audio/sciana.mp3": {
     "author": "Frizabela",
@@ -8353,6 +8648,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/taksowka.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-taksówka.ogg",
+    "fingerprint": "e23264615f2f1e7d",
+    "gain_db": -0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-taks%C3%B3wka.ogg",
+    "seconds": 1.88,
+    "source": "commons",
+    "text": "taksówka"
+  },
+  "media/audio/taksowka__sentence.mp3": {
+    "fingerprint": "a5fb32bb45b64e2e",
+    "gain_db": 5.0,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.85,
+    "source": "tts",
+    "text": "Jest późno, więc biorę taksówkę.",
+    "voice": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian"
+  },
   "media/audio/talerz.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-talerz.ogg",
@@ -8795,6 +9111,49 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/tysiac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-tysiąc.ogg",
+    "fingerprint": "889db46d189e0687",
+    "gain_db": 1.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-tysi%C4%85c.ogg",
+    "seconds": 1.02,
+    "source": "commons",
+    "text": "tysiąc"
+  },
+  "media/audio/tysiac__sentence.mp3": {
+    "fingerprint": "22836ceac4fd274a",
+    "gain_db": 2.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.38,
+    "source": "tts",
+    "text": "Ten rower kosztuje tysiąc złotych.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
+  },
+  "media/audio/ubierac_sie.mp3": {
+    "fingerprint": "da1fa47282ecd6a8",
+    "gain_db": -4.5,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 1.07,
+    "source": "tts",
+    "text": "ubierać się",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/ubierac_sie__sentence.mp3": {
+    "fingerprint": "2a314acc8f863751",
+    "gain_db": 2.4,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.33,
+    "source": "tts",
+    "text": "Rano szybko się ubieram.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
+  },
   "media/audio/ucho.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-ucho.ogg",
@@ -9177,6 +9536,48 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/winda.mp3": {
+    "author": "Marcowy zając",
+    "commons_file": "Pl-winda.ogg",
+    "fingerprint": "3d6bdbebff45cc36",
+    "gain_db": 20.3,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-winda.ogg",
+    "seconds": 1.28,
+    "source": "commons",
+    "text": "winda"
+  },
+  "media/audio/winda__sentence.mp3": {
+    "fingerprint": "ec54551f3efdf31a",
+    "gain_db": 1.0,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.07,
+    "source": "tts",
+    "text": "Winda nie działa!",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
+  },
+  "media/audio/wino.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-wino.ogg",
+    "fingerprint": "cca6cfe053b7e65b",
+    "gain_db": -2.2,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-wino.ogg",
+    "seconds": 0.68,
+    "source": "commons",
+    "text": "wino"
+  },
+  "media/audio/wino__sentence.mp3": {
+    "fingerprint": "846e63e540621ddb",
+    "gain_db": 3.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.25,
+    "source": "tts",
+    "text": "Do kolacji pijemy czerwone wino.",
+    "voice": "onwK4e9ZLuTAKqWW03F9",
+    "voice_name": "Daniel"
+  },
   "media/audio/wiosna.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-wiosna.ogg",
@@ -9429,6 +9830,27 @@
     "text": "Dzisiaj wyglądasz bardzo dobrze.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/wygrac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-wygrać.ogg",
+    "fingerprint": "b88c0b9a186c872e",
+    "gain_db": 0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-wygra%C4%87.ogg",
+    "seconds": 1.49,
+    "source": "commons",
+    "text": "wygrać"
+  },
+  "media/audio/wygrac__sentence.mp3": {
+    "fingerprint": "77bb9ef6a601230a",
+    "gain_db": -4.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.41,
+    "source": "tts",
+    "text": "Polska wygrała mecz!",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
   },
   "media/audio/wysoki.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -10198,6 +10620,24 @@
     "size": "749x750",
     "source": "supplied"
   },
+  "media/img/balkon.webp": {
+    "author": "Sadia Alam",
+    "bytes": 52234,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "87612895ee544564",
+    "licence": "Unsplash License",
+    "original_size": "1600x1200",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/orange-mug-on-a-balcony-railing-with-greenery-STBJ1qEwah4",
+    "title": "Orange mug on a balcony railing with greenery"
+  },
   "media/img/bank.webp": {
     "bytes": 88754,
     "check": {
@@ -10394,6 +10834,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/budzic_sie.webp": {
+    "author": "Dmitry Ganin",
+    "bytes": 43712,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "c2828e889345d74d",
+    "licence": "Unsplash License",
+    "original_size": "1600x2000",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-woman-wearing-sunglasses-mkA0_fZ783s",
+    "title": "a woman wearing sunglasses"
+  },
   "media/img/bulka.webp": {
     "author": "James Coleman",
     "bytes": 55464,
@@ -10551,6 +11009,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/cena.webp": {
+    "author": "652234",
+    "bytes": 152784,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "66eb860dae085e5f",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x960",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/fruit-stand-fruits-produce-harvest-1275551/",
+    "title": "fruit stand, fruits, produce, harvest, organic, fresh produce, farmer's market, market stall, healthy, food, sale, vitamins, oranges, clementines, fresh fruits, sale, sale, sale, sale, sale"
+  },
   "media/img/chciec.webp": {
     "author": "supplied by user",
     "bytes": 54202,
@@ -10609,6 +11085,24 @@
     "prompt": "A boy of about ten standing outdoors holding a new football in both hands, pleased with it. Daylight. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/chmura.webp": {
+    "author": "Bing Hui Yau",
+    "bytes": 26796,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "0bd4a459c10b639c",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/storm-clouds-with-bright-light-Y2VbSbX49R0",
+    "title": "Dense dark storm clouds filling the sky with bright light on the edges"
   },
   "media/img/chodzic.webp": {
     "bytes": 256810,
@@ -12229,6 +12723,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/kierowca.webp": {
+    "author": "Diego Marín",
+    "bytes": 52708,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "486f5a12b5550d00",
+    "licence": "Unsplash License",
+    "original_size": "1600x2469",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-man-sitting-in-the-drivers-seat-of-a-bus-e23Axe164MM",
+    "title": "A man sitting in the driver's seat of a bus"
+  },
   "media/img/kino.webp": {
     "bytes": 27054,
     "check": {
@@ -12489,6 +13001,24 @@
     "prompt": "A tabby cat at home on a kitchen floor, eating a small whole fish from a plate. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/krotki.webp": {
+    "author": "Alex Perez",
+    "bytes": 47554,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "183b13848aa652cb",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/woman-wearing-round-eyeglasses-vXQza9AUe40",
+    "title": "woman wearing round eyeglasses"
   },
   "media/img/krzyczec.webp": {
     "bytes": 102192,
@@ -12780,6 +13310,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/lekki.webp": {
+    "author": "Saindur Enviro",
+    "bytes": 50666,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "The image just shows an ordinary grocery bag of vegetables without any clear visual cue that it is light.",
+      "verdict": "flag",
+      "why": "does not clearly show the word"
+    },
+    "fingerprint": "9da1a711036fd7d0",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/person-holding-white-plastic-bag-XGEC-0g-D3Q",
+    "title": "person holding white plastic bag"
+  },
   "media/img/lezec.webp": {
     "bytes": 25826,
     "check": {
@@ -12943,6 +13491,24 @@
     "prompt": "One metal spoon lying on a folded white napkin, close up. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/makaron.webp": {
+    "author": "simpleprovisions",
+    "bytes": 75826,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "2f84a7f4c7d17bc2",
+    "licence": "BY",
+    "original_size": "683x1024",
+    "process_version": 1,
+    "size": "682x682",
+    "source": "openverse",
+    "source_url": "https://www.flickr.com/photos/80665970@N03/9455455592",
+    "title": "Walnut, Parsley and Parmesan Linguine"
   },
   "media/img/malo.webp": {
     "author": "supplied by user",
@@ -13476,6 +14042,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/moze.webp": {
+    "author": "PublicDomainPictures",
+    "bytes": 96470,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "b35f025a5b947706",
+    "licence": "Pixabay Content License",
+    "original_size": "847x1280",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/unsure-formals-sign-adult-people-315080/",
+    "title": "unsure, formals, sign, adult, people, worker, impatient, anxiety, suit, portrait, displeased, uncertainty, shrugging, uncertain, standing, person, man, elevated view, palm, hand, unsure, unsure, impatient, anxiety, shrugging, shrugging, shrugging, shrugging, shrugging, uncertain, uncertain, uncertain"
+  },
   "media/img/mozna.webp": {
     "bytes": 34680,
     "check": {
@@ -13878,6 +14462,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/nos.webp": {
+    "author": "Anastassia Anufrieva",
+    "bytes": 30924,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "05e1f61492c35645",
+    "licence": "Unsplash License",
+    "original_size": "1600x1063",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-close-up-of-a-dogs-nose-with-a-blurry-background-Q2mv5oq6W54",
+    "title": "A close up of a dog's nose with a blurry background"
+  },
   "media/img/nosic.webp": {
     "bytes": 168212,
     "check": {
@@ -13992,6 +14594,24 @@
     "prompt": "A man on a staircase struggling with a big cardboard box, while his neighbour smiles, nods and reaches out to take the other end. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/odpoczywac.webp": {
+    "author": "Dušan Tizić",
+    "bytes": 131346,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "2fb1704f8eaa16c0",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/person-sunbathing-on-a-green-lounge-chair-in-a-garden-2PdK5T3N3Wg",
+    "title": "Person sunbathing on a green lounge chair in a garden"
   },
   "media/img/odpowiadac.webp": {
     "bytes": 47990,
@@ -14474,6 +15094,24 @@
     "prompt": "One dog sitting on grass, full body clearly visible, side-on. Plain simple background, no people, no other animals, no text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/pietro.webp": {
+    "author": "mike nguyen",
+    "bytes": 53140,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "a55c9c9035ec2972",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/yellow-high-rise-building-t-4xEHYhr2g",
+    "title": "yellow high-rise building"
   },
   "media/img/pilka.webp": {
     "bytes": 8608,
@@ -15242,6 +15880,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/reszta.webp": {
+    "author": "Cova Software",
+    "bytes": 58426,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "The image depicts an identity card being scanned rather than money or change.",
+      "verdict": "flag",
+      "why": "does not clearly show the word; ambiguous — something else dominates"
+    },
+    "fingerprint": "6f7e967afc0b505f",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/person-handing-identification-card-to-clerk-s-1YGEZxx9Y",
+    "title": "A person with a tattooed hand handing an identification card to a clerk with a tablet"
+  },
   "media/img/robic.webp": {
     "bytes": 28366,
     "check": {
@@ -15433,6 +16089,24 @@
     "prompt": "A friendly middle-aged man waving over a low garden fence between two houses, his dog beside him. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/schody.webp": {
+    "author": "russteaches",
+    "bytes": 65006,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "99c52fcd4dff7ec5",
+    "licence": "BY-SA",
+    "original_size": "1024x768",
+    "process_version": 1,
+    "size": "768x768",
+    "source": "openverse",
+    "source_url": "https://www.flickr.com/photos/89119745@N00/10614909766",
+    "title": "Pensive Pumpkin"
   },
   "media/img/sciana.webp": {
     "bytes": 247446,
@@ -16203,6 +16877,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/taksowka.webp": {
+    "author": "ana gavras",
+    "bytes": 48734,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "b826109d35f0a608",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-woman-standing-on-the-side-of-a-street-next-to-a-yellow-car-kR1lWPh-Lcc",
+    "title": "a woman standing on the side of a street next to a yellow car"
+  },
   "media/img/talerz.webp": {
     "bytes": 17064,
     "check": {
@@ -16528,6 +17220,41 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/tysiac.webp": {
+    "author": "supplied by user",
+    "bytes": 76560,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "a091d017b0ef488f",
+    "licence": "n/a",
+    "original": "tysiac-supplied.webp",
+    "original_size": "1254x1254",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "supplied"
+  },
+  "media/img/ubierac_sie.webp": {
+    "author": "Mark Landman",
+    "bytes": 38930,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "b169af1c60159122",
+    "licence": "Unsplash License",
+    "original_size": "1600x2133",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/man-standing-on-focus-photography-O8cPwX0vZWA",
+    "title": "man standing on focus photography"
+  },
   "media/img/ucho.webp": {
     "bytes": 65498,
     "check": {
@@ -16789,6 +17516,42 @@
     "size": "800x800",
     "source": "supplied"
   },
+  "media/img/winda.webp": {
+    "author": "Kris Tian",
+    "bytes": 14970,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "851f1f2ab662169d",
+    "licence": "Unsplash License",
+    "original_size": "1600x2401",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/orange-elevator-doors-with-accessibility-symbol-and-buttons-MdAKBpZR9IU",
+    "title": "Orange elevator doors with accessibility symbol and buttons"
+  },
+  "media/img/wino.webp": {
+    "author": "Louis Hansel",
+    "bytes": 57334,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "5de92b7aa2b7e614",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/white-labeled-wine-bottle-93ccfD84tCA",
+    "title": "white labeled wine bottle"
+  },
   "media/img/wiosna.webp": {
     "bytes": 239980,
     "check": {
@@ -16967,6 +17730,24 @@
     "prompt": "A smiling man in a smart jacket looking at himself in a hallway mirror before going out. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/wygrac.webp": {
+    "author": "ResoluteSupportMedia",
+    "bytes": 89248,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "The players are wearing Afghan football federation kits rather than Polish ones, contradicting the example sentence.",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "24f479db76609d88",
+    "licence": "BY",
+    "original_size": "1024x768",
+    "process_version": 1,
+    "size": "768x768",
+    "source": "openverse",
+    "source_url": "https://www.flickr.com/photos/29456680@N06/5125719973",
+    "title": "Afghanistan Women's Soccer vs ISAF"
   },
   "media/img/wysoki.webp": {
     "bytes": 140692,
