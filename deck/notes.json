@@ -15364,6 +15364,703 @@
       "reviewed": true,
       "image_query": "people in art museum gallery",
       "priority": true
+    },
+    {
+      "id": "radio",
+      "word": "radio",
+      "gloss": "radio",
+      "pos": "noun",
+      "ipa": "ˈradjɔ",
+      "note": null,
+      "image": "media/img/radio.webp",
+      "image_alt": "a teal vintage radio beside a vase of flowers",
+      "image_basis": "sentence",
+      "audio": "media/audio/radio.mp3",
+      "sentence": {
+        "pl": "Rano słucham radia w kuchni.",
+        "en": "In the morning I listen to the radio in the kitchen.",
+        "gap": "Rano słucham ___ w kuchni.",
+        "answer": "radia",
+        "answer_lemma": "radio",
+        "audio": "media/audio/radio__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "rano",
+          "słuchać",
+          "radio",
+          "w",
+          "kuchnia"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "old radio on a kitchen table"
+    },
+    {
+      "id": "tramwaj",
+      "word": "tramwaj",
+      "gloss": "tram",
+      "pos": "noun",
+      "ipa": "ˈtramvaj",
+      "note": null,
+      "image": "media/img/tramwaj.webp",
+      "image_alt": "a blue and white tram in a city street",
+      "image_basis": "sentence",
+      "audio": "media/audio/tramwaj.mp3",
+      "sentence": {
+        "pl": "Do pracy jadę tramwajem.",
+        "en": "I go to work by tram.",
+        "gap": "Do pracy jadę ___.",
+        "answer": "tramwajem",
+        "answer_lemma": "tramwaj",
+        "audio": "media/audio/tramwaj__sentence.mp3",
+        "voice": "Daniel",
+        "lemmas": [
+          "do",
+          "praca",
+          "jechać",
+          "tramwaj"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "tram in a city street"
+    },
+    {
+      "id": "przystanek",
+      "word": "przystanek",
+      "gloss": "stop (for a bus or tram)",
+      "pos": "noun",
+      "ipa": "pʂɨˈstanɛk",
+      "note": null,
+      "image": "media/img/przystanek.webp",
+      "image_alt": "people waiting at a red tram shelter",
+      "image_basis": "word",
+      "audio": "media/audio/przystanek.mp3",
+      "sentence": {
+        "pl": "Przystanek jest blisko domu.",
+        "en": "The stop is near the house.",
+        "gap": "___ jest blisko domu.",
+        "answer": "Przystanek",
+        "answer_lemma": "przystanek",
+        "audio": "media/audio/przystanek__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "przystanek",
+          "być",
+          "blisko",
+          "dom"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "empty bus stop shelter on a street"
+    },
+    {
+      "id": "lotnisko",
+      "word": "lotnisko",
+      "gloss": "airport",
+      "pos": "noun",
+      "ipa": "lɔtˈɲiskɔ",
+      "note": null,
+      "image": "media/img/lotnisko.webp",
+      "image_alt": "a busy airport hall with travellers and suitcases",
+      "image_basis": "sentence",
+      "audio": "media/audio/lotnisko.mp3",
+      "sentence": {
+        "pl": "Na lotnisku jest dużo ludzi.",
+        "en": "There are a lot of people at the airport.",
+        "gap": "Na ___ jest dużo ludzi.",
+        "answer": "lotnisku",
+        "answer_lemma": "lotnisko",
+        "audio": "media/audio/lotnisko__sentence.mp3",
+        "voice": "Antoni",
+        "lemmas": [
+          "na",
+          "lotnisko",
+          "być",
+          "dużo",
+          "ludzie"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "busy airport terminal with travellers"
+    },
+    {
+      "id": "zloty",
+      "word": "złoty",
+      "gloss": "Polish money (the currency)",
+      "pos": "noun",
+      "ipa": "ˈzwɔtɨ",
+      "note": null,
+      "image": "media/img/zloty.webp",
+      "image_alt": "a heap of Polish coins",
+      "image_basis": "sentence",
+      "audio": "media/audio/zloty.mp3",
+      "sentence": {
+        "pl": "Kawa kosztuje dziesięć złotych.",
+        "en": "The coffee costs ten złoty.",
+        "gap": "Kawa kosztuje dziesięć ___.",
+        "answer": "złotych",
+        "answer_lemma": "złoty",
+        "audio": "media/audio/zloty__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "kawa",
+          "kosztować",
+          "dziesięć",
+          "złoty"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "polish zloty coins"
+    },
+    {
+      "id": "dwadziescia",
+      "word": "dwadzieścia",
+      "gloss": "twenty",
+      "pos": "numeral",
+      "ipa": "dvaˈd͡ʑɛɕt͡ɕa",
+      "note": null,
+      "image": "media/img/dwadziescia.webp",
+      "image_alt": "a woman holding gold balloons shaped as 20",
+      "image_basis": "word",
+      "audio": "media/audio/dwadziescia.mp3",
+      "sentence": {
+        "pl": "Mój brat ma dwadzieścia lat.",
+        "en": "My brother is twenty.",
+        "gap": "Mój brat ma ___ lat.",
+        "answer": "dwadzieścia",
+        "answer_lemma": "dwadzieścia",
+        "audio": "media/audio/dwadziescia__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "mój",
+          "brat",
+          "mieć",
+          "dwadzieścia",
+          "rok"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "number 20 balloons"
+    },
+    {
+      "id": "sto",
+      "word": "sto",
+      "gloss": "a hundred",
+      "pos": "numeral",
+      "ipa": "stɔ",
+      "note": null,
+      "image": "media/img/sto.webp",
+      "image_alt": "a green door with the number 100",
+      "image_basis": "word",
+      "audio": "media/audio/sto.mp3",
+      "sentence": {
+        "pl": "Mój pokój w hotelu ma numer sto.",
+        "en": "My hotel room is number a hundred.",
+        "gap": "Mój pokój w hotelu ma numer ___.",
+        "answer": "sto",
+        "answer_lemma": "sto",
+        "audio": "media/audio/sto__sentence.mp3",
+        "voice": "River",
+        "lemmas": [
+          "mój",
+          "pokój",
+          "w",
+          "hotel",
+          "mieć",
+          "numer",
+          "sto"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "hotel room door number 100"
+    },
+    {
+      "id": "zle",
+      "word": "źle",
+      "gloss": "badly",
+      "pos": "adverb",
+      "ipa": "ʑlɛ",
+      "note": null,
+      "image": "media/img/zle.webp",
+      "image_alt": "a man singing with his mouth wide open while people cover their ears and run away",
+      "image_basis": "sentence",
+      "audio": "media/audio/zle.mp3",
+      "sentence": {
+        "pl": "Mój brat śpiewa bardzo źle.",
+        "en": "My brother sings very badly.",
+        "gap": "Mój brat śpiewa bardzo ___.",
+        "answer": "źle",
+        "answer_lemma": "źle",
+        "audio": "media/audio/zle__sentence.mp3",
+        "voice": "Brian",
+        "lemmas": [
+          "mój",
+          "brat",
+          "śpiewać",
+          "bardzo",
+          "źle"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man singing badly people covering ears"
+    },
+    {
+      "id": "niski",
+      "word": "niski",
+      "gloss": "short (person), low",
+      "pos": "adjective",
+      "ipa": "ˈɲiskʲi",
+      "note": null,
+      "image": "media/img/niski.webp",
+      "image_alt": "a short grandmother reaching up towards a high shelf",
+      "image_basis": "sentence",
+      "audio": "media/audio/niski.mp3",
+      "sentence": {
+        "pl": "Moja babcia jest bardzo niska.",
+        "en": "My grandmother is very short.",
+        "gap": "Moja babcia jest bardzo ___.",
+        "answer": "niska",
+        "answer_lemma": "niski",
+        "audio": "media/audio/niski__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "mój",
+          "babcia",
+          "być",
+          "bardzo",
+          "niski"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "short elderly woman reaching for a high shelf"
+    },
+    {
+      "id": "zdrowy",
+      "word": "zdrowy",
+      "gloss": "healthy",
+      "pos": "adjective",
+      "ipa": "ˈzdrɔvɨ",
+      "note": null,
+      "image": "media/img/zdrowy.webp",
+      "image_alt": "an old man stretching outdoors",
+      "image_basis": "sentence",
+      "audio": "media/audio/zdrowy.mp3",
+      "sentence": {
+        "pl": "Dziadek jest stary, ale zdrowy.",
+        "en": "Grandpa is old but healthy.",
+        "gap": "Dziadek jest stary, ale ___.",
+        "answer": "zdrowy",
+        "answer_lemma": "zdrowy",
+        "audio": "media/audio/zdrowy__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "dziadek",
+          "być",
+          "stary",
+          "ale",
+          "zdrowy"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "active elderly man riding a bicycle"
+    },
+    {
+      "id": "nudny",
+      "word": "nudny",
+      "gloss": "boring",
+      "pos": "adjective",
+      "ipa": "ˈnudnɨ",
+      "note": null,
+      "image": "media/img/nudny.webp",
+      "image_alt": "a bored young man rubbing his face",
+      "image_basis": "sentence",
+      "audio": "media/audio/nudny.mp3",
+      "sentence": {
+        "pl": "Ten film jest bardzo nudny.",
+        "en": "This film is very boring.",
+        "gap": "Ten film jest bardzo ___.",
+        "answer": "nudny",
+        "answer_lemma": "nudny",
+        "audio": "media/audio/nudny__sentence.mp3",
+        "voice": "Daniel",
+        "lemmas": [
+          "ten",
+          "film",
+          "być",
+          "bardzo",
+          "nudny"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": false,
+      "image_query": "bored man yawning in front of the tv"
+    },
+    {
+      "id": "mily",
+      "word": "miły",
+      "gloss": "kind, friendly",
+      "pos": "adjective",
+      "ipa": "ˈmiwɨ",
+      "note": "about how someone behaves; for how someone looks it is ładny",
+      "image": "media/img/mily.webp",
+      "image_alt": "a smiling shop assistant at the counter",
+      "image_basis": "sentence",
+      "audio": "media/audio/mily.mp3",
+      "sentence": {
+        "pl": "Pani w sklepie jest bardzo miła.",
+        "en": "The lady in the shop is very kind.",
+        "gap": "Pani w sklepie jest bardzo ___.",
+        "answer": "miła",
+        "answer_lemma": "miły",
+        "audio": "media/audio/mily__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "pani",
+          "w",
+          "sklep",
+          "być",
+          "bardzo",
+          "miły"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "friendly shop assistant smiling at a customer"
+    },
+    {
+      "id": "zapraszac",
+      "word": "zapraszać",
+      "gloss": "to invite",
+      "pos": "verb",
+      "ipa": "zaˈpraʂat͡ɕ",
+      "note": null,
+      "image": "media/img/zapraszac.webp",
+      "image_alt": "a woman handing her friend a birthday invitation",
+      "image_basis": "sentence",
+      "audio": "media/audio/zapraszac.mp3",
+      "sentence": {
+        "pl": "Zapraszam cię na urodziny.",
+        "en": "I'm inviting you to my birthday.",
+        "gap": "___ cię na urodziny.",
+        "answer": "Zapraszam",
+        "answer_lemma": "zapraszać",
+        "audio": "media/audio/zapraszac__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "zapraszać",
+          "ty",
+          "na",
+          "urodziny"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "hand giving an invitation card"
+    },
+    {
+      "id": "spozniac_sie",
+      "word": "spóźniać się",
+      "gloss": "to be late",
+      "pos": "verb",
+      "ipa": "ˈspuʑɲat͡ɕ ɕɛ",
+      "note": null,
+      "image": "media/img/spozniac_sie.webp",
+      "image_alt": "a man looking at his watch",
+      "image_basis": "sentence",
+      "audio": "media/audio/spozniac_sie.mp3",
+      "sentence": {
+        "pl": "Znowu się spóźniasz!",
+        "en": "You're late again!",
+        "gap": "Znowu się ___!",
+        "answer": "spóźniasz",
+        "answer_lemma": "spóźniać się",
+        "audio": "media/audio/spozniac_sie__sentence.mp3",
+        "voice": "Daniel",
+        "lemmas": [
+          "znowu",
+          "się",
+          "spóźniać się"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man running late looking at his watch"
+    },
+    {
+      "id": "pozyczac",
+      "word": "pożyczać",
+      "gloss": "to lend, to borrow",
+      "pos": "verb",
+      "ipa": "pɔˈʐɨt͡ʂat͡ɕ",
+      "note": null,
+      "image": "media/img/pozyczac.webp",
+      "image_alt": "two friends with bicycles at sunset",
+      "image_basis": "sentence",
+      "audio": "media/audio/pozyczac.mp3",
+      "sentence": {
+        "pl": "Kolega pożycza mi rower.",
+        "en": "My friend is lending me his bike.",
+        "gap": "Kolega ___ mi rower.",
+        "answer": "pożycza",
+        "answer_lemma": "pożyczać",
+        "audio": "media/audio/pozyczac__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "kolega",
+          "pożyczać",
+          "ja",
+          "rower"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man handing a bicycle to a friend"
+    },
+    {
+      "id": "pokazywac",
+      "word": "pokazywać",
+      "gloss": "to show",
+      "pos": "verb",
+      "ipa": "pɔkaˈzɨvat͡ɕ",
+      "note": null,
+      "image": "media/img/pokazywac.webp",
+      "image_alt": "hands pointing at photos in an old album",
+      "image_basis": "sentence",
+      "audio": "media/audio/pokazywac.mp3",
+      "sentence": {
+        "pl": "Babcia pokazuje dzieciom stare zdjęcia.",
+        "en": "Grandma is showing the children old photos.",
+        "gap": "Babcia ___ dzieciom stare zdjęcia.",
+        "answer": "pokazuje",
+        "answer_lemma": "pokazywać",
+        "audio": "media/audio/pokazywac__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "babcia",
+          "pokazywać",
+          "dziecko",
+          "stary",
+          "zdjęcie"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "grandmother showing a photo album to grandchildren"
+    },
+    {
+      "id": "bulka",
+      "word": "bułka",
+      "gloss": "bread roll",
+      "pos": "noun",
+      "ipa": "ˈbuwka",
+      "note": null,
+      "image": "media/img/bulka.webp",
+      "image_alt": "a pile of bread rolls",
+      "image_basis": "sentence",
+      "audio": "media/audio/bulka.mp3",
+      "sentence": {
+        "pl": "Na śniadanie jem bułkę z masłem.",
+        "en": "For breakfast I eat a roll with butter.",
+        "gap": "Na śniadanie jem ___ z masłem.",
+        "answer": "bułkę",
+        "answer_lemma": "bułka",
+        "audio": "media/audio/bulka__sentence.mp3",
+        "voice": "River",
+        "lemmas": [
+          "na",
+          "śniadanie",
+          "jeść",
+          "bułka",
+          "z",
+          "masło"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "bread roll with butter"
+    },
+    {
+      "id": "kurczak",
+      "word": "kurczak",
+      "gloss": "chicken",
+      "pos": "noun",
+      "ipa": "ˈkurt͡ʂak",
+      "note": null,
+      "image": "media/img/kurczak.webp",
+      "image_alt": "chickens pecking in a garden",
+      "image_basis": "sentence",
+      "audio": "media/audio/kurczak.mp3",
+      "sentence": {
+        "pl": "Dziadek ma w ogrodzie kurczaki.",
+        "en": "Grandad keeps chickens in the garden.",
+        "gap": "Dziadek ma w ogrodzie ___.",
+        "answer": "kurczaki",
+        "answer_lemma": "kurczak",
+        "audio": "media/audio/kurczak__sentence.mp3",
+        "voice": "Antoni",
+        "lemmas": [
+          "dziadek",
+          "mieć",
+          "w",
+          "ogród",
+          "kurczak"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": false,
+      "image_query": "chickens in a garden"
+    },
+    {
+      "id": "biuro",
+      "word": "biuro",
+      "gloss": "office",
+      "pos": "noun",
+      "ipa": "ˈbjurɔ",
+      "note": null,
+      "image": "media/img/biuro.webp",
+      "image_alt": "an empty open-plan office",
+      "image_basis": "sentence",
+      "audio": "media/audio/biuro.mp3",
+      "sentence": {
+        "pl": "Dzisiaj w biurze jest cicho.",
+        "en": "It's quiet in the office today.",
+        "gap": "Dzisiaj w ___ jest cicho.",
+        "answer": "biurze",
+        "answer_lemma": "biuro",
+        "audio": "media/audio/biuro__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "dzisiaj",
+          "w",
+          "biuro",
+          "być",
+          "cicho"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "quiet office with desks"
+    },
+    {
+      "id": "basen",
+      "word": "basen",
+      "gloss": "swimming pool",
+      "pos": "noun",
+      "ipa": "ˈbasɛn",
+      "note": null,
+      "image": "media/img/basen.webp",
+      "image_alt": "a family at an indoor swimming pool",
+      "image_basis": "sentence",
+      "audio": "media/audio/basen.mp3",
+      "sentence": {
+        "pl": "W sobotę idziemy na basen.",
+        "en": "On Saturday we are going to the swimming pool.",
+        "gap": "W sobotę idziemy na ___.",
+        "answer": "basen",
+        "answer_lemma": "basen",
+        "audio": "media/audio/basen__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "w",
+          "sobota",
+          "iść",
+          "na",
+          "basen"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "indoor swimming pool"
     }
   ]
 }

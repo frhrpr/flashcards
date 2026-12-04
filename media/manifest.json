@@ -126,6 +126,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/basen.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-basen.ogg",
+    "fingerprint": "bcbb57371d27592b",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-basen.ogg",
+    "seconds": 1.1,
+    "source": "commons",
+    "text": "basen"
+  },
+  "media/audio/basen__sentence.mp3": {
+    "fingerprint": "4077812fdc8c72cc",
+    "gain_db": 0.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.54,
+    "source": "tts",
+    "text": "W sobotę idziemy na basen.",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
+  },
   "media/audio/bialy.mp3": {
     "author": "user:tsca",
     "commons_file": "Pl-biały.ogg",
@@ -188,6 +209,27 @@
     "text": "Mam bilet na pociąg.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/biuro.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-biuro.ogg",
+    "fingerprint": "2a39fa5aa56ecb2c",
+    "gain_db": -2.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-biuro.ogg",
+    "seconds": 1.23,
+    "source": "commons",
+    "text": "biuro"
+  },
+  "media/audio/biuro__sentence.mp3": {
+    "fingerprint": "41c12e190758ba72",
+    "gain_db": 5.6,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.52,
+    "source": "tts",
+    "text": "Dzisiaj w biurze jest cicho.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
   },
   "media/audio/blisko.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -315,6 +357,27 @@
     "text": "Boli mnie brzuch.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/bulka.mp3": {
+    "author": "Frizabela",
+    "commons_file": "Pl-bułka.ogg",
+    "fingerprint": "b383509be890c219",
+    "gain_db": -4.0,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-bu%C5%82ka.ogg",
+    "seconds": 0.81,
+    "source": "commons",
+    "text": "bułka"
+  },
+  "media/audio/bulka__sentence.mp3": {
+    "fingerprint": "9f1a6ccb9dc800e7",
+    "gain_db": 1.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.67,
+    "source": "tts",
+    "text": "Na śniadanie jem bułkę z masłem.",
+    "voice": "SAz9YHcvj6GT2YYXdXww",
+    "voice_name": "River"
   },
   "media/audio/buty.mp3": {
     "fingerprint": "38d8fbee0636d8cf",
@@ -1647,6 +1710,27 @@
     "text": "To jest szafka numer dwa.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/dwadziescia.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-dwadzieścia.ogg",
+    "fingerprint": "f81a011d5ca1fef5",
+    "gain_db": 0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-dwadzie%C5%9Bcia.ogg",
+    "seconds": 1.59,
+    "source": "commons",
+    "text": "dwadzieścia"
+  },
+  "media/audio/dwadziescia__sentence.mp3": {
+    "fingerprint": "e60554d14e4ef9f6",
+    "gain_db": 4.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.59,
+    "source": "tts",
+    "text": "Mój brat ma dwadzieścia lat.",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
   },
   "media/audio/dwanascie.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -3313,6 +3397,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/kurczak.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-kurczak.ogg",
+    "fingerprint": "d78d14efc2167822",
+    "gain_db": -0.2,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-kurczak.ogg",
+    "seconds": 1.28,
+    "source": "commons",
+    "text": "kurczak"
+  },
+  "media/audio/kurczak__sentence.mp3": {
+    "fingerprint": "860dee0ec976d0f8",
+    "gain_db": -1.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.59,
+    "source": "tts",
+    "text": "Dziadek ma w ogrodzie kurczaki.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/kurtka.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-kurtka.ogg",
@@ -3646,6 +3751,27 @@
     "seconds": 0.99,
     "source": "tts",
     "text": "Bardzo lubię lody.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/lotnisko.mp3": {
+    "author": "Wyksztalcioch",
+    "commons_file": "Pl-lotnisko.ogg",
+    "fingerprint": "2dcc0166ad44bf19",
+    "gain_db": 0.8,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-lotnisko.ogg",
+    "seconds": 1.02,
+    "source": "commons",
+    "text": "lotnisko"
+  },
+  "media/audio/lotnisko__sentence.mp3": {
+    "fingerprint": "1ca4eebe6e579776",
+    "gain_db": 0.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.59,
+    "source": "tts",
+    "text": "Na lotnisku jest dużo ludzi.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -4266,6 +4392,27 @@
     "text": "Moje mieszkanie jest małe, ale ładne.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/mily.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-miły.ogg",
+    "fingerprint": "cacd125a7cee529c",
+    "gain_db": -2.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-mi%C5%82y.ogg",
+    "seconds": 1.15,
+    "source": "commons",
+    "text": "miły"
+  },
+  "media/audio/mily__sentence.mp3": {
+    "fingerprint": "1062cea33cccdde6",
+    "gain_db": 4.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.8,
+    "source": "tts",
+    "text": "Pani w sklepie jest bardzo miła.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
   },
   "media/audio/minuta.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -4920,6 +5067,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/niski.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-niski.ogg",
+    "fingerprint": "c00b088c015d67ea",
+    "gain_db": -0.4,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-niski.ogg",
+    "seconds": 1.7,
+    "source": "commons",
+    "text": "niski"
+  },
+  "media/audio/niski__sentence.mp3": {
+    "fingerprint": "d2c9b52634044a46",
+    "gain_db": 3.6,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.62,
+    "source": "tts",
+    "text": "Moja babcia jest bardzo niska.",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
+  },
   "media/audio/noc.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-noc.ogg",
@@ -5024,6 +5192,27 @@
     "text": "Nóż jest na stole.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/nudny.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-nudny.ogg",
+    "fingerprint": "8f9c8a1f99a79db2",
+    "gain_db": -0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-nudny.ogg",
+    "seconds": 1.59,
+    "source": "commons",
+    "text": "nudny"
+  },
+  "media/audio/nudny__sentence.mp3": {
+    "fingerprint": "291cec91dc7415b7",
+    "gain_db": 3.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.65,
+    "source": "tts",
+    "text": "Ten film jest bardzo nudny.",
+    "voice": "onwK4e9ZLuTAKqWW03F9",
+    "voice_name": "Daniel"
   },
   "media/audio/numer.mp3": {
     "author": "Derbeth",
@@ -6036,6 +6225,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/pokazywac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-pokazywać.ogg",
+    "fingerprint": "641155b3ee7f8954",
+    "gain_db": -0.3,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-pokazywa%C4%87.ogg",
+    "seconds": 1.78,
+    "source": "commons",
+    "text": "pokazywać"
+  },
+  "media/audio/pokazywac__sentence.mp3": {
+    "fingerprint": "ebb7f5f3deba820b",
+    "gain_db": 0.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.19,
+    "source": "tts",
+    "text": "Babcia pokazuje dzieciom stare zdjęcia.",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
+  },
   "media/audio/pokoj.mp3": {
     "author": "Wyksztalcioch",
     "commons_file": "Pl-pokój.ogg",
@@ -6267,6 +6477,27 @@
     "text": "Jest późno. Idę spać.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/pozyczac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-pożyczać.ogg",
+    "fingerprint": "19d40308d88b57a5",
+    "gain_db": -0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-po%C5%BCycza%C4%87.ogg",
+    "seconds": 1.7,
+    "source": "commons",
+    "text": "pożyczać"
+  },
+  "media/audio/pozyczac__sentence.mp3": {
+    "fingerprint": "23e9e3281a0cf698",
+    "gain_db": 2.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.57,
+    "source": "tts",
+    "text": "Kolega pożycza mi rower.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
   },
   "media/audio/praca.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -6520,6 +6751,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/przystanek.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-przystanek.ogg",
+    "fingerprint": "ba7b0d3868f53171",
+    "gain_db": 1.7,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-przystanek.ogg",
+    "seconds": 0.84,
+    "source": "commons",
+    "text": "przystanek"
+  },
+  "media/audio/przystanek__sentence.mp3": {
+    "fingerprint": "7a76fa6dc7bc01fe",
+    "gain_db": 4.6,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.54,
+    "source": "tts",
+    "text": "Przystanek jest blisko domu.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
+  },
   "media/audio/ptak.mp3": {
     "author": "Marcowy zając",
     "commons_file": "Pl-ptak.ogg",
@@ -6646,6 +6898,27 @@
     "text": "Poproszę rachunek.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/radio.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-radio.ogg",
+    "fingerprint": "0af36f276fd6773f",
+    "gain_db": -0.2,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-radio.ogg",
+    "seconds": 1.28,
+    "source": "commons",
+    "text": "radio"
+  },
+  "media/audio/radio__sentence.mp3": {
+    "fingerprint": "6ccd37d43d4a1bc0",
+    "gain_db": 4.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.85,
+    "source": "tts",
+    "text": "Rano słucham radia w kuchni.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
   },
   "media/audio/rano.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -7574,6 +7847,28 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/spozniac_sie.mp3": {
+    "fingerprint": "e540972a36124b99",
+    "gain_db": -0.6,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 1.02,
+    "source": "tts",
+    "text": "spóźniać się",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/spozniac_sie__sentence.mp3": {
+    "fingerprint": "9c862ae6da2ab90f",
+    "gain_db": 4.0,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.2,
+    "source": "tts",
+    "text": "Znowu się spóźniasz!",
+    "voice": "onwK4e9ZLuTAKqWW03F9",
+    "voice_name": "Daniel"
+  },
   "media/audio/sprzatac.mp3": {
     "fingerprint": "247e4fcb1e17c5b9",
     "gain_db": -3.0,
@@ -7700,6 +7995,27 @@
     "text": "W parku jest stare drzewo.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/sto.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-sto.ogg",
+    "fingerprint": "e9a41061e456ad22",
+    "gain_db": 1.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-sto.ogg",
+    "seconds": 0.71,
+    "source": "commons",
+    "text": "sto"
+  },
+  "media/audio/sto__sentence.mp3": {
+    "fingerprint": "5fe88af55b2c2f65",
+    "gain_db": 4.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.85,
+    "source": "tts",
+    "text": "Mój pokój w hotelu ma numer sto.",
+    "voice": "SAz9YHcvj6GT2YYXdXww",
+    "voice_name": "River"
   },
   "media/audio/stol.mp3": {
     "author": "Frizabela",
@@ -8247,6 +8563,27 @@
     "text": "Ta torba jest bardzo ciężka.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/tramwaj.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-tramwaj.ogg",
+    "fingerprint": "ea4656e0f5439411",
+    "gain_db": -0.4,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-tramwaj.ogg",
+    "seconds": 1.7,
+    "source": "commons",
+    "text": "tramwaj"
+  },
+  "media/audio/tramwaj__sentence.mp3": {
+    "fingerprint": "2bc6f5a92a3d95b8",
+    "gain_db": 4.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.46,
+    "source": "tts",
+    "text": "Do pracy jadę tramwajem.",
+    "voice": "onwK4e9ZLuTAKqWW03F9",
+    "voice_name": "Daniel"
   },
   "media/audio/troche.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -9287,6 +9624,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/zapraszac.mp3": {
+    "author": "Ewczy",
+    "commons_file": "Pl-zapraszać.ogg",
+    "fingerprint": "fa82868a5a5c6a4a",
+    "gain_db": 14.7,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-zaprasza%C4%87.ogg",
+    "seconds": 1.52,
+    "source": "commons",
+    "text": "zapraszać"
+  },
+  "media/audio/zapraszac__sentence.mp3": {
+    "fingerprint": "ba87bc6537dedda0",
+    "gain_db": -3.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.67,
+    "source": "tts",
+    "text": "Zapraszam cię na urodziny.",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
+  },
   "media/audio/zaraz.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-zaraz.ogg",
@@ -9350,6 +9708,27 @@
     "text": "Robię zdjęcie psa.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/zdrowy.mp3": {
+    "author": "Kajervi",
+    "commons_file": "Pl-zdrowy.ogg",
+    "fingerprint": "12c78fa9c34d7090",
+    "gain_db": -0.3,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-zdrowy.ogg",
+    "seconds": 0.94,
+    "source": "commons",
+    "text": "zdrowy"
+  },
+  "media/audio/zdrowy__sentence.mp3": {
+    "fingerprint": "f681a30440867e59",
+    "gain_db": 1.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.93,
+    "source": "tts",
+    "text": "Dziadek jest stary, ale zdrowy.",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
   },
   "media/audio/zgubic.mp3": {
     "fingerprint": "51c9ed90e6d8027d",
@@ -9478,6 +9857,48 @@
     "text": "Kawa jest zimna.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/zle.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-źle.ogg",
+    "fingerprint": "7f1c0effe4a43f33",
+    "gain_db": 1.8,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-%C5%BAle.ogg",
+    "seconds": 0.91,
+    "source": "commons",
+    "text": "źle"
+  },
+  "media/audio/zle__sentence.mp3": {
+    "fingerprint": "a31e457451465bfe",
+    "gain_db": 5.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.65,
+    "source": "tts",
+    "text": "Mój brat śpiewa bardzo źle.",
+    "voice": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian"
+  },
+  "media/audio/zloty.mp3": {
+    "author": "voice: pl:User:Apfelsine \n\nrecorded by; Ralf Lotys (Sicherlich)",
+    "commons_file": "Pl-złoty.ogg",
+    "fingerprint": "24f8b2980d9307e3",
+    "gain_db": 4.9,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-z%C5%82oty.ogg",
+    "seconds": 1.02,
+    "source": "commons",
+    "text": "złoty"
+  },
+  "media/audio/zloty__sentence.mp3": {
+    "fingerprint": "d6e30cdc388ea422",
+    "gain_db": -2.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.93,
+    "source": "tts",
+    "text": "Kawa kosztuje dziesięć złotych.",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
   },
   "media/audio/zly.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -9809,6 +10230,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/basen.webp": {
+    "author": "havenholidays",
+    "bytes": 85030,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "0f111db9895c971c",
+    "licence": "BY-ND",
+    "original_size": "1024x683",
+    "process_version": 1,
+    "size": "682x682",
+    "source": "openverse",
+    "source_url": "https://www.flickr.com/photos/23903805@N07/2282182244",
+    "title": "Far Grange Indoor Swimming Pool"
+  },
   "media/img/bialy.webp": {
     "bytes": 13248,
     "check": {
@@ -9856,6 +10295,24 @@
     "prompt": "Close up of a hand holding a small paper train ticket, only a few numbers printed on it, the background blurred. No words, only the numbers. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/biuro.webp": {
+    "author": "Adolfo Félix",
+    "bytes": 44238,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "475b3af248e43114",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/office-workspace-with-white-desks-PG8NyM_Mcts",
+    "title": "An open plan office with rows of white desks and frosted glass partitions"
   },
   "media/img/blisko.webp": {
     "bytes": 113944,
@@ -9936,6 +10393,24 @@
     "prompt": "A person sitting on a sofa with both hands pressed to their stomach, leaning forward. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/bulka.webp": {
+    "author": "James Coleman",
+    "bytes": 55464,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "f66ef3cbb666d3d1",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/baked-breads-TJ6EVBgN5ls",
+    "title": "baked breads"
   },
   "media/img/buty.webp": {
     "bytes": 20054,
@@ -10910,6 +11385,24 @@
     "prompt": "A metal numeral 2 screwed to a painted locker door, seen close. No words, only the numbers. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/dwadziescia.webp": {
+    "author": "Matthew Ball",
+    "bytes": 82454,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "1f0ee5a4c5453b10",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/woman-in-black-sunglasses-holding-yellow-inflatable-ring-dQT3E8VFXIg",
+    "title": "woman in black sunglasses holding yellow inflatable ring"
   },
   "media/img/dwanascie.webp": {
     "bytes": 39714,
@@ -12093,6 +12586,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/kurczak.webp": {
+    "author": "Lukas Neumann",
+    "bytes": 72752,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "3b974435adaa0e58",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-group-of-chickens-in-a-yard-PdOq-zD4S9M",
+    "title": "a group of chickens in a yard"
+  },
   "media/img/kurtka.webp": {
     "bytes": 46484,
     "check": {
@@ -12350,6 +12861,24 @@
     "prompt": "Three scoops of ice cream in a tall glass bowl on a table. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/lotnisko.webp": {
+    "author": "Pim de Boer",
+    "bytes": 79682,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "6953269e82a42cb1",
+    "licence": "Unsplash License",
+    "original_size": "1600x900",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-group-of-people-walking-through-an-airport-CRFeQSGKDfU",
+    "title": "a group of people walking through an airport"
   },
   "media/img/lozko.webp": {
     "bytes": 30008,
@@ -12800,6 +13329,24 @@
     "prompt": "A small bright studio flat seen from the door: a sofa, a few plants, a little kitchen corner and a big window. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/mily.webp": {
+    "author": "Vitaly Gariev",
+    "bytes": 39066,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "4f6e35d223e8b57b",
+    "licence": "Unsplash License",
+    "original_size": "1600x900",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-barista-smiles-while-talking-to-a-customer-r92rfq1iarM",
+    "title": "A barista smiles while talking to a customer"
   },
   "media/img/minuta.webp": {
     "bytes": 22188,
@@ -13282,6 +13829,23 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/niski.webp": {
+    "author": "supplied by user",
+    "bytes": 54304,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "ec46cc24aedbe325",
+    "licence": "n/a",
+    "original": "niski-supplied.webp",
+    "original_size": "1254x1254",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "supplied"
+  },
   "media/img/noc.webp": {
     "bytes": 64700,
     "check": {
@@ -13361,6 +13925,24 @@
     "prompt": "A single kitchen knife lying on a wooden board, seen from above. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/nudny.webp": {
+    "author": "Adrian Swancar",
+    "bytes": 18844,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "662929f566673053",
+    "licence": "Unsplash License",
+    "original_size": "1600x1200",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/man-wearing-black-crew-neck-top-roCfgvkBLVY",
+    "title": "man wearing black crew-neck top"
   },
   "media/img/numer.webp": {
     "bytes": 28418,
@@ -14089,6 +14671,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/pokazywac.webp": {
+    "author": "Alexa Serafin",
+    "bytes": 40534,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "ad23689cc658679b",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/an-older-woman-holding-a-picture-of-a-young-girl-RLxxk1zgeVo",
+    "title": "An older woman holding a picture of a young girl"
+  },
   "media/img/pokoj.webp": {
     "bytes": 31136,
     "check": {
@@ -14260,6 +14860,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/pozyczac.webp": {
+    "author": "Andrei Castanha",
+    "bytes": 71502,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "The image shows two people who each already have a bicycle, with no depiction or clear implication of lending or borrowing.",
+      "verdict": "flag",
+      "why": "does not clearly show the word"
+    },
+    "fingerprint": "8126f12a86e251de",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-couple-of-men-standing-next-to-a-bike-in-a-field-eD4ipb7pn68",
+    "title": "A couple of men standing next to a bike in a field"
+  },
   "media/img/praca.webp": {
     "author": "supplied by user",
     "bytes": 83614,
@@ -14428,6 +15046,24 @@
     "source_url": "https://unsplash.com/photos/two-women-sitting-at-a-table-with-drinks-uzxx6p4CHdQ",
     "title": "two women sitting at a table with drinks"
   },
+  "media/img/przystanek.webp": {
+    "author": "MAILAI",
+    "bytes": 185102,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "8169667b849cfba9",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x853",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/foliage-autumn-bus-stop-people-4514886/",
+    "title": "foliage, autumn, bus stop, people, maribor, slovenia, brown bus, brown stop, bus stop, bus stop, bus stop, bus stop, bus stop"
+  },
   "media/img/ptak.webp": {
     "bytes": 38936,
     "check": {
@@ -14523,6 +15159,24 @@
     "prompt": "A waiter placing a small closed leather bill folder on a restaurant table in front of a customer who has finished eating. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/radio.webp": {
+    "author": "Justin Snow",
+    "bytes": 18416,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "d2a38a7e4c76771f",
+    "licence": "BY-ND",
+    "original_size": "500x333",
+    "process_version": 1,
+    "size": "333x334",
+    "source": "openverse",
+    "source_url": "https://www.flickr.com/photos/7158112@N04/4886295923",
+    "title": "new old radio"
   },
   "media/img/rano.webp": {
     "bytes": 154224,
@@ -15173,6 +15827,26 @@
     "source_url": "https://pixabay.com/photos/meeting-business-architect-office-2284501/",
     "title": "meeting, business, architect, office, team, plan, blueprints, teamwork, group, people, project, workplace, table, desk, meeting, meeting, meeting, business, business, business, business, business, architect, office, office, office, office, team, team, teamwork, project, workplace"
   },
+  "media/img/spozniac_sie.webp": {
+    "author": "Fortune Vieyra",
+    "bytes": 26678,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "crop": "square from y=200, by hand (centre cut off the head)",
+    "fingerprint": "2409b2882984ccc4",
+    "licence": "Unsplash License",
+    "original": "spozniac_sie-crop.png",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/man-in-white-polo-shirt-and-black-pants-standing-near-white-wall-during-daytime-QEjNXiYAOYg",
+    "title": "man in white polo shirt and black pants standing near white wall during daytime"
+  },
   "media/img/sprzatac.webp": {
     "bytes": 124488,
     "check": {
@@ -15263,6 +15937,24 @@
     "prompt": "Two identical wooden chairs side by side on a plain background: one brand new and clean, one visibly old, worn and weathered. The old one stands at the front and in focus. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/sto.webp": {
+    "author": "Tim Wildsmith",
+    "bytes": 51338,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "78fe9af6474214dd",
+    "licence": "Unsplash License",
+    "original_size": "1600x2133",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-close-up-of-a-wood-surface-jHsHY6bROCU",
+    "title": "a close up of a wood surface"
   },
   "media/img/stol.webp": {
     "bytes": 18804,
@@ -15662,6 +16354,24 @@
     "prompt": "A person on a street leaning to one side, straining to carry one very heavy, full shopping bag. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/tramwaj.webp": {
+    "author": "Kasia Derenda",
+    "bytes": 106050,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "50d14745f96958cd",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-city-street-filled-with-lots-of-traffic-and-tall-buildings-o1-MQccutLQ",
+    "title": "A city street filled with lots of traffic and tall buildings"
   },
   "media/img/troche.webp": {
     "bytes": 31818,
@@ -16386,6 +17096,23 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/zapraszac.webp": {
+    "author": "supplied by user",
+    "bytes": 114158,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "df6377ad520fcdd1",
+    "licence": "n/a",
+    "original": "zapraszac-supplied.webp",
+    "original_size": "1254x1254",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "supplied"
+  },
   "media/img/zaraz.webp": {
     "bytes": 27528,
     "check": {
@@ -16429,6 +17156,24 @@
     "prompt": "A person crouching down to take a photo of a dog with a phone. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/zdrowy.webp": {
+    "author": "qgadrian",
+    "bytes": 50930,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "ff053b5d5de42c74",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x853",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/china-old-man-dance-couple-men-4478084/",
+    "title": "china, old man, dance, couple, men, china, china, china, old man, old man, old man, dance, dance, dance, dance, dance"
   },
   "media/img/zgubic.webp": {
     "author": "supplied by user",
@@ -16520,6 +17265,41 @@
     "prompt": "A person at a table who has just sipped from a cup of coffee and is pulling a face because it has gone cold; the cup has no steam. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/zle.webp": {
+    "author": "supplied by user",
+    "bytes": 210314,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "0f4d9f1761461062",
+    "licence": "n/a",
+    "original": "zle-supplied.webp",
+    "original_size": "1254x1254",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "supplied"
+  },
+  "media/img/zloty.webp": {
+    "author": "zakwitnij",
+    "bytes": 187052,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "b22d00997bd140da",
+    "licence": "BY-SA",
+    "original_size": "1024x768",
+    "process_version": 1,
+    "size": "768x768",
+    "source": "openverse",
+    "source_url": "https://www.flickr.com/photos/11656083@N00/124661351",
+    "title": "Grosz"
   },
   "media/img/zly.webp": {
     "bytes": 44858,
