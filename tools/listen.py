@@ -107,22 +107,80 @@ def slug_of(path):
     return re.sub(r"^\d{4}-\d{2}-\d{2}-sluchanie-", "", path.name.replace(".story.txt", ""))
 
 
-def questions(path):
+# Question rules (2026-12-04, after a learner said the questions could be
+# answered by matching words without understanding the story). The rules for
+# writing them are in CLAUDE.md under "Story questions"; the mechanical ones are
+# enforced here, so the app, the paper sheet and every tool see the same thing.
+ORDER_MARK = "[order] "   # keep the options in written order (numbers, times)
+COPY_RUN = 4              # a right answer copying this many words in a row is flagged
+RULES_FROM = "2026-12-04" # stories before this were written to the old habit
+
+
+def option_order(q, opts):
+    """The order options are shown in: a shuffle seeded on the question and its
+    options, so it is the same on screen, on paper and after a reload, and it
+    does not depend on where the star was written. Until 2026-12-04 options
+    were shown as written, and the right one was written first in 110 of 169
+    questions."""
+    import hashlib, random
+    seed = hashlib.sha256("\x00".join([q, *sorted(opts)]).encode("utf-8")).hexdigest()
+    idx = list(range(len(opts)))
+    random.Random(seed).shuffle(idx)
+    return idx
+
+
+def _words(s):
+    return re.findall(r"[^\W\d_]+", s.lower())
+
+
+def copied_run(answer, story_text, n=COPY_RUN):
+    """The first run of n words the answer shares with the story, else None."""
+    a, s = _words(answer), _words(story_text)
+    grams = {tuple(s[i:i + n]) for i in range(len(s) - n + 1)}
+    for i in range(len(a) - n + 1):
+        if tuple(a[i:i + n]) in grams:
+            return " ".join(a[i:i + n])
+    return None
+
+
+def questions(path, warn=None):
     """One per line: question | option | *right option | option. Exactly one
-    star per line, at least two options, or this refuses."""
-    body = path.read_text(encoding="utf-8").split("--- lemmas ---")[0]
+    star per line, at least two options, or this refuses.
+
+    Options come back shuffled (option_order) unless the line starts with
+    ORDER_MARK. For stories dated RULES_FROM or later, a right answer that
+    copies COPY_RUN words in a row from the story is reported to `warn`
+    (a list) or printed: it should say the same thing in other words."""
+    text = path.read_text(encoding="utf-8")
+    body = text.split("--- lemmas ---")[0]
     if "--- pytania ---" not in body:
         return []
+    story, qpart = body.split("--- pytania ---", 1)
+    new_rules = path.name[:10] >= RULES_FROM
     out = []
-    for line in body.split("--- pytania ---")[1].strip().splitlines():
+    for line in qpart.strip().splitlines():
         if not line.strip():
             continue
+        keep = line.startswith(ORDER_MARK)
+        if keep:
+            line = line[len(ORDER_MARK):]
         q, *opts = [x.strip() for x in line.split("|")]
         stars = [i for i, o in enumerate(opts) if o.startswith("*")]
         if len(opts) < 2 or len(stars) != 1:
             sys.exit(f"listen: {path.name}: needs 2+ options and exactly one *: {line}")
-        out.append({"q": q, "options": [o.lstrip("*").strip() for o in opts],
-                    "answer": stars[0]})
+        opts = [o.lstrip("*").strip() for o in opts]
+        if new_rules:
+            run = copied_run(opts[stars[0]], story)
+            if run:
+                msg = (f"{path.name}: the answer to {q!r} copies the story "
+                       f"word for word ({run!r}); say it in other words")
+                if warn is None:
+                    print("  ! " + msg)
+                else:
+                    warn.append(msg)
+        order = list(range(len(opts))) if keep else option_order(q, opts)
+        out.append({"q": q, "options": [opts[i] for i in order],
+                    "answer": order.index(stars[0])})
     return out
 
 

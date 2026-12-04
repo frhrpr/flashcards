@@ -211,6 +211,9 @@ def main():
              json.loads(NOTES.read_text(encoding="utf-8"))["notes"]
              if n.get("kind") != "form"}
 
+    # "[order] " opens a question whose options keep their written order
+    # (see listen.ORDER_MARK). It is an instruction, not a word to check.
+    body = re.sub(r"^\[order\] ", "", body, flags=re.M)
     tokens, unmapped, guess = [], [], set()
     for tok in TOKEN.findall(body):
         head = lemmas.get(tok.lower())

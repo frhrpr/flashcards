@@ -2229,7 +2229,8 @@
      "note": "dzwonic"
     },
     "gitara": {
-     "gloss": "guitar"
+     "gloss": "guitar",
+     "note": "gitara"
     },
     "grać": {
      "gloss": "to play",
@@ -2274,7 +2275,8 @@
      "note": "klucz"
     },
     "koncert": {
-     "gloss": "concert"
+     "gloss": "concert",
+     "note": "koncert"
     },
     "krzesło": {
      "gloss": "chair",
@@ -2309,7 +2311,8 @@
      "note": "musiec"
     },
     "muzyka": {
-     "gloss": "music"
+     "gloss": "music",
+     "note": "muzyka"
     },
     "móc": {
      "gloss": "can, to be able to",
@@ -2529,20 +2532,20 @@
     {
      "q": "Dlaczego Sven i Ewa nie mogą spać?",
      "options": [
-      "bo sąsiad gra i śpiewa",
       "bo Ewa jest zła",
-      "bo Sven pije kawę"
+      "bo Sven pije kawę",
+      "bo sąsiad gra i śpiewa"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Dlaczego Ewa jest zła?",
      "options": [
-      "bo jest zmęczona i chce spać",
+      "bo Kuba gra w parku",
       "bo Sven nie lubi problemów",
-      "bo Kuba gra w parku"
+      "bo jest zmęczona i chce spać"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Dlaczego Sven nie chce iść do sąsiada?",
@@ -2565,38 +2568,38 @@
     {
      "q": "Co robi Kuba, kiedy Sven przychodzi?",
      "options": [
-      "robi kawę i daje Svenowi ciasto",
+      "zamyka okno",
       "gra koncert w parku",
-      "zamyka okno"
+      "robi kawę i daje Svenowi ciasto"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Dlaczego Sven nie mówi o muzyce?",
      "options": [
-      "bo Kuba mówi i mówi",
       "bo Ewa czeka",
-      "bo Kuba śpiewa ładnie"
+      "bo Kuba śpiewa ładnie",
+      "bo Kuba mówi i mówi"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Dlaczego Ewa nie śpi, kiedy Sven wraca?",
      "options": [
-      "bo czeka na Svena",
       "bo pije kawę",
-      "bo jest w parku"
+      "bo jest w parku",
+      "bo czeka na Svena"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Co Sven ma teraz?",
      "options": [
+      "ciasto",
       "dwa bilety na koncert",
-      "gitarę",
-      "ciasto"
+      "gitarę"
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   },
@@ -5026,7 +5029,8 @@
      "note": "lezec"
     },
     "lista": {
-     "gloss": "list"
+     "gloss": "list",
+     "note": "lista"
     },
     "lubić": {
      "gloss": "to like",
@@ -5199,7 +5203,8 @@
      "note": "telefon"
     },
     "telewizja": {
-     "gloss": "television"
+     "gloss": "television (what is on TV)",
+     "note": "telewizja"
     },
     "teraz": {
      "gloss": "now",
@@ -5268,45 +5273,45 @@
     {
      "q": "Dlaczego Ewa chce zrobić rybę?",
      "options": [
+      "bo ryba jest na stole",
       "bo Ola bardzo lubi rybę",
-      "bo Sven kupuje rybę",
-      "bo ryba jest na stole"
+      "bo Sven kupuje rybę"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Dlaczego Ewa nie idzie do sklepu?",
      "options": [
-      "bo musi myć okna",
+      "bo pisze listę",
       "bo pada deszcz",
-      "bo pisze listę"
+      "bo musi myć okna"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Dlaczego Sven nie dzwoni do Ewy ze sklepu?",
      "options": [
+      "bo sklep jest daleko",
       "bo telefon jest w domu",
-      "bo Ewa myje okna",
-      "bo sklep jest daleko"
+      "bo Ewa myje okna"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Co Sven pamięta z listy?",
      "options": [
-      "ser",
+      "ryż",
       "rybę",
-      "ryż"
+      "ser"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Dlaczego Ewa jest zła?",
      "options": [
       "bo Sven nie kupuje ryby",
-      "bo Sven kupuje czekoladę",
-      "bo Piotr i Ola przychodzą późno"
+      "bo Piotr i Ola przychodzą późno",
+      "bo Sven kupuje czekoladę"
      ],
      "answer": 0
     },
@@ -5331,11 +5336,11 @@
     {
      "q": "Kto teraz zawsze pisze listę?",
      "options": [
+      "Ola",
       "Sven",
-      "Ewa",
-      "Ola"
+      "Ewa"
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   },
@@ -7694,10 +7699,12 @@
      "gloss": "thank you"
     },
     "fantastyczny": {
-     "gloss": "fantastic"
+     "gloss": "fantastic",
+     "note": "fantastyczny"
     },
     "gol": {
-     "gloss": "goal (football)"
+     "gloss": "goal (football)",
+     "note": "gol"
     },
     "grać": {
      "gloss": "to play",
@@ -7750,7 +7757,8 @@
      "note": "kiedy"
     },
     "koncert": {
-     "gloss": "concert"
+     "gloss": "concert",
+     "note": "koncert"
     },
     "krzyczeć": {
      "gloss": "to shout, scream",
@@ -7772,7 +7780,8 @@
      "note": "lubic"
     },
     "mecz": {
-     "gloss": "match, game (football)"
+     "gloss": "match (sport)",
+     "note": "mecz"
     },
     "mieć": {
      "gloss": "to have",
@@ -7839,7 +7848,8 @@
      "note": "patrzec"
     },
     "pizza": {
-     "gloss": "pizza"
+     "gloss": "pizza",
+     "note": "pizza"
     },
     "pić": {
      "gloss": "to drink",
@@ -7987,19 +7997,19 @@
      "q": "Dlaczego Sven jest szczęśliwy rano?",
      "options": [
       "bo wieczorem Polska gra mecz",
-      "bo babcia przychodzi na obiad",
-      "bo ma dwa bilety"
+      "bo ma dwa bilety",
+      "bo babcia przychodzi na obiad"
      ],
      "answer": 0
     },
     {
      "q": "Dlaczego Sven nie jest już szczęśliwy, kiedy Ewa mówi o babci?",
      "options": [
-      "bo chce oglądać mecz cicho",
+      "bo nie ma pizzy",
       "bo nie lubi babci",
-      "bo nie ma pizzy"
+      "bo chce oglądać mecz cicho"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Z czym przychodzi babcia?",
@@ -8013,47 +8023,47 @@
     {
      "q": "O czym myśli Sven, kiedy babcia mówi?",
      "options": [
-      "o meczu",
       "o koncercie",
+      "o meczu",
       "o pizzy"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Co babcia chce robić wieczorem?",
      "options": [
+      "iść na koncert",
       "oglądać mecz",
-      "czytać w kuchni",
-      "iść na koncert"
+      "czytać w kuchni"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Dlaczego Sven i Adam nie słyszą telewizora?",
      "options": [
-      "bo babcia krzyczy",
       "bo Ewa się śmieje",
-      "bo telewizor jest cicho"
+      "bo telewizor jest cicho",
+      "bo babcia krzyczy"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Dlaczego babcia nie może oglądać meczu w sobotę?",
      "options": [
       "bo idzie z Ewą na koncert",
-      "bo Polska nie gra",
-      "bo nie lubi meczu"
+      "bo nie lubi meczu",
+      "bo Polska nie gra"
      ],
      "answer": 0
     },
     {
      "q": "Dlaczego Sven i Adam nie mogą iść na koncert?",
      "options": [
+      "bo babcia nie chce",
       "bo Ewa ma tylko dwa bilety",
-      "bo oglądają mecz",
-      "bo babcia nie chce"
+      "bo oglądają mecz"
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   },
@@ -10576,7 +10586,8 @@
      "note": "kiedy"
     },
     "koncert": {
-     "gloss": "concert"
+     "gloss": "concert",
+     "note": "koncert"
     },
     "kto": {
      "gloss": "who"
@@ -10593,7 +10604,8 @@
      "note": "kupowac"
     },
     "mecz": {
-     "gloss": "match, game (football)"
+     "gloss": "match (sport)",
+     "note": "mecz"
     },
     "mieć": {
      "gloss": "to have",
@@ -10670,7 +10682,8 @@
      "note": "pisac"
     },
     "pizza": {
-     "gloss": "pizza"
+     "gloss": "pizza",
+     "note": "pizza"
     },
     "piątek": {
      "gloss": "Friday",
@@ -10838,74 +10851,74 @@
     {
      "q": "Dlaczego Ewa jest szczęśliwa w piątek?",
      "options": [
-      "bo ma dwa bilety na koncert",
       "bo Polska gra mecz",
-      "bo babcia śpiewa"
+      "bo babcia śpiewa",
+      "bo ma dwa bilety na koncert"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Dlaczego Sven nie chce iść na koncert?",
      "options": [
-      "bo chce oglądać mecz",
       "bo pracuje",
+      "bo chce oglądać mecz",
       "bo jedzie do Gdańska"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Dlaczego Piotr i Ola nie mogą iść?",
      "options": [
+      "bo oglądają mecz",
       "bo jadą do Gdańska",
-      "bo pracują",
-      "bo oglądają mecz"
+      "bo pracują"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Kto nie może iść, bo w sobotę pracuje?",
      "options": [
-      "Adam",
+      "babcia",
       "Piotr",
-      "babcia"
+      "Adam"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Kto idzie z Ewą na koncert?",
      "options": [
-      "babcia",
       "Sven",
+      "babcia",
       "Ola"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Co Sven ogląda w sobotę wieczorem?",
      "options": [
       "człowieka, który gotuje zupę",
-      "mecz",
-      "koncert"
+      "koncert",
+      "mecz"
      ],
      "answer": 0
     },
     {
      "q": "Dlaczego Sven nie może znaleźć meczu?",
      "options": [
+      "bo Adam przychodzi z pizzą",
       "bo mecz jest jutro",
-      "bo pada deszcz",
-      "bo Adam przychodzi z pizzą"
+      "bo pada deszcz"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Dlaczego Sven i Adam nie mogą iść na koncert?",
      "options": [
-      "bo bilety mają Ewa i babcia",
       "bo pada deszcz",
+      "bo bilety mają Ewa i babcia",
       "bo oglądają mecz"
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   },
@@ -12253,44 +12266,44 @@
      "q": "Kto dzwoni do Svena?",
      "options": [
       "Marcin",
-      "Ewa",
-      "kelner"
+      "kelner",
+      "Ewa"
      ],
      "answer": 0
     },
     {
      "q": "Jak ma na imię pies?",
      "options": [
-      "Burek",
       "Marcin",
-      "Sven"
+      "Sven",
+      "Burek"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Co Ewa ma na obiad?",
      "options": [
-      "kiełbasę, ogórki i pomidory",
       "rybę z ryżem",
+      "kiełbasę, ogórki i pomidory",
       "zupę"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Co robi Sven nad jeziorem?",
      "options": [
-      "czyta książkę",
       "robi obiad",
-      "patrzy na ptaka"
+      "patrzy na ptaka",
+      "czyta książkę"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Co je Burek?",
      "options": [
       "kiełbasę",
-      "ogórki",
-      "rybę"
+      "rybę",
+      "ogórki"
      ],
      "answer": 0
     },
@@ -12305,18 +12318,18 @@
     {
      "q": "Kto płaci w restauracji?",
      "options": [
-      "Marcin",
+      "Ewa",
       "Sven",
-      "Ewa"
+      "Marcin"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Co je Sven w restauracji?",
      "options": [
       "rybę z ryżem",
-      "zupę",
-      "chleb z serem"
+      "chleb z serem",
+      "zupę"
      ],
      "answer": 0
     }
@@ -13868,20 +13881,20 @@
     {
      "q": "Kto przychodzi na obiad?",
      "options": [
-      "Piotr i Ola",
+      "kelner",
       "babcia",
-      "kelner"
+      "Piotr i Ola"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Co robi Sven?",
      "options": [
-      "zupę i rybę",
+      "okno",
       "chleb",
-      "okno"
+      "zupę i rybę"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Czego nie ma w kuchni?",
@@ -13895,11 +13908,11 @@
     {
      "q": "Kto idzie do sklepu?",
      "options": [
-      "Sven",
       "Ewa",
+      "Sven",
       "Piotr"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Co kupuje Sven w sklepie?",
@@ -13913,20 +13926,20 @@
     {
      "q": "Gdzie Sven znajduje inną koszulę?",
      "options": [
-      "pod łóżkiem",
       "pod drzwiami",
+      "pod łóżkiem",
       "w sklepie"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Co niesie Piotr?",
      "options": [
-      "chleb",
       "masło",
-      "rybę"
+      "rybę",
+      "chleb"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Co lubią Piotr i Ola?",
@@ -15680,19 +15693,19 @@
     {
      "q": "Co myśli Ewa?",
      "options": [
-      "że Sven nie pamięta",
-      "że Adam mówi cicho"
+      "że Adam mówi cicho",
+      "że Sven nie pamięta"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Dlaczego Sven mówi cicho?",
      "options": [
-      "bo Ewa jest w domu",
       "bo Adam mówi głośno",
-      "bo Marcin nie słyszy"
+      "bo Marcin nie słyszy",
+      "bo Ewa jest w domu"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Kto zawsze mówi bardzo głośno?",
@@ -15706,11 +15719,11 @@
     {
      "q": "Co odpowiada Sven Ewie?",
      "options": [
+      "Nie mów tak głośno!",
       "Z przyjacielem.",
-      "Cicho!",
-      "Nie mów tak głośno!"
+      "Cicho!"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Gdzie jest Ewa, kiedy Sven dzwoni do Marcina?",
@@ -15739,11 +15752,11 @@
     {
      "q": "Kto słyszy wszystko?",
      "options": [
+      "Sven",
       "Marcin",
-      "Ewa",
-      "Sven"
+      "Ewa"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "Dlaczego Adam chce włączyć telewizor?",
@@ -17006,52 +17019,52 @@
     {
      "q": "Co mówi Ewa do Svena?",
      "options": [
-      "Mów głośno!",
-      "Robisz pierogi?"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Kto robi herbatę?",
-     "options": [
-      "Ewa",
-      "babcia",
-      "Sven"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Co robi babcia w sobotę?",
-     "options": [
-      "pierogi",
-      "nic",
-      "herbatę"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Czy dzieci babci robią pierogi?",
-     "options": [
-      "tak",
-      "nie"
+      "Robisz pierogi?",
+      "Mów głośno!"
      ],
      "answer": 1
     },
     {
-     "q": "Dlaczego Sven mówi głośno?",
+     "q": "Kto robi herbatę?",
      "options": [
-      "bo myśli, że babcia nie słyszy",
-      "bo babcia mówi głośno"
+      "babcia",
+      "Ewa",
+      "Sven"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Co robi babcia w sobotę?",
+     "options": [
+      "herbatę",
+      "pierogi",
+      "nic"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Czy dzieci babci robią pierogi?",
+     "options": [
+      "nie",
+      "tak"
      ],
      "answer": 0
     },
     {
+     "q": "Dlaczego Sven mówi głośno?",
+     "options": [
+      "bo babcia mówi głośno",
+      "bo myśli, że babcia nie słyszy"
+     ],
+     "answer": 1
+    },
+    {
      "q": "Co myśli babcia?",
      "options": [
-      "że Sven nie słyszy dobrze",
-      "że Sven robi pierogi"
+      "że Sven robi pierogi",
+      "że Sven nie słyszy dobrze"
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   },
@@ -18600,72 +18613,72 @@
     {
      "q": "Co je Marcin w pociągu?",
      "options": [
-      "chleb z serem",
+      "herbatę z cytryną",
       "pierogi z mięsem",
-      "herbatę z cytryną"
+      "chleb z serem"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "Z czym Marcin pije herbatę?",
      "options": [
-      "z mlekiem",
       "z cytryną",
-      "z serem"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Kto mówi po polsku tylko trochę?",
-     "options": [
-      "Sven",
-      "Marcin",
-      "Ewa"
+      "z serem",
+      "z mlekiem"
      ],
      "answer": 0
     },
     {
+     "q": "Kto mówi po polsku tylko trochę?",
+     "options": [
+      "Ewa",
+      "Marcin",
+      "Sven"
+     ],
+     "answer": 2
+    },
+    {
      "q": "Czy polski jest łatwy?",
      "options": [
-      "Tak, polski jest łatwy.",
-      "Nie, polski nie jest łatwy."
+      "Nie, polski nie jest łatwy.",
+      "Tak, polski jest łatwy."
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "Co je Sven?",
      "options": [
+      "pierogi",
       "chleb z serem",
-      "czekoladę",
-      "pierogi"
+      "czekoladę"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "Do kogo jedzie Marcin?",
      "options": [
       "do przyjaciela",
-      "do Ewy",
-      "do domu"
+      "do domu",
+      "do Ewy"
      ],
      "answer": 0
     },
     {
      "q": "Z kim Sven mówi po polsku w pociągu?",
      "options": [
-      "z Ewą",
-      "z Marcinem"
+      "z Marcinem",
+      "z Ewą"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "Do kogo dzwoni Sven?",
      "options": [
+      "do przyjaciela",
       "do Marcina",
-      "do Ewy",
-      "do przyjaciela"
+      "do Ewy"
      ],
-     "answer": 1
+     "answer": 2
     }
    ]
   },
@@ -20182,72 +20195,72 @@
      "q": "Co kupuje Sven?",
      "options": [
       "rybę, chleb, ser i lody",
-      "zupę",
-      "czekoladę"
+      "czekoladę",
+      "zupę"
      ],
      "answer": 0
     },
     {
      "q": "Co robi Ewa?",
      "options": [
-      "rybę",
       "zupę",
+      "rybę",
       "lody"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "Dlaczego Ewa jest głodna?",
      "options": [
       "bo jest późno, a Marcina nie ma",
-      "bo zupa jest łatwa",
-      "bo Robert je dużo"
+      "bo Robert je dużo",
+      "bo zupa jest łatwa"
      ],
      "answer": 0
     },
     {
      "q": "Z kim przychodzi Marcin?",
      "options": [
-      "z Ewą",
-      "z przyjacielem"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Gdzie pracuje Robert?",
-     "options": [
-      "w sklepie",
-      "w restauracji",
-      "w kuchni"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Co mówi Ewa w kuchni?",
-     "options": [
-      "Sven, włącz lampę!",
-      "Smacznego!",
-      "Ja znam pana!"
+      "z przyjacielem",
+      "z Ewą"
      ],
      "answer": 0
     },
     {
-     "q": "Kto mówi cicho?",
+     "q": "Gdzie pracuje Robert?",
      "options": [
-      "Marcin",
-      "Robert",
-      "Ewa"
+      "w restauracji",
+      "w sklepie",
+      "w kuchni"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Co mówi Ewa w kuchni?",
+     "options": [
+      "Ja znam pana!",
+      "Sven, włącz lampę!",
+      "Smacznego!"
      ],
      "answer": 1
     },
     {
+     "q": "Kto mówi cicho?",
+     "options": [
+      "Ewa",
+      "Marcin",
+      "Robert"
+     ],
+     "answer": 2
+    },
+    {
      "q": "Co ma Marcin dla Ewy?",
      "options": [
-      "lody",
       "czekoladę",
-      "rybę"
+      "rybę",
+      "lody"
      ],
-     "answer": 1
+     "answer": 0
     }
    ]
   },
@@ -21997,74 +22010,74 @@
     {
      "q": "Kto dzwoni do drzwi?",
      "options": [
+      "Ewa",
       "kelner",
-      "Adam",
-      "Ewa"
+      "Adam"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "Jak Adam jedzie do Krakowa?",
      "options": [
       "rowerem",
-      "z Ewą",
-      "z kelnerem"
+      "z kelnerem",
+      "z Ewą"
      ],
      "answer": 0
     },
     {
      "q": "Gdzie jest Ewa wieczorem?",
      "options": [
+      "w restauracji",
       "w domu",
-      "w pracy",
-      "w restauracji"
+      "w pracy"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "Co je Adam?",
      "options": [
-      "naleśniki z serem",
+      "zupę",
       "pierogi z mięsem",
-      "zupę"
+      "naleśniki z serem"
      ],
      "answer": 1
     },
     {
      "q": "Z czym Sven pije herbatę?",
      "options": [
+      "z mięsem",
       "z cytryną",
-      "z serem",
-      "z mięsem"
+      "z serem"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Co nagle słyszy Adam?",
      "options": [
       "kelnera",
-      "deszcz",
-      "Ewę"
+      "Ewę",
+      "deszcz"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "Kto płaci?",
      "options": [
       "Adam",
-      "Sven",
-      "Ewa"
+      "Ewa",
+      "Sven"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "Z kim rano śpi Pies?",
      "options": [
+      "z kelnerem",
       "z Ewą",
-      "z Adamem",
-      "z kelnerem"
+      "z Adamem"
      ],
-     "answer": 1
+     "answer": 2
     }
    ]
   },
@@ -23639,36 +23652,36 @@
     {
      "q": "Dlaczego Ewa i Sven idą do restauracji?",
      "options": [
-      "w lodówce nic nie ma",
       "restauracja jest blisko",
+      "w lodówce nic nie ma",
       "babcia jest w restauracji"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Z czym Ewa pije herbatę?",
      "options": [
+      "z czekoladą",
       "z cytryną",
-      "z mlekiem",
-      "z czekoladą"
+      "z mlekiem"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Co je Sven?",
      "options": [
-      "pierogi z mięsem",
       "rybę z ryżem",
+      "pierogi z mięsem",
       "lody"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Kto przychodzi do restauracji?",
      "options": [
-      "Pies",
+      "kelner",
       "babcia Ewy",
-      "kelner"
+      "Pies"
      ],
      "answer": 1
     },
@@ -23692,19 +23705,19 @@
     {
      "q": "Kto płaci?",
      "options": [
-      "Sven",
+      "babcia",
       "Ewa",
-      "babcia"
+      "Sven"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "Czy Pies jest szczęśliwy?",
      "options": [
-      "tak",
-      "nie"
+      "nie",
+      "tak"
      ],
-     "answer": 1
+     "answer": 0
     }
    ]
   },
@@ -25659,64 +25672,64 @@
     {
      "q": "Co myje Sven?",
      "options": [
+      "spodnie",
       "okna",
-      "kuchnię",
-      "spodnie"
+      "kuchnię"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "Sven otwiera okno, bo…",
      "options": [
-      "jest ciemno",
       "w domu jest gorąco",
+      "jest ciemno",
       "Pies jest głodny"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "Kto pierwszy stoi pod drzwiami?",
      "options": [
+      "Ewa",
       "brat Ewy",
-      "człowiek z parku",
-      "Ewa"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Co ma człowiek dla Ewy i Svena?",
-     "options": [
-      "zupę",
-      "rybę",
-      "lody"
+      "człowiek z parku"
      ],
      "answer": 2
     },
     {
+     "q": "Co ma człowiek dla Ewy i Svena?",
+     "options": [
+      "lody",
+      "zupę",
+      "rybę"
+     ],
+     "answer": 0
+    },
+    {
      "q": "Czy brat Ewy jest mały?",
      "options": [
-      "tak",
-      "nie"
+      "nie",
+      "tak"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "Zupa jest…",
      "options": [
-      "zimna",
+      "czerwona",
       "gorąca",
-      "czerwona"
+      "zimna"
      ],
      "answer": 1
     },
     {
      "q": "Co je Pies?",
      "options": [
-      "lody",
+      "rybę",
       "zupę",
-      "rybę"
+      "lody"
      ],
-     "answer": 2
+     "answer": 0
     }
    ]
   },
@@ -27750,47 +27763,47 @@
     {
      "q": "Co jest dla Psa?",
      "options": [
-      "ser",
       "ryba",
+      "ser",
       "mleko"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Co Sven chce zobaczyć?",
-     "options": [
-      "film",
-      "rzekę",
-      "park"
      ],
      "answer": 0
     },
     {
+     "q": "Co Sven chce zobaczyć?",
+     "options": [
+      "park",
+      "rzekę",
+      "film"
+     ],
+     "answer": 2
+    },
+    {
      "q": "Gdzie jest dziwny głos?",
      "options": [
-      "w telewizorze",
       "na ulicy",
+      "w telewizorze",
       "w kuchni"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "Kogo szuka mężczyzna?",
      "options": [
+      "Ewy",
       "kota",
-      "psa",
-      "Ewy"
+      "psa"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "Gdzie jest mały, czarny pies?",
      "options": [
+      "na ulicy",
       "w parku",
-      "nad rzeką",
-      "na ulicy"
+      "nad rzeką"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "Rzeka jest…",
@@ -27804,8 +27817,8 @@
      "q": "Ewa chce włączyć telewizor, a Sven…",
      "options": [
       "śpi",
-      "je ser",
-      "myje ręce"
+      "myje ręce",
+      "je ser"
      ],
      "answer": 0
     }

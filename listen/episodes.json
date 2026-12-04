@@ -17,56 +17,56 @@
         {
           "q": "Dlaczego Marek i Ania jadą nad jezioro?",
           "options": [
-            "bo jest ciepło i jest słońce",
             "bo kot lubi jezioro",
+            "bo jest ciepło i jest słońce",
             "bo są zmęczeni"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Co bierze Ania?",
           "options": [
-            "chleb, ser i wodę",
+            "rower",
             "piłkę i książkę",
-            "rower"
+            "chleb, ser i wodę"
           ],
-          "answer": 0
+          "answer": 2
         },
         {
           "q": "Dlaczego kot nie jedzie nad jezioro?",
           "options": [
-            "bo nie lubi rowerów",
             "bo jest głodny",
+            "bo nie lubi rowerów",
             "bo jest zmęczony"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Kto pływa w jeziorze?",
           "options": [
             "Ania",
-            "Marek",
-            "kot"
+            "kot",
+            "Marek"
           ],
           "answer": 0
         },
         {
           "q": "Dlaczego Marek nie pływa?",
           "options": [
-            "bo myśli, że woda jest zimna",
+            "bo gra w piłkę",
             "bo czyta książkę",
-            "bo gra w piłkę"
+            "bo myśli, że woda jest zimna"
           ],
-          "answer": 0
+          "answer": 2
         },
         {
           "q": "Co Marek robi nad jeziorem?",
           "options": [
-            "czyta i gra w piłkę",
             "pływa",
-            "śpi"
+            "śpi",
+            "czyta i gra w piłkę"
           ],
-          "answer": 0
+          "answer": 2
         },
         {
           "q": "Na co patrzą ptaki?",
@@ -80,11 +80,11 @@
         {
           "q": "Dlaczego kot czeka w kuchni?",
           "options": [
-            "bo jest głodny",
+            "bo jest szczęśliwy",
             "bo nie lubi rowerów",
-            "bo jest szczęśliwy"
+            "bo jest głodny"
           ],
-          "answer": 0
+          "answer": 2
         }
       ]
     },
@@ -109,28 +109,28 @@
           "q": "Dlaczego Marek i Ania są rano w domu?",
           "options": [
             "bo pada deszcz",
-            "bo kot śpi",
-            "bo Ania pisze list"
+            "bo Ania pisze list",
+            "bo kot śpi"
           ],
           "answer": 0
         },
         {
           "q": "Co robi Ania rano?",
           "options": [
-            "pisze list do mamy",
             "czyta książkę",
+            "pisze list do mamy",
             "robi zupę"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Dlaczego kot śpi na łóżku?",
           "options": [
-            "bo nie lubi deszczu",
             "bo nie lubi parku",
-            "bo pije mleko"
+            "bo pije mleko",
+            "bo nie lubi deszczu"
           ],
-          "answer": 0
+          "answer": 2
         },
         {
           "q": "Dlaczego Ania idzie do kuchni?",
@@ -144,20 +144,20 @@
         {
           "q": "Gdzie jest parasol?",
           "options": [
-            "pod stołem",
             "na łóżku",
-            "w kuchni"
+            "w kuchni",
+            "pod stołem"
           ],
-          "answer": 0
+          "answer": 2
         },
         {
           "q": "Co kupuje Marek?",
           "options": [
-            "chleb, mleko i ser",
             "chleb, kawę i ser",
-            "mleko i rybę"
+            "mleko i rybę",
+            "chleb, mleko i ser"
           ],
-          "answer": 0
+          "answer": 2
         },
         {
           "q": "Czy pada deszcz, kiedy Marek wraca?",
@@ -171,8 +171,8 @@
           "q": "Dlaczego Marek i Ania idą do parku po obiedzie?",
           "options": [
             "bo jest słońce",
-            "bo kot chce iść",
-            "bo nie mają chleba"
+            "bo nie mają chleba",
+            "bo kot chce iść"
           ],
           "answer": 0
         }
@@ -199,18 +199,18 @@
         {
           "q": "Co kupuje Ania?",
           "options": [
-            "chleb, mleko i ser",
-            "kawę i czekoladę"
+            "kawę i czekoladę",
+            "chleb, mleko i ser"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Co kupuje Marek?",
           "options": [
-            "kawę i czekoladę",
-            "chleb, mleko i ser"
+            "chleb, mleko i ser",
+            "kawę i czekoladę"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Czy Marek i Ania kupują rybę?",
@@ -223,26 +223,26 @@
         {
           "q": "Co robi Ania w kuchni?",
           "options": [
-            "zupę",
-            "herbatę"
+            "herbatę",
+            "zupę"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Co robi Marek w kuchni?",
           "options": [
-            "herbatę",
-            "zupę"
+            "zupę",
+            "herbatę"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Gdzie siedzi kot?",
           "options": [
-            "na krześle",
-            "w sklepie"
+            "w sklepie",
+            "na krześle"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Na co patrzy kot?",
@@ -256,8 +256,8 @@
           "q": "Co pije kot wieczorem?",
           "options": [
             "mleko",
-            "herbatę",
-            "kawę"
+            "kawę",
+            "herbatę"
           ],
           "answer": 0
         }
@@ -284,11 +284,11 @@
         {
           "q": "Co robi Marek rano?",
           "options": [
-            "czyta książkę",
             "robi zupę",
+            "czyta książkę",
             "śpi"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Gdzie Ania robi zupę?",
@@ -301,26 +301,26 @@
         {
           "q": "Na co patrzy kot rano?",
           "options": [
-            "na deszcz",
-            "na ulicę"
+            "na ulicę",
+            "na deszcz"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Co mówi kot?",
           "options": [
-            "nic",
-            "tak"
+            "tak",
+            "nic"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Czy pada deszcz, kiedy Marek i Ania idą do parku?",
           "options": [
-            "tak",
-            "nie"
+            "nie",
+            "tak"
           ],
-          "answer": 1
+          "answer": 0
         },
         {
           "q": "Czy kot idzie do parku?",
@@ -333,19 +333,19 @@
         {
           "q": "Gdzie śpi kot?",
           "options": [
+            "w parku",
             "na łóżku",
-            "na oknie",
-            "w parku"
+            "na oknie"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Na co patrzy kot wieczorem?",
           "options": [
-            "na deszcz",
-            "na ulicę"
+            "na ulicę",
+            "na deszcz"
           ],
-          "answer": 1
+          "answer": 0
         }
       ]
     },
@@ -371,19 +371,19 @@
           "q": "Co kupuje Ania?",
           "options": [
             "rybę, chleb i mleko",
-            "książkę",
-            "kota"
+            "kota",
+            "książkę"
           ],
           "answer": 0
         },
         {
           "q": "Kto czyta książkę?",
           "options": [
+            "kot",
             "Marek",
-            "Ania",
-            "kot"
+            "Ania"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Gdzie śpi kot?",
@@ -397,11 +397,11 @@
         {
           "q": "Gdzie jest ryba?",
           "options": [
-            "w parku",
             "w kuchni, na stole",
+            "w parku",
             "na krześle"
           ],
-          "answer": 1
+          "answer": 0
         },
         {
           "q": "Czy kot idzie do parku?",
@@ -414,29 +414,29 @@
         {
           "q": "Kto idzie do kuchni?",
           "options": [
+            "kot",
             "Marek",
-            "Ania",
-            "kot"
+            "Ania"
           ],
-          "answer": 1
+          "answer": 2
         },
         {
           "q": "Gdzie siedzi kot wieczorem?",
           "options": [
-            "na krześle",
+            "w sklepie",
             "pod stołem",
-            "w sklepie"
+            "na krześle"
           ],
           "answer": 1
         },
         {
           "q": "Kto je rybę?",
           "options": [
+            "kot",
             "Marek",
-            "Ania",
-            "kot"
+            "Ania"
           ],
-          "answer": 2
+          "answer": 0
         }
       ]
     },
@@ -463,45 +463,45 @@
           "q": "Z kim Marek jest w domu?",
           "options": [
             "z Anią",
-            "z kotem",
-            "z przyjacielem"
+            "z przyjacielem",
+            "z kotem"
           ],
-          "answer": 1
+          "answer": 2
         },
         {
           "q": "Kto dzwoni do drzwi?",
           "options": [
+            "kelner",
             "Ania",
-            "przyjaciel",
-            "kelner"
+            "przyjaciel"
           ],
-          "answer": 1
+          "answer": 2
         },
         {
           "q": "Gdzie jest Ania?",
           "options": [
+            "w restauracji",
             "w domu",
-            "w pracy",
-            "w restauracji"
+            "w pracy"
           ],
-          "answer": 1
+          "answer": 2
         },
         {
           "q": "Czy Ania idzie do restauracji z Markiem?",
           "options": [
-            "tak",
-            "nie"
+            "nie",
+            "tak"
           ],
-          "answer": 1
+          "answer": 0
         },
         {
           "q": "Co je Marek?",
           "options": [
-            "pierogi z mięsem",
             "zupę",
-            "herbatę"
+            "herbatę",
+            "pierogi z mięsem"
           ],
-          "answer": 0
+          "answer": 2
         },
         {
           "q": "Co pije przyjaciel?",
@@ -514,10 +514,10 @@
         {
           "q": "Z czym Ania pije herbatę?",
           "options": [
-            "z cytryną",
-            "z mięsem"
+            "z mięsem",
+            "z cytryną"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "Gdzie śpi kot?",
@@ -553,37 +553,37 @@
         {
           "q": "Co pije Marek rano?",
           "options": [
+            "lody",
             "wodę",
-            "kawę",
-            "lody"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "Jest słońce czy pada deszcz?",
-          "options": [
-            "jest słońce",
-            "pada deszcz"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Kto idzie do parku?",
-          "options": [
-            "Marek, Ania i kot",
-            "Ania i kot",
-            "Marek i Ania"
+            "kawę"
           ],
           "answer": 2
         },
         {
-          "q": "Marek i Ania są w parku. Gdzie jest kot?",
+          "q": "Jest słońce czy pada deszcz?",
           "options": [
-            "pod drzewem",
-            "na łóżku",
-            "na ławce"
+            "pada deszcz",
+            "jest słońce"
           ],
           "answer": 1
+        },
+        {
+          "q": "Kto idzie do parku?",
+          "options": [
+            "Marek i Ania",
+            "Ania i kot",
+            "Marek, Ania i kot"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Marek i Ania są w parku. Gdzie jest kot?",
+          "options": [
+            "na łóżku",
+            "pod drzewem",
+            "na ławce"
+          ],
+          "answer": 0
         },
         {
           "q": "Co robi Ania w parku?",
@@ -614,9 +614,9 @@
         {
           "q": "Co chce kot?",
           "options": [
-            "lody",
+            "kawę",
             "rybę",
-            "kawę"
+            "lody"
           ],
           "answer": 1
         }
