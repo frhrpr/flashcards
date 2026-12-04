@@ -556,8 +556,8 @@ audio, not the words.
   event, stored as `heard`). Questions read first turn listening into
   keyword-spotting. The player stays above them, sticky, so he can go back.
 - **Every wrong option occurs somewhere in the story**, so recognising a word
-  is not enough to pick it. See **Story questions** below for the rules all
-  questions follow since 2026-12-04. Who did what, where, and negation (*kot nie
+  is not enough to pick it. See **Story questions** below for how questions
+  are written since 2026-12-04. Who did what, where, and negation (*kot nie
   śpi*) are what the questions test.
 - **Retry until right, but only the first answer is stored.** An episode
   always ends on a success; the first answer is what says whether he
@@ -610,13 +610,13 @@ live before they had seen it. The tool prints what is waiting.
 
 ## Story questions
 
-Every story's `--- pytania ---`, whether for reading, listening or a paper
-sheet, follows these rules from 2026-12-04. A learner said the questions
+This applies to every story's `--- pytania ---`, whether for reading,
+listening or a paper sheet, from 2026-12-04. A learner said the questions
 could be answered without understanding the story: the right option was
 written first in 110 of 169 questions and shown in that order, and it usually
 copied the story's own words (*Dlaczego Ewa jest zła?* → *bo jest zmęczona i
-chce spać*, verbatim). The teacher set the rules below the same day, and asked
-for them not to be tricky.
+chce spać*, verbatim). The teacher set the mechanics below the same day and
+asked that the rest be guidelines, not rules.
 
 **Enforced by `listen.questions()`**, which the reading tool and the sheets use
 too:
@@ -630,33 +630,38 @@ too:
   times, days, or *prawda / nieprawda / nie wiemy*.
 - **A right answer that copies four words in a row from the story is
   flagged** when the story is built, for stories dated 2026-12-04 or later.
-  It is a guard, not the rule itself: a three-word copy passes the check and
-  still breaks the rule.
+  It is a safety net, not the aim itself: a shorter copy passes the check
+  and can still be answered by matching words.
 - **Paper sheets take the question order from `listen.questions()`**, never
   from the file, so paper and app agree.
 
-**For whoever writes the questions:**
+**What questions are for, and some ideas.** These are guidelines, not
+quotas; the teacher was explicit that the outcome matters, not the form. The
+aim: **a question should need the story understood, at least a little.**
+Skimming for matching words should not be enough. Questions should not be
+tricky either: no lures, and no false clues planted for the sake of it. Mix
+the ideas below as each story suggests, and use none of them where a plain
+question does the job.
 
-1. **The right answer says it in other words**: a paraphrase, the opposite
-   turned round (*bo nie może spać*), or a different construction. No traps
-   are needed. Wrong options do not have to reuse the story's phrases as
-   lures. The point is only that matching words is not enough.
-2. **Wrong options are things the story says or makes plausible, but that
-   do not answer this question.** For *Dlaczego Sven idzie do sąsiada?*:
-   *bo Ewa chce spać / bo sąsiad ma gitarę / bo lubi muzykę*. That is
-   better than an option nobody would pick.
-3. **About half need two facts put together, or a little reading between
-   the lines**, and still have exactly one clearly right answer: *Czy Sven
-   naprawdę lubi muzykę?* (he says yes because he does not know what to say).
-4. **Some true / false / not-said statements**, reworded rather than
-   quoted: `[order] Sven zna Kubę od dawna. | prawda | *nieprawda | nie
-   wiemy`. Use *nie wiemy* only when the story really does not say.
-5. **Listening uses the same rules, more gently.** Its difficulty is meant
-   to come from the audio, so each answer stays one sentence of the story
-   and the story stays linear (see the listening section).
+- **Say the right answer in other words**, e.g. with a paraphrase, the
+  opposite turned round (*bo nie może spać*), or a different construction.
+  This is the one habit worth keeping in every question, because it is what
+  stops word-matching. It is also the only one checked, by the copy flag above.
+- **Wrong options that are true in the story but do not answer this
+  question.** For *Dlaczego Sven idzie do sąsiada?*: *bo Ewa chce spać / bo
+  sąsiad ma gitarę*. Good now and then, not as a template.
+- **A question that puts two facts together**, or reads a little between
+  the lines (*Czy Sven naprawdę lubi muzykę?*: he only says yes because he
+  does not know what to say), with one clearly right answer.
+- **A true / false / not-said statement**, reworded rather than quoted:
+  `[order] Sven zna Kubę od dawna. | prawda | *nieprawda | nie wiemy`. Use
+  *nie wiemy* only when the story really does not say.
+- **For listening, go gentler.** Its difficulty is meant to come from the
+  audio, and the story stays linear (see the listening section).
 
-The earlier rules still hold: every wrong option comes from the story, mostly
-*dlaczego?* questions, and storycheck covers every word of the questions.
+From before, and still sensible: wrong options come from the story's world,
+*dlaczego?* questions suit the current level, and storycheck covers every
+word of the questions.
 
 ## Ear training
 
