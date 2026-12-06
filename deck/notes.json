@@ -6207,7 +6207,8 @@
         "production",
         "listening"
       ],
-      "reviewed": true
+      "reviewed": true,
+      "priority": true
     },
     {
       "id": "lato",
@@ -8102,7 +8103,8 @@
         "production",
         "listening"
       ],
-      "reviewed": true
+      "reviewed": true,
+      "priority": true
     },
     {
       "id": "drugi",
@@ -9266,7 +9268,8 @@
         "production",
         "listening"
       ],
-      "reviewed": true
+      "reviewed": true,
+      "priority": true
     },
     {
       "id": "nigdy",
@@ -10810,7 +10813,8 @@
         "production",
         "listening"
       ],
-      "reviewed": true
+      "reviewed": true,
+      "priority": true
     },
     {
       "id": "ladny",
@@ -14512,7 +14516,8 @@
         "production",
         "listening"
       ],
-      "reviewed": true
+      "reviewed": true,
+      "priority": true
     },
     {
       "id": "koncert",
@@ -15493,7 +15498,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "tram in a city street"
+      "image_query": "tram in a city street",
+      "priority": true
     },
     {
       "id": "przystanek",
@@ -15527,7 +15533,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "empty bus stop shelter on a street"
+      "image_query": "empty bus stop shelter on a street",
+      "priority": true
     },
     {
       "id": "lotnisko",
@@ -15631,7 +15638,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "number 20 balloons"
+      "image_query": "number 20 balloons",
+      "priority": true
     },
     {
       "id": "sto",
@@ -16087,7 +16095,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "quiet office with desks"
+      "image_query": "quiet office with desks",
+      "priority": true
     },
     {
       "id": "basen",
@@ -16122,7 +16131,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "indoor swimming pool"
+      "image_query": "indoor swimming pool",
+      "priority": true
     },
     {
       "id": "taksowka",
@@ -16576,7 +16586,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "person shrugging unsure"
+      "image_query": "person shrugging unsure",
+      "priority": true
     },
     {
       "id": "odpoczywac",
@@ -16850,7 +16861,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "frustrated man at a computer that is not working"
+      "image_query": "frustrated man at a computer that is not working",
+      "priority": true
     },
     {
       "id": "kanapa",

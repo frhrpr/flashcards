@@ -1,0 +1,264 @@
+Sven zwykle jeździ do pracy tramwajem. Przystanek jest blisko domu, a tramwaj jedzie szybko, tylko dwadzieścia minut.
+
+Ale dzisiaj jest inny dzień. Sven stoi na przystanku i czeka. Czeka dziesięć minut, potem dwadzieścia, ale tramwaj nie przyjeżdża. Na przystanku jest dużo ludzi, którzy też czekają. Potem ktoś mówi, że tramwaj dzisiaj nie działa. Więc wszyscy idą do pracy. Sven też idzie, ale nie jest szczęśliwy, bo praca jest daleko, a on nie lubi chodzić.
+
+Ewa codziennie rano biega w parku. Zawsze nosi wtedy czerwoną czapkę. Dzisiaj też biega, kiedy nagle widzi Svena na ulicy.
+
+— Sven! Dlaczego idziesz? Ty zawsze jeździsz tramwajem!
+
+— Tramwaj dzisiaj nie działa — mówi Sven. — A ja mam rano ważne spotkanie!
+
+Ewa ma pomysł.
+
+— Czekaj tutaj! — mówi i biegnie do domu.
+
+Sven czeka pięć minut, potem dziesięć. Potem widzi Ewę. Ewa idzie bardzo wolno, bo niesie duży rower.
+
+— Dlaczego niesiesz rower? — pyta Sven. — Dlaczego nie jedziesz?
+
+— Bo ja nigdy nie jeżdżę na rowerze! — mówi Ewa. — Ja tylko biegam. To rower mojego brata, ale on dzisiaj nie pracuje.
+
+Sven się śmieje, bierze rower i jedzie do pracy. Jedzie szybko, tylko dziesięć minut. Ale w biurze jest bardzo cicho. Nikogo nie ma. Sven dzwoni do szefa.
+
+— Gdzie wszyscy są?
+
+— Jak to gdzie? — mówi szef. — Idziemy do pracy! Tramwaj nie działa, a biuro jest daleko.
+
+Sven siedzi w biurze, pije kawę i patrzy na ulicę. Tam widzi szefa i kolegów, którzy idą bardzo wolno. To jest bardzo dobry dzień.
+
+Potem szef i koledzy też są w biurze. Są bardzo zmęczeni, bo biuro jest daleko, a oni nie chodzą dużo. Szef patrzy na Svena.
+
+— Dlaczego ty nie jesteś zmęczony?
+
+— Bo dzisiaj mam rower — mówi Sven.
+
+— Ty i rower? — śmieje się szef. — Od kiedy ty jeździsz na rowerze?
+
+— Od dzisiaj — mówi Sven.
+
+Wieczorem Sven mówi Ewie:
+
+— Od jutra codziennie jeżdżę do pracy rowerem!
+
+— Dobrze — mówi Ewa. — Ale mój brat też codziennie jeździ rowerem do pracy. A jutro on pracuje.
+
+ja / codziennie / (iść | chodzić) / do / praca → Codziennie chodzę do pracy.
+Sven i Ewa / teraz / (jechać | jeździć) / do / sklep / tramwaj → (…)
+dziadek i babcia / zawsze / (jechać | jeździć) / nad / morze → (…)
+ptak / teraz / (lecieć | latać) / na / drzewo → (…)
+ty / lubić / (płynąć | pływać)? → (…)
+my / codziennie / rano / (biec | biegać) → (…)
+ja / teraz / (nieść | nosić) / kot / do / dom → (…)
+Sven i Ewa / słyszeć / telefon / i / (biec | biegać) / do / kuchnia → (…)
+ja / zwykle / (lecieć | latać) / do / Polska → (…)
+ty / zawsze / (nieść | nosić) / kurtka? → (…)
+wy / dzisiaj / (iść | chodzić) / na / basen? → (…)
+ty / codziennie / (iść | chodzić) / na / basen? → (…)
+Ewa / teraz / (płynąć | pływać) / do / Sven → (…)
+
+--- pytania ---
+
+Dlaczego Sven zwykle jest w pracy tak szybko? | *bo ma przystanek blisko, a tramwaj jest szybki | bo biega do pracy | bo praca jest blisko domu
+Dlaczego dzisiaj wszyscy idą do pracy? | *bo nie ma tramwaju | bo jest ładny dzień | bo przystanek jest daleko
+Dlaczego Sven nie jest szczęśliwy, kiedy idzie? | *bo do pracy jest daleko, a Sven nie lubi chodzić | bo pada deszcz | bo nie ma czapki
+Co Ewa robi codziennie rano? | *biega | jeździ na rowerze | chodzi do pracy
+Dlaczego Ewa nie jedzie na rowerze? | *bo nie jeździ na rowerze, tylko biega | bo rower jest bardzo duży | bo Sven ma ważne spotkanie
+[order] Ewa ma rower. | prawda | *nieprawda | nie wiemy
+Dlaczego w biurze nikogo nie ma? | *bo inni są jeszcze na ulicy | bo dzisiaj nikt nie pracuje | bo szef ma spotkanie
+Dlaczego jutro Sven może mieć problem? | *bo brat Ewy też jedzie rowerem do pracy | bo tramwaj znowu nie działa | bo szef jest zły
+
+--- lemmas ---
+Sven = -
+zwykle = zwykle
+jeździ = jeździć
+do = do
+pracy = praca
+tramwajem = tramwaj
+Przystanek = przystanek
+jest = być
+blisko = blisko
+domu = dom
+a = a
+tramwaj = tramwaj
+jedzie = jechać
+szybko = szybko
+więc = więc
+w = w
+dwadzieścia = dwadzieścia
+minut = minuta
+Ale = ale
+dzisiaj = dzisiaj
+inny = inny
+dzień = dzień
+stoi = stać
+na = na
+przystanku = przystanek
+i = i
+czeka = czekać
+dziesięć = dziesięć
+potem = potem
+nie = nie
+dużo = dużo
+ludzi = ludzie
+którzy = który
+też = też
+czekają = czekać
+ktoś = ktoś
+mówi = mówić
+że = że
+działa = działać
+wszyscy = wszystko
+idą = iść
+idzie = iść
+szczęśliwy = szczęśliwy
+bo = bo
+praca = praca
+daleko = daleko
+on = on
+lubi = lubić
+chodzić = chodzić
+Ewa = -
+codziennie = codziennie
+rano = rano
+biega = biegać
+parku = park
+Zawsze = zawsze
+nosi = nosić
+wtedy = wtedy
+czerwoną = czerwony
+czapkę = czapka
+kiedy = kiedy
+nagle = nagle
+widzi = widzieć
+Svena = -
+ulicy = ulica
+Dlaczego = dlaczego
+idziesz = iść
+Ty = ty
+jeździsz = jeździć
+ja = ja
+mam = mieć
+ważne = ważny
+spotkanie = spotkanie
+ma = mieć
+pomysł = pomysł
+Czekaj = czekać
+tutaj = tutaj
+biegnie = biec
+pięć = pięć
+Ewę = -
+bardzo = bardzo
+wolno = wolny
+niesie = nieść
+duży = duży
+rower = rower
+niesiesz = nieść
+pyta = pytać
+jedziesz = jechać
+nigdy = nigdy
+jeżdżę = jeździć
+rowerze = rower
+tylko = tylko
+biegam = biegać
+To = to
+mojego = mój
+brata = brat
+pracuje = pracować
+się = się
+śmieje = śmiać się
+bierze = brać
+biurze = biuro
+cicho = cicho
+Nikogo = nikt
+dzwoni = dzwonić
+szefa = szef
+Gdzie = gdzie
+są = być
+Jak = jak
+szef = szef
+Idziemy = iść
+biuro = biuro
+siedzi = siedzieć
+pije = pić
+kawę = kawa
+patrzy = patrzeć
+tam = tam
+ulicę = ulica
+kolegów = kolega
+dobry = dobry
+Wieczorem = wieczór
+Ewie = -
+Od = od
+jutra = jutro
+rowerem = rower
+Dobrze = dobrze
+mój = mój
+brat = brat
+jutro = jutro
+tak = tak
+szybki = szybki
+tramwaju = tramwaj
+pada = padać
+deszcz = deszcz
+czapki = czapka
+Co = co
+robi = robić
+chodzi = chodzić
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+inni = inny
+jeszcze = jeszcze
+nikt = nikt
+może = może
+mieć = mieć
+przyjeżdża = przyjeżdżać ?
+Sven = -
+problem = problem
+Ewy = -
+znowu = znowu
+zły = zły
+pytania = pytanie
+ładny = ładny
+Są = być
+zmęczeni = zmęczony
+zmęczony = zmęczony
+oni = oni
+chodzą = chodzić
+Svena = -
+jesteś = być
+kiedy = kiedy
+koledzy = kolega
+Codziennie = codziennie
+chodzę = chodzić
+teraz = teraz
+sklep = sklep
+dziadek = dziadek
+babcia = babcia
+jechać = jechać
+nad = nad
+morze = morze
+ptak = ptak
+lecieć = lecieć
+latać = latać
+drzewo = drzewo
+lubić = lubić
+płynąć = płynąć
+pływać = pływać
+my = my
+biec = biec
+nieść = nieść
+kot = kot
+słyszeć = słyszeć
+telefon = telefon
+kuchnia = kuchnia
+Polska = Polska
+kurtka = kurtka
+wy = wy
+basen = basen
+iść = iść
+zwykle = zwykle
+nosić = nosić
+jeździć = jeździć
+biegać = biegać
+dom = dom

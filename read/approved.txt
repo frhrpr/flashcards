@@ -14,3 +14,4 @@ dwa-bilety
 mecz
 lista
 sasiad
+zwykle-ale-nie-dzisiaj

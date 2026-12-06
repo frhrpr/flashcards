@@ -65,12 +65,16 @@ FUNCTION_GLOSS = {
     "u": "at (someone's place): u nas, at our place",
     "po": "after; po polsku: in Polish", "trochę": "a little",
     "Polska": "Poland",
+    "jeździć": "to go by car, tram or bike (regularly, or around)",
+    "biegać": "to run (regularly, or around: jogging)",
+    "latać": "to fly (regularly, or around)", "płynąć": "to swim, to sail (one trip, now)",
     # words to guess (a trailing "?" in the lemma block): glossed on a tap,
     # never on the sheet
     "koncert": "concert", "mecz": "match, game (football)", "pizza": "pizza",
     "gol": "goal (football)", "fantastyczny": "fantastic",
     "lista": "list", "telewizja": "television",
     "gitara": "guitar", "muzyka": "music",
+    "przyjeżdżać": "to arrive (by car, tram, train)",
 }
 
 
