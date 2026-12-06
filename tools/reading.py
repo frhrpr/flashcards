@@ -75,6 +75,7 @@ FUNCTION_GLOSS = {
     "lista": "list", "telewizja": "television",
     "gitara": "guitar", "muzyka": "music",
     "przyjeżdżać": "to arrive (by car, tram, train)",
+    "dziewczynka": "little girl",
 }
 
 

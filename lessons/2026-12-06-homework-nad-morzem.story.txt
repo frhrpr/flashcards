@@ -1,0 +1,236 @@
+Co roku Sven i Ewa jeżdżą nad morze. Zwykle jeżdżą samochodem, ale w tym roku samochód nie działa, więc jadą pociągiem. Pociąg jedzie bardzo wolno. Ewa czyta książkę, a Sven śpi.
+
+Nad morzem codziennie rano chodzą na plażę. Sven zawsze nosi dużą torbę, bo w torbie są lody, woda, gazeta i dwie książki. Ewa najpierw biega po plaży, a potem pływa w morzu. Ona pływa bardzo dobrze. Sven nigdy nie pływa, bo nie lubi zimnej wody. Siedzi na plaży, je lody i patrzy na ptaki, które latają nad wodą.
+
+— Dlaczego ty nigdy nie pływasz? — pyta Ewa.
+
+— Bo woda jest zimna — mówi Sven. — A ja jestem na wakacjach.
+
+Jednego dnia na plaży jest mała dziewczynka z ojcem. Dziewczynka ma czerwoną piłkę. Nagle piłka jest w wodzie i płynie daleko od plaży. Dziewczynka jest bardzo smutna. Jej ojciec nie pływa, a Ewa jest daleko, bo teraz biega.
+
+Sven patrzy na piłkę. Potem patrzy na dziewczynkę. Potem wstaje i idzie do wody. Woda jest bardzo zimna, ale Sven płynie do piłki. Płynie wolno, ale płynie. Bierze piłkę i wraca. Potem niesie piłkę do dziewczynki. Dziewczynka już się śmieje, a jej ojciec mówi:
+
+— Dziękuję! Pan jest bardzo dobry.
+
+Wtedy Ewa przychodzi i widzi Svena. Sven jest mokry i bardzo szczęśliwy.
+
+— Sven! Ty pływasz?
+
+— Nie, ja nie pływam — mówi Sven. — Ja dzisiaj płynę. To co innego.
+
+Wieczorem idą na kolację. Nad morzem leci samolot, a ptaki już nie latają.
+
+— Jutro też płyniesz? — pyta Ewa.
+
+— Nie wiem — mówi Sven.
+
+Rano Ewa idzie na plażę i widzi, że Sven już jest w wodzie.
+
+— Sven! Teraz ty codziennie pływasz?
+
+— Nie — mówi Sven. — Ale ta dziewczynka dzisiaj ma dwie piłki.
+
+Ewa / teraz / (jechać | jeździć) / do / praca → Ewa teraz jedzie do pracy.
+ja / teraz / (iść | chodzić) / do / sklep → (…)
+Sven / nigdy / nie / (iść | chodzić) / do / kino → (…)
+my / jutro / (jechać | jeździć) / nad / jezioro → (…)
+wy / codziennie / (jechać | jeździć) / do / praca / rower? → (…)
+dlaczego / ty / teraz / (biec | biegać)? → (…)
+dzieci / zawsze / (biec | biegać) / w / park → (…)
+dziadek i babcia / jutro / (lecieć | latać) / do / Polska → (…)
+ty / zawsze / (lecieć | latać) / samolot? → (…)
+wy / teraz / (płynąć | pływać) / do / Sven? → (…)
+my / zawsze / (płynąć | pływać) / w / jezioro → (…)
+my / teraz / (nieść | nosić) / stół / do / kuchnia → (…)
+ja / zawsze / (nieść | nosić) / czapka → (…)
+
+--- pytania ---
+
+Dlaczego w tym roku Sven i Ewa nie jadą nad morze samochodem? | *bo samochód nie jeździ | bo pociąg jest szybki | bo Sven chce spać w pociągu
+Co Sven robi na plaży? | *nie pływa, tylko siedzi i je lody | pływa w morzu | biega po plaży
+Dlaczego Sven nie pływa? | *bo nie lubi, kiedy woda jest zimna | bo nie ma czasu | bo jest zmęczony
+Dlaczego dziewczynka jest smutna? | *bo jej piłka jest w morzu | bo jej ojciec nie pływa | bo jest zmęczona
+Dlaczego ojciec dziewczynki nie płynie do piłki? | *bo on nie pływa | bo woda jest zimna | bo Sven już płynie
+[order] Sven pływa bardzo dobrze. | prawda | *nieprawda | nie wiemy
+Dlaczego Sven mówi, że nie pływa? | *bo płynie tylko dzisiaj, a nie codziennie | bo nie chce iść do wody | bo Ewa jest daleko
+Dlaczego rano Sven znowu jest w wodzie? | *bo dziewczynka ma teraz dwie piłki | bo teraz lubi zimną wodę | bo Ewa jest daleko
+
+--- lemmas ---
+Co = co
+roku = rok
+w = w
+Sven = -
+i = i
+Ewa = -
+jeżdżą = jeździć
+nad = nad
+morze = morze
+Zwykle = zwykle
+samochodem = samochód
+ale = ale
+tym = ten
+samochód = samochód
+nie = nie
+działa = działać
+więc = więc
+jadą = jechać
+pociągiem = pociąg
+Pociąg = pociąg
+jedzie = jechać
+bardzo = bardzo
+czyta = czytać
+książkę = książka
+a = a
+śpi = spać
+morzem = morze
+codziennie = codziennie
+rano = rano
+chodzą = chodzić
+na = na
+plażę = plaża
+zawsze = zawsze
+nosi = nosić
+dużą = duży
+torbę = torba
+bo = bo
+torbie = torba
+są = być
+lody = lody
+woda = woda
+gazeta = gazeta
+dwie = dwa
+książki = książka
+najpierw = najpierw
+biega = biegać
+po = po
+plaży = plaża
+potem = potem
+pływa = pływać
+morzu = morze
+Ona = ona
+dobrze = dobrze
+nigdy = nigdy
+lubi = lubić
+zimnej = zimny
+wody = woda
+Siedzi = siedzieć
+je = jeść
+patrzy = patrzeć
+ptaki = ptak
+które = który
+latają = latać
+wodą = woda
+Dlaczego = dlaczego
+ty = ty
+pływasz = pływać
+pyta = pytać
+jest = być
+zimna = zimny
+mówi = mówić
+ja = ja
+jestem = być
+wakacjach = wakacje
+Jednego = jeden
+dnia = dzień
+mała = mały
+dziewczynka = dziewczynka ?
+z = z
+ma = mieć
+czerwoną = czerwony
+piłkę = piłka
+Nagle = nagle
+piłka = piłka
+wodzie = woda
+płynie = płynąć
+daleko = daleko
+od = od
+Jej = jej
+pływać = pływać
+dziewczynkę = dziewczynka ?
+wstaje = wstawać
+idzie = iść
+do = do
+piłki = piłka
+wolno = wolny
+Bierze = brać
+wraca = wracać
+niesie = nieść
+dziewczynki = dziewczynka ?
+już = już
+się = się
+śmieje = śmiać się
+Dziękuję = dziękować
+Pan = pan
+dobry = dobry
+Wtedy = wtedy
+przychodzi = przychodzić
+widzi = widzieć
+Svena = -
+mokry = mokry
+szczęśliwy = szczęśliwy
+pływam = pływać
+dzisiaj = dzisiaj
+płynę = płynąć
+To = to
+innego = inny
+Wieczorem = wieczór
+idą = iść
+kolację = kolacja
+leci = lecieć
+samolot = samolot
+Jutro = jutro
+też = też
+płyniesz = płynąć
+wiem = wiedzieć
+że = że
+Teraz = teraz
+ta = ten
+jechać = jechać
+jeździć = jeździć
+praca = praca
+pracy = praca
+iść = iść
+chodzić = chodzić
+sklep = sklep
+kino = kino
+my = my
+jezioro = jezioro
+wy = wy
+rower = rower
+biec = biec
+biegać = biegać
+dzieci = dziecko
+park = park
+dziadek = dziadek
+babcia = babcia
+lecieć = lecieć
+latać = latać
+Polska = Polska
+płynąć = płynąć
+nieść = nieść
+nosić = nosić
+stół = stół
+kuchnia = kuchnia
+czapka = czapka
+pytania = pytanie
+jeździ = jeździć
+szybki = szybki
+chce = chcieć
+spać = spać
+pociągu = pociąg
+robi = robić
+tylko = tylko
+kiedy = kiedy
+zmęczony = zmęczony
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+znowu = znowu
+zimną = zimny
+wodę = woda
+ojcem = ojciec
+ojciec = ojciec
+smutna = smutny
+czasu = czas
+zmęczona = zmęczony
+on = on
