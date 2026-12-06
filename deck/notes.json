@@ -1170,10 +1170,11 @@
     {
       "id": "leciec",
       "word": "lecieć",
-      "gloss": "to fly",
+      "gloss": "to fly (now, one trip)",
       "pos": "verb",
       "ipa": "ˈlɛt͡ɕɛt͡ɕ",
       "note": null,
+      "back_note": "the habit, or flying about, is latać",
       "image": "media/img/leciec.webp",
       "image_alt": "to fly",
       "image_basis": "word",
@@ -4591,11 +4592,11 @@
     {
       "id": "jechac",
       "word": "jechać",
-      "gloss": "to travel",
+      "gloss": "to go by vehicle (now, one trip)",
       "pos": "verb",
       "ipa": "ˈjɛxat͡ɕ",
       "note": "by vehicle, not on foot",
-      "back_note": "on foot it is iść",
+      "back_note": "the habit, or going about, is jeździć; on foot it is iść",
       "image": "media/img/jechac.webp",
       "image_alt": "the view from a seat inside a moving train",
       "image_basis": "sentence",
@@ -11368,11 +11369,11 @@
     {
       "id": "biec",
       "word": "biec",
-      "gloss": "to run",
+      "gloss": "to run (now, one trip)",
       "pos": "verb",
       "ipa": "bʲjɛt͡s",
       "note": "running right now, to somewhere",
-      "back_note": "as iść is for walking",
+      "back_note": "the habit, or running about, is biegać",
       "image": "media/img/biec.webp",
       "image_alt": "a dog running fast across grass",
       "image_basis": "sentence",
@@ -13786,10 +13787,11 @@
     {
       "id": "plywac",
       "word": "pływać",
-      "gloss": "to swim",
+      "gloss": "to swim (regularly, or around)",
       "pos": "verb",
       "ipa": "ˈpwɨvat͡ɕ",
       "note": null,
+      "back_note": "one trip, right now, is płynąć",
       "image": "media/img/plywac.webp",
       "image_alt": "a woman swimming in a lane of an indoor pool",
       "image_basis": "sentence",
@@ -17512,6 +17514,148 @@
       ],
       "reviewed": true,
       "image_query": "disappointed football players after losing"
+    },
+    {
+      "id": "jezdzic",
+      "word": "jeździć",
+      "gloss": "to go by vehicle (regularly, or around)",
+      "pos": "verb",
+      "ipa": "ˈjɛʑd͡ʑit͡ɕ",
+      "note": null,
+      "back_note": "one trip, right now, is jechać",
+      "image": "media/img/jezdzic.webp",
+      "image_alt": "a woman cycling along a city street to work",
+      "image_basis": "sentence",
+      "audio": "media/audio/jezdzic.mp3",
+      "sentence": {
+        "pl": "Codziennie jeżdżę do pracy rowerem.",
+        "en": "Every day I cycle to work.",
+        "gap": "Codziennie ___ do pracy rowerem.",
+        "answer": "jeżdżę",
+        "answer_lemma": "jeździć",
+        "audio": "media/audio/jezdzic__sentence.mp3",
+        "voice": "River",
+        "lemmas": [
+          "codziennie",
+          "jeździć",
+          "do",
+          "praca",
+          "rower"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "commuter cycling to work in the city"
+    },
+    {
+      "id": "biegac",
+      "word": "biegać",
+      "gloss": "to run (regularly, or around)",
+      "pos": "verb",
+      "ipa": "ˈbʲɛɡat͡ɕ",
+      "note": null,
+      "back_note": "running somewhere, right now, is biec",
+      "image": "media/img/biegac.webp",
+      "image_alt": "a young woman running in a park",
+      "image_basis": "sentence",
+      "audio": "media/audio/biegac.mp3",
+      "sentence": {
+        "pl": "Codziennie rano biegam w parku.",
+        "en": "Every morning I go running in the park.",
+        "gap": "Codziennie rano ___ w parku.",
+        "answer": "biegam",
+        "answer_lemma": "biegać",
+        "audio": "media/audio/biegac__sentence.mp3",
+        "voice": "Antoni",
+        "lemmas": [
+          "codziennie",
+          "rano",
+          "biegać",
+          "w",
+          "park"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "woman jogging in a park in the morning"
+    },
+    {
+      "id": "latac",
+      "word": "latać",
+      "gloss": "to fly (regularly, or around)",
+      "pos": "verb",
+      "ipa": "ˈlatat͡ɕ",
+      "note": null,
+      "back_note": "one flight, right now, is lecieć",
+      "image": "media/img/latac.webp",
+      "image_alt": "seagulls flying about over the sea",
+      "image_basis": "sentence",
+      "audio": "media/audio/latac.mp3",
+      "sentence": {
+        "pl": "Ptaki latają nad morzem.",
+        "en": "Birds are flying (about) over the sea.",
+        "gap": "Ptaki ___ nad morzem.",
+        "answer": "latają",
+        "answer_lemma": "latać",
+        "audio": "media/audio/latac__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "ptak",
+          "latać",
+          "nad",
+          "morze"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "seagulls flying over the sea"
+    },
+    {
+      "id": "plynac",
+      "word": "płynąć",
+      "gloss": "to swim, to sail (now, one trip)",
+      "pos": "verb",
+      "ipa": "ˈpwɨnɔɲt͡ɕ",
+      "note": null,
+      "back_note": "the habit, or swimming about, is pływać",
+      "image": "media/img/plynac.webp",
+      "image_alt": "a dog swimming after a ball in the water",
+      "image_basis": "sentence",
+      "audio": "media/audio/plynac.mp3",
+      "sentence": {
+        "pl": "Pies płynie do piłki.",
+        "en": "The dog is swimming to the ball.",
+        "gap": "Pies ___ do piłki.",
+        "answer": "płynie",
+        "answer_lemma": "płynąć",
+        "audio": "media/audio/plynac__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "pies",
+          "płynąć",
+          "do",
+          "piłka"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "dog swimming towards a ball in a lake"
     }
   ]
 }

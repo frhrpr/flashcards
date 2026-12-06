@@ -2292,11 +2292,12 @@
      "note": "bardzo"
     },
     "biec": {
-     "gloss": "to run",
+     "gloss": "to run (now, one trip)",
      "note": "biec"
     },
     "biegać": {
-     "gloss": "to run (regularly, or around: jogging)"
+     "gloss": "to run (regularly, or around)",
+     "note": "biegac"
     },
     "biuro": {
      "gloss": "office",
@@ -2421,11 +2422,12 @@
      "gloss": "how"
     },
     "jechać": {
-     "gloss": "to travel",
+     "gloss": "to go by vehicle (now, one trip)",
      "note": "jechac"
     },
     "jeździć": {
-     "gloss": "to go by car, tram or bike (regularly, or around)"
+     "gloss": "to go by vehicle (regularly, or around)",
+     "note": "jezdzic"
     },
     "jutro": {
      "gloss": "tomorrow",
@@ -4693,7 +4695,8 @@
      "note": "bardzo"
     },
     "biegać": {
-     "gloss": "to run (regularly, or around: jogging)"
+     "gloss": "to run (regularly, or around)",
+     "note": "biegac"
     },
     "bo": {
      "gloss": "because"
@@ -4790,7 +4793,7 @@
      "gloss": "I"
     },
     "jechać": {
-     "gloss": "to travel",
+     "gloss": "to go by vehicle (now, one trip)",
      "note": "jechac"
     },
     "jeden": {
@@ -4805,7 +4808,8 @@
      "note": "jesc"
     },
     "jeździć": {
-     "gloss": "to go by car, tram or bike (regularly, or around)"
+     "gloss": "to go by vehicle (regularly, or around)",
+     "note": "jezdzic"
     },
     "jutro": {
      "gloss": "tomorrow",
@@ -4827,10 +4831,11 @@
      "gloss": "which"
     },
     "latać": {
-     "gloss": "to fly (regularly, or around)"
+     "gloss": "to fly (regularly, or around)",
+     "note": "latac"
     },
     "lecieć": {
-     "gloss": "to fly",
+     "gloss": "to fly (now, one trip)",
      "note": "leciec"
     },
     "lody": {
@@ -4941,10 +4946,11 @@
      "note": "pytac"
     },
     "płynąć": {
-     "gloss": "to swim, to sail (one trip, now)"
+     "gloss": "to swim, to sail (now, one trip)",
+     "note": "plynac"
     },
     "pływać": {
-     "gloss": "to swim",
+     "gloss": "to swim (regularly, or around)",
      "note": "plywac"
     },
     "rano": {
@@ -10282,7 +10288,7 @@
      "note": "pozno"
     },
     "pływać": {
-     "gloss": "to swim",
+     "gloss": "to swim (regularly, or around)",
      "note": "plywac"
     },
     "rano": {
@@ -15708,7 +15714,7 @@
      "gloss": "I"
     },
     "jechać": {
-     "gloss": "to travel",
+     "gloss": "to go by vehicle (now, one trip)",
      "note": "jechac"
     },
     "jeszcze": {
@@ -17203,7 +17209,7 @@
      "note": "bardzo"
     },
     "biec": {
-     "gloss": "to run",
+     "gloss": "to run (now, one trip)",
      "note": "biec"
     },
     "być": {
@@ -18766,7 +18772,7 @@
      "note": "bardzo"
     },
     "biec": {
-     "gloss": "to run",
+     "gloss": "to run (now, one trip)",
      "note": "biec"
     },
     "brat": {
@@ -23566,7 +23572,7 @@
      "gloss": "I"
     },
     "jechać": {
-     "gloss": "to travel",
+     "gloss": "to go by vehicle (now, one trip)",
      "note": "jechac"
     },
     "jeść": {
@@ -26896,7 +26902,7 @@
      "gloss": "I"
     },
     "jechać": {
-     "gloss": "to travel",
+     "gloss": "to go by vehicle (now, one trip)",
      "note": "jechac"
     },
     "jeszcze": {

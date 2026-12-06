@@ -231,6 +231,27 @@
     "voice": "Xb7hH8MSUJpSbSDYk0k2",
     "voice_name": "Alice"
   },
+  "media/audio/biegac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-biegać.ogg",
+    "fingerprint": "a688e4baad6e9654",
+    "gain_db": 0.2,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-biega%C4%87.ogg",
+    "seconds": 1.23,
+    "source": "commons",
+    "text": "biegać"
+  },
+  "media/audio/biegac__sentence.mp3": {
+    "fingerprint": "9e915baa03867d8b",
+    "gain_db": -0.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.72,
+    "source": "tts",
+    "text": "Codziennie rano biegam w parku.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/audio/bilet.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-bilet.ogg",
@@ -2804,6 +2825,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/jezdzic.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-jeździć.ogg",
+    "fingerprint": "4e6d709d6c95c19e",
+    "gain_db": -0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-je%C5%BAdzi%C4%87.ogg",
+    "seconds": 1.33,
+    "source": "commons",
+    "text": "jeździć"
+  },
+  "media/audio/jezdzic__sentence.mp3": {
+    "fingerprint": "4a90d454adbfed32",
+    "gain_db": 3.0,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.8,
+    "source": "tts",
+    "text": "Codziennie jeżdżę do pracy rowerem.",
+    "voice": "SAz9YHcvj6GT2YYXdXww",
+    "voice_name": "River"
+  },
   "media/audio/jezioro.mp3": {
     "author": "Frizabela",
     "commons_file": "Pl-jezioro.ogg",
@@ -3775,6 +3817,27 @@
     "text": "W lesie mieszkają ptaki.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/latac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-latać.ogg",
+    "fingerprint": "dc7de58682650a26",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-lata%C4%87.ogg",
+    "seconds": 1.54,
+    "source": "commons",
+    "text": "latać"
+  },
+  "media/audio/latac__sentence.mp3": {
+    "fingerprint": "02242af80f0242c7",
+    "gain_db": 1.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.62,
+    "source": "tts",
+    "text": "Ptaki latają nad morzem.",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
   },
   "media/audio/lato.mp3": {
     "author": "Derbeth",
@@ -6560,6 +6623,27 @@
     "text": "Bolą mnie plecy.",
     "voice": "XrExE9yKIg1WjnnlVkGX",
     "voice_name": "Matilda"
+  },
+  "media/audio/plynac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-płynąć.ogg",
+    "fingerprint": "71dc556e529cced8",
+    "gain_db": -0.3,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-p%C5%82yn%C4%85%C4%87.ogg",
+    "seconds": 1.59,
+    "source": "commons",
+    "text": "płynąć"
+  },
+  "media/audio/plynac__sentence.mp3": {
+    "fingerprint": "631eb86388451bc3",
+    "gain_db": 4.7,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.44,
+    "source": "tts",
+    "text": "Pies płynie do piłki.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
   },
   "media/audio/plywac.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -11161,6 +11245,24 @@
     "source_url": "https://unsplash.com/photos/a-black-and-white-cat-sits-on-a-wet-street-3pUUDQLXbFo",
     "title": "A black and white cat sits on a wet street"
   },
+  "media/img/biegac.webp": {
+    "author": "nobleseed nobleseed",
+    "bytes": 29602,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "868ba89f87a30aef",
+    "licence": "Unsplash License",
+    "original_size": "1600x2843",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/young-woman-exercising-running-outdoors-on-a-tree-lined-road-erorEt-73oQ",
+    "title": "Young woman exercising, running outdoors on a tree-lined road"
+  },
   "media/img/bilet.webp": {
     "bytes": 18974,
     "check": {
@@ -13032,6 +13134,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/jezdzic.webp": {
+    "author": "Nhi D",
+    "bytes": 48428,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "2d06cf27007f569e",
+    "licence": "Unsplash License",
+    "original_size": "1600x1170",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/woman-in-black-jacket-riding-bicycle-on-road-during-daytime-hfhra5dsnXg",
+    "title": "woman in black jacket riding bicycle on road during daytime"
+  },
   "media/img/jezioro.webp": {
     "bytes": 35514,
     "check": {
@@ -13748,6 +13868,24 @@
     "prompt": "A path running between tall pine trees in a dense forest, light coming through the canopy. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/latac.webp": {
+    "author": "Lesya Soboleva",
+    "bytes": 89818,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "ea14a84f385f3247",
+    "licence": "Unsplash License",
+    "original_size": "1600x2133",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-flock-of-seagulls-flying-over-a-body-of-water-zXYEGYLIOEw",
+    "title": "a flock of seagulls flying over a body of water"
   },
   "media/img/lato.webp": {
     "bytes": 178432,
@@ -15819,6 +15957,19 @@
     "source": "unsplash",
     "source_url": "https://unsplash.com/photos/topless-woman-standing-near-window-rGBCP9MKZfo",
     "title": "topless woman standing near window"
+  },
+  "media/img/plynac.webp": {
+    "author": "Sydney Moore",
+    "bytes": 45734,
+    "fingerprint": "931b926c9f07280d",
+    "licence": "Unsplash License",
+    "note": "cropped to the right-hand square by hand, so the dog is in frame",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-dog-playing-with-a-frisbee-in-the-water-zzM8IfOS-eg",
+    "title": "a dog playing with a frisbee in the water"
   },
   "media/img/plywac.webp": {
     "bytes": 56144,
