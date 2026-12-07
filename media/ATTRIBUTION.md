@@ -10,6 +10,7 @@ do not edit by hand.
 | `media/audio/babcia.mp3` | [Pl-babcia.ogg](https://commons.wikimedia.org/wiki/File:Pl-babcia.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/bac_sie.mp3` | [Pl-bać się.ogg](https://commons.wikimedia.org/wiki/File:Pl-ba%C4%87_si%C4%99.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/balkon.mp3` | [Pl-balkon.ogg](https://commons.wikimedia.org/wiki/File:Pl-balkon.ogg) | Wyksztalcioch | Public domain | commons |
+| `media/audio/banan.mp3` | [Pl-banan.ogg](https://commons.wikimedia.org/wiki/File:Pl-banan.ogg) | Frizabela | CC BY 2.5 | commons |
 | `media/audio/bardzo.mp3` | [Pl-bardzo.ogg](https://commons.wikimedia.org/wiki/File:Pl-bardzo.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/basen.mp3` | [Pl-basen.ogg](https://commons.wikimedia.org/wiki/File:Pl-basen.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/bialy.mp3` | [Pl-biały.ogg](https://commons.wikimedia.org/wiki/File:Pl-bia%C5%82y.ogg) | user:tsca | Public domain | commons |
@@ -93,6 +94,7 @@ do not edit by hand.
 | `media/audio/dzien.mp3` | [Pl-dzień.ogg](https://commons.wikimedia.org/wiki/File:Pl-dzie%C5%84.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/dziesiec.mp3` | [Pl-dziesięć.ogg](https://commons.wikimedia.org/wiki/File:Pl-dziesi%C4%99%C4%87.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/dziewczyna.mp3` | [Pl-dziewczyna.ogg](https://commons.wikimedia.org/wiki/File:Pl-dziewczyna.ogg) | Derbeth | CC BY 2.5 | commons |
+| `media/audio/dziewczynka.mp3` | [Pl-dziewczynka.ogg](https://commons.wikimedia.org/wiki/File:Pl-dziewczynka.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/dziewiec.mp3` | [Pl-dziewięć.ogg](https://commons.wikimedia.org/wiki/File:Pl-dziewi%C4%99%C4%87.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/dzisiaj.mp3` | [Pl-dzisiaj.ogg](https://commons.wikimedia.org/wiki/File:Pl-dzisiaj.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/dzwonic.mp3` | [Pl-dzwonić.ogg](https://commons.wikimedia.org/wiki/File:Pl-dzwoni%C4%87.ogg) | Derbeth | CC BY 2.5 | commons |
@@ -129,9 +131,12 @@ do not edit by hand.
 | `media/audio/jeszcze.mp3` | [Pl-jeszcze.ogg](https://commons.wikimedia.org/wiki/File:Pl-jeszcze.ogg) | user Equadus (inactive global account) | CC BY 2.5 | commons |
 | `media/audio/jezdzic.mp3` | [Pl-jeździć.ogg](https://commons.wikimedia.org/wiki/File:Pl-je%C5%BAdzi%C4%87.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/jezioro.mp3` | [Pl-jezioro.ogg](https://commons.wikimedia.org/wiki/File:Pl-jezioro.ogg) | Frizabela | CC BY 2.5 | commons |
+| `media/audio/jezyk.mp3` | [Pl-język.ogg](https://commons.wikimedia.org/wiki/File:Pl-j%C4%99zyk.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/jutro.mp3` | [Pl-jutro.ogg](https://commons.wikimedia.org/wiki/File:Pl-jutro.ogg) | user Equadus (inactive global account) | CC BY 2.5 | commons |
 | `media/audio/juz.mp3` | [Pl-już.ogg](https://commons.wikimedia.org/wiki/File:Pl-ju%C5%BC.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/kanapa.mp3` | [Pl-kanapa.ogg](https://commons.wikimedia.org/wiki/File:Pl-kanapa.ogg) | Wyksztalcioch | Public domain | commons |
+| `media/audio/kanapka.mp3` | [Pl-kanapka.ogg](https://commons.wikimedia.org/wiki/File:Pl-kanapka.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
+| `media/audio/kapelusz.mp3` | [Pl-kapelusz.ogg](https://commons.wikimedia.org/wiki/File:Pl-kapelusz.ogg) | Marcowy zając | CC BY 2.5 | commons |
 | `media/audio/kasa.mp3` | [Pl-kasa.ogg](https://commons.wikimedia.org/wiki/File:Pl-kasa.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/kasza.mp3` | [Pl-kasza.ogg](https://commons.wikimedia.org/wiki/File:Pl-kasza.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/kawa.mp3` | [Pl-kawa.ogg](https://commons.wikimedia.org/wiki/File:Pl-kawa.ogg) | Frizabela | CC BY 2.5 | commons |
@@ -191,6 +196,7 @@ do not edit by hand.
 | `media/audio/malo.mp3` | [Pl-mało.ogg](https://commons.wikimedia.org/wiki/File:Pl-ma%C5%82o.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/maly.mp3` | [Pl-mały.ogg](https://commons.wikimedia.org/wiki/File:Pl-ma%C5%82y.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/maly_maly.mp3` | [Pl-mały.ogg](https://commons.wikimedia.org/wiki/File:Pl-ma%C5%82y.ogg) | Derbeth | CC BY 2.5 | commons |
+| `media/audio/mama.mp3` | [Pl-mama.ogg](https://commons.wikimedia.org/wiki/File:Pl-mama.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/maslo.mp3` | [Pl-masło.ogg](https://commons.wikimedia.org/wiki/File:Pl-mas%C5%82o.ogg) | Wyksztalcioch | Public domain | commons |
 | `media/audio/matka.mp3` | [Pl-matka.ogg](https://commons.wikimedia.org/wiki/File:Pl-matka.ogg) | user Equadus (inactive global account) | CC BY 2.5 | commons |
 | `media/audio/maz.mp3` | [Pl-mąż.ogg](https://commons.wikimedia.org/wiki/File:Pl-m%C4%85%C5%BC.ogg) | Derbeth | CC BY 2.5 | commons |
@@ -258,6 +264,8 @@ do not edit by hand.
 | `media/audio/okulary.mp3` | [Pl-okulary.ogg](https://commons.wikimedia.org/wiki/File:Pl-okulary.ogg) | Marcowy zając | CC BY 2.5 | commons |
 | `media/audio/opowiadac.mp3` | [Pl-opowiadać.ogg](https://commons.wikimedia.org/wiki/File:Pl-opowiada%C4%87.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/osiem.mp3` | [Pl-osiem.ogg](https://commons.wikimedia.org/wiki/File:Pl-osiem.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
+| `media/audio/osoba.mp3` | [Pl-osoba.ogg](https://commons.wikimedia.org/wiki/File:Pl-osoba.ogg) | Derbeth | CC BY 2.5 | commons |
+| `media/audio/ostatni.mp3` | [Pl-ostatni.ogg](https://commons.wikimedia.org/wiki/File:Pl-ostatni.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/otwarty.mp3` | [Pl-otwarty.ogg](https://commons.wikimedia.org/wiki/File:Pl-otwarty.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/otworzyc.mp3` | [Pl-otworzyć.ogg](https://commons.wikimedia.org/wiki/File:Pl-otworzy%C4%87.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/owoc.mp3` | [Pl-owoc.ogg](https://commons.wikimedia.org/wiki/File:Pl-owoc.ogg) | Frizabela | CC BY 2.5 | commons |
@@ -294,7 +302,9 @@ do not edit by hand.
 | `media/audio/pogoda.mp3` | [Pl-pogoda.ogg](https://commons.wikimedia.org/wiki/File:Pl-pogoda.ogg) | user Equadus (inactive global account) | CC BY 2.5 | commons |
 | `media/audio/pokazywac.mp3` | [Pl-pokazywać.ogg](https://commons.wikimedia.org/wiki/File:Pl-pokazywa%C4%87.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/pokoj.mp3` | [Pl-pokój.ogg](https://commons.wikimedia.org/wiki/File:Pl-pok%C3%B3j.ogg) | Wyksztalcioch | Public domain | commons |
+| `media/audio/polowa.mp3` | [Pl-połowa.ogg](https://commons.wikimedia.org/wiki/File:Pl-po%C5%82owa.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/polski.mp3` | [Pl-polski.ogg](https://commons.wikimedia.org/wiki/File:Pl-polski.ogg) | Tsca | Public domain | commons |
+| `media/audio/pomagac.mp3` | [Pl-pomagać.ogg](https://commons.wikimedia.org/wiki/File:Pl-pomaga%C4%87.ogg) | user Equadus (inactive global account) | CC BY 2.5 pl | commons |
 | `media/audio/pomidor.mp3` | [Pl-pomidor.ogg](https://commons.wikimedia.org/wiki/File:Pl-pomidor.ogg) | Wyksztalcioch | Public domain | commons |
 | `media/audio/pomoc_v.mp3` | [Pl-pomóc.ogg](https://commons.wikimedia.org/wiki/File:Pl-pom%C3%B3c.ogg) | user Equadus (inactive global account) | CC BY 2.5 pl | commons |
 | `media/audio/pomysl.mp3` | [Pl-pomysł.ogg](https://commons.wikimedia.org/wiki/File:Pl-pomys%C5%82.ogg) | Kajervi | Public domain | commons |
@@ -326,12 +336,14 @@ do not edit by hand.
 | `media/audio/rachunek.mp3` | [Pl-rachunek.ogg](https://commons.wikimedia.org/wiki/File:Pl-rachunek.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/radio.mp3` | [Pl-radio.ogg](https://commons.wikimedia.org/wiki/File:Pl-radio.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/rano.mp3` | [Pl-rano.ogg](https://commons.wikimedia.org/wiki/File:Pl-rano.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
+| `media/audio/raz.mp3` | [Pl-raz.ogg](https://commons.wikimedia.org/wiki/File:Pl-raz.ogg) | Marcowy zając | CC BY 2.5 | commons |
 | `media/audio/razem.mp3` | [Pl-razem.ogg](https://commons.wikimedia.org/wiki/File:Pl-razem.ogg) | Beriolon | CC BY-SA 4.0 | commons |
 | `media/audio/recznik.mp3` | [Pl-ręcznik.ogg](https://commons.wikimedia.org/wiki/File:Pl-r%C4%99cznik.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/reka.mp3` | [Pl-ręka.ogg](https://commons.wikimedia.org/wiki/File:Pl-r%C4%99ka.ogg) | Wyksztalcioch | Public domain | commons |
 | `media/audio/restauracja.mp3` | [Pl-restauracja.ogg](https://commons.wikimedia.org/wiki/File:Pl-restauracja.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/reszta.mp3` | [Pl-reszta.ogg](https://commons.wikimedia.org/wiki/File:Pl-reszta.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/robic.mp3` | [Pl-robić.ogg](https://commons.wikimedia.org/wiki/File:Pl-robi%C4%87.ogg) | Derbeth | CC BY 2.5 | commons |
+| `media/audio/rodzice.mp3` | [Pl-rodzice.ogg](https://commons.wikimedia.org/wiki/File:Pl-rodzice.ogg) | Wyksztalcioch | Public domain | commons |
 | `media/audio/rodzina.mp3` | [Pl-rodzina.ogg](https://commons.wikimedia.org/wiki/File:Pl-rodzina.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/rok.mp3` | [Pl-rok.ogg](https://commons.wikimedia.org/wiki/File:Pl-rok.ogg) | Wyksztalcioch | Public domain | commons |
 | `media/audio/rower.mp3` | [Pl-rower.ogg](https://commons.wikimedia.org/wiki/File:Pl-rower.ogg) | Ewczy | CC BY-SA 3.0 | commons |
@@ -340,6 +352,7 @@ do not edit by hand.
 | `media/audio/ryba.mp3` | [Pl-ryba.ogg](https://commons.wikimedia.org/wiki/File:Pl-ryba.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/ryz.mp3` | [Pl-ryż.ogg](https://commons.wikimedia.org/wiki/File:Pl-ry%C5%BC.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/rzadko.mp3` | [Pl-rzadko.ogg](https://commons.wikimedia.org/wiki/File:Pl-rzadko.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
+| `media/audio/rzecz.mp3` | [Pl-rzecz.ogg](https://commons.wikimedia.org/wiki/File:Pl-rzecz.ogg) | user Equadus (inactive global account) | CC BY 2.5 | commons |
 | `media/audio/rzeka.mp3` | [Pl-rzeka.ogg](https://commons.wikimedia.org/wiki/File:Pl-rzeka.ogg) | Frizabela | CC BY 2.5 | commons |
 | `media/audio/samochod.mp3` | [Pl-samochód.ogg](https://commons.wikimedia.org/wiki/File:Pl-samoch%C3%B3d.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/samolot.mp3` | [Pl-samolot.ogg](https://commons.wikimedia.org/wiki/File:Pl-samolot.ogg) | Wyksztalcioch | Public domain | commons |
@@ -399,6 +412,7 @@ do not edit by hand.
 | `media/audio/tam.mp3` | [Pl-tam.ogg](https://commons.wikimedia.org/wiki/File:Pl-tam.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/tanczyc.mp3` | [Pl-tańczyć.ogg](https://commons.wikimedia.org/wiki/File:Pl-ta%C5%84czy%C4%87.ogg) | Ewczy | CC BY-SA 3.0 | commons |
 | `media/audio/tani.mp3` | [Pl-tani.ogg](https://commons.wikimedia.org/wiki/File:Pl-tani.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
+| `media/audio/tata.mp3` | [Pl-tata.ogg](https://commons.wikimedia.org/wiki/File:Pl-tata.ogg) | Frizabela | CC BY 2.5 | commons |
 | `media/audio/telefon.mp3` | [Pl-telefon.ogg](https://commons.wikimedia.org/wiki/File:Pl-telefon.ogg) | unknown | CC BY-SA 3.0 | commons |
 | `media/audio/telewizja.mp3` | [Pl-telewizja.ogg](https://commons.wikimedia.org/wiki/File:Pl-telewizja.ogg) | user Equadus (inactive global account) | CC BY 2.5 | commons |
 | `media/audio/telewizor.mp3` | [Pl-telewizor.ogg](https://commons.wikimedia.org/wiki/File:Pl-telewizor.ogg) | Ewczy | CC BY-SA 3.0 | commons |
@@ -446,6 +460,7 @@ do not edit by hand.
 | `media/audio/wychodzic.mp3` | [Pl-wychodzić.ogg](https://commons.wikimedia.org/wiki/File:Pl-wychodzi%C4%87.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/wygladac.mp3` | [Pl-wyglądać.ogg](https://commons.wikimedia.org/wiki/File:Pl-wygl%C4%85da%C4%87.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/audio/wygrac.mp3` | [Pl-wygrać.ogg](https://commons.wikimedia.org/wiki/File:Pl-wygra%C4%87.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
+| `media/audio/wyjezdzac.mp3` | [Pl-wyjeżdżać.ogg](https://commons.wikimedia.org/wiki/File:Pl-wyje%C5%BCd%C5%BCa%C4%87.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/wysoki.mp3` | [Pl-wysoki.ogg](https://commons.wikimedia.org/wiki/File:Pl-wysoki.ogg) | user Equadus (inactive global account) | CC BY 2.5 | commons |
 | `media/audio/zab.mp3` | [Pl-ząb.ogg](https://commons.wikimedia.org/wiki/File:Pl-z%C4%85b.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
 | `media/audio/zaczac.mp3` | [Pl-zacząć.ogg](https://commons.wikimedia.org/wiki/File:Pl-zacz%C4%85%C4%87.ogg) | user Equadus (inactive global account) | CC BY-SA 3.0 | commons |
@@ -474,10 +489,12 @@ recorded by; Ralf Lotys (Sicherlich) | CC BY-SA 3.0 | commons |
 | `media/audio/zostac.mp3` | [Pl-zostać.ogg](https://commons.wikimedia.org/wiki/File:Pl-zosta%C4%87.ogg) | user Equadus (inactive global account) | CC BY 2.5 | commons |
 | `media/audio/zupa.mp3` | [Pl-zupa.ogg](https://commons.wikimedia.org/wiki/File:Pl-zupa.ogg) | Derbeth | CC BY 3.0 | commons |
 | `media/audio/zwykle.mp3` | [Pl-zwykle.ogg](https://commons.wikimedia.org/wiki/File:Pl-zwykle.ogg) | user Equadus (inactive global account) | CC BY 2.5 | commons |
+| `media/audio/zycie.mp3` | [Pl-życie.ogg](https://commons.wikimedia.org/wiki/File:Pl-%C5%BCycie.ogg) | Derbeth | CC BY 2.5 | commons |
 | `media/img/basen.webp` | [Far Grange Indoor Swimming Pool](https://www.flickr.com/photos/23903805@N07/2282182244) | havenholidays | BY-ND | openverse |
 | `media/img/brazowy.webp` | [Brown Dog](https://www.flickr.com/photos/67649626@N00/3481578922) | mstabbycat | BY-SA | openverse |
 | `media/img/makaron.webp` | [Walnut, Parsley and Parmesan Linguine](https://www.flickr.com/photos/80665970@N03/9455455592) | simpleprovisions | BY | openverse |
 | `media/img/pizza.webp` | [Thin crust Roman style pizza on table](https://commons.wikimedia.org/w/index.php?curid=76525493) | Dr-john | BY-SA | openverse |
+| `media/img/polowa.webp` | [Japanese Seafood & Korean Bulgogi Pizza](https://www.flickr.com/photos/41006746@N02/4018425508) | japan_style | BY | openverse |
 | `media/img/radio.webp` | [new old radio](https://www.flickr.com/photos/7158112@N04/4886295923) | Justin Snow | BY-ND | openverse |
 | `media/img/schody.webp` | [Pensive Pumpkin](https://www.flickr.com/photos/89119745@N00/10614909766) | russteaches | BY-SA | openverse |
 | `media/img/wygrac.webp` | [Afghanistan Women's Soccer vs ISAF](https://www.flickr.com/photos/29456680@N06/5125719973) | ResoluteSupportMedia | BY | openverse |

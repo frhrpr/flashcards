@@ -17656,6 +17656,704 @@
       ],
       "reviewed": true,
       "image_query": "dog swimming towards a ball in a lake"
+    },
+    {
+      "id": "przyjezdzac",
+      "word": "przyjeżdżać",
+      "gloss": "to arrive (by car, train)",
+      "pos": "verb",
+      "ipa": "pʂɨˈjɛʐd͡ʐat͡ɕ",
+      "note": null,
+      "back_note": "coming on foot is przychodzić",
+      "parts": "przy- (to, towards) + jeździć",
+      "image": "media/img/przyjezdzac.webp",
+      "image_alt": "an older woman with a bag on a station platform",
+      "image_basis": "sentence",
+      "audio": "media/audio/przyjezdzac.mp3",
+      "sentence": {
+        "pl": "Jutro przyjeżdża babcia.",
+        "en": "Grandma is arriving tomorrow.",
+        "gap": "Jutro ___ babcia.",
+        "answer": "przyjeżdża",
+        "answer_lemma": "przyjeżdżać",
+        "audio": "media/audio/przyjezdzac__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "jutro",
+          "przyjeżdżać",
+          "babcia"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "grandmother arriving at a train station with a suitcase"
+    },
+    {
+      "id": "dziewczynka",
+      "word": "dziewczynka",
+      "gloss": "little girl",
+      "pos": "noun",
+      "ipa": "d͡ʑɛfˈt͡ʂɨŋka",
+      "note": null,
+      "back_note": "a grown girl, or a girlfriend, is dziewczyna",
+      "image": "media/img/dziewczynka.webp",
+      "image_alt": "a little girl licking an ice cream",
+      "image_basis": "sentence",
+      "audio": "media/audio/dziewczynka.mp3",
+      "sentence": {
+        "pl": "Dziewczynka je lody.",
+        "en": "The little girl is eating ice cream.",
+        "gap": "___ je lody.",
+        "answer": "Dziewczynka",
+        "answer_lemma": "dziewczynka",
+        "audio": "media/audio/dziewczynka__sentence.mp3",
+        "voice": "Daniel",
+        "lemmas": [
+          "dziewczynka",
+          "jeść",
+          "lody"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "little girl eating ice cream"
+    },
+    {
+      "id": "wyjezdzac",
+      "word": "wyjeżdżać",
+      "gloss": "to leave (by car, train)",
+      "pos": "verb",
+      "ipa": "vɨˈjɛʐd͡ʐat͡ɕ",
+      "note": null,
+      "back_note": "leaving on foot is wychodzić",
+      "parts": "wy- (out) + jeździć",
+      "image": "media/img/wyjezdzac.webp",
+      "image_alt": "a family loading suitcases into a car",
+      "image_basis": "sentence",
+      "audio": "media/audio/wyjezdzac.mp3",
+      "sentence": {
+        "pl": "W sobotę wyjeżdżamy nad morze.",
+        "en": "On Saturday we're leaving for the seaside.",
+        "gap": "W sobotę ___ nad morze.",
+        "answer": "wyjeżdżamy",
+        "answer_lemma": "wyjeżdżać",
+        "audio": "media/audio/wyjezdzac__sentence.mp3",
+        "voice": "Brian",
+        "lemmas": [
+          "w",
+          "sobota",
+          "wyjeżdżać",
+          "nad",
+          "morze"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "family packing the car for a holiday trip"
+    },
+    {
+      "id": "mama",
+      "word": "mama",
+      "gloss": "mum",
+      "pos": "noun",
+      "ipa": "ˈmama",
+      "note": null,
+      "image": "media/img/mama.webp",
+      "image_alt": "a woman cooking soup in a kitchen",
+      "image_basis": "sentence",
+      "audio": "media/audio/mama.mp3",
+      "sentence": {
+        "pl": "Moja mama gotuje zupę.",
+        "en": "My mum is cooking soup.",
+        "gap": "Moja ___ gotuje zupę.",
+        "answer": "mama",
+        "answer_lemma": "mama",
+        "audio": "media/audio/mama__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "mój",
+          "mama",
+          "gotować",
+          "zupa"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "mother cooking soup in a kitchen"
+    },
+    {
+      "id": "tata",
+      "word": "tata",
+      "gloss": "dad",
+      "pos": "noun",
+      "ipa": "ˈtata",
+      "note": null,
+      "image": "media/img/tata.webp",
+      "image_alt": "a man reading a newspaper",
+      "image_basis": "sentence",
+      "audio": "media/audio/tata.mp3",
+      "sentence": {
+        "pl": "Tata czyta gazetę.",
+        "en": "Dad is reading the newspaper.",
+        "gap": "___ czyta gazetę.",
+        "answer": "Tata",
+        "answer_lemma": "tata",
+        "audio": "media/audio/tata__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "tata",
+          "czytać",
+          "gazeta"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "father reading a newspaper at home"
+    },
+    {
+      "id": "rodzice",
+      "word": "rodzice",
+      "gloss": "parents",
+      "pos": "noun",
+      "ipa": "rɔˈd͡ʑit͡sɛ",
+      "note": null,
+      "image": "media/img/rodzice.webp",
+      "image_alt": "an older couple on the balcony of their house",
+      "image_basis": "sentence",
+      "audio": "media/audio/rodzice.mp3",
+      "sentence": {
+        "pl": "Moi rodzice mają duży dom.",
+        "en": "My parents have a big house.",
+        "gap": "Moi ___ mają duży dom.",
+        "answer": "rodzice",
+        "answer_lemma": "rodzice",
+        "audio": "media/audio/rodzice__sentence.mp3",
+        "voice": "River",
+        "lemmas": [
+          "mój",
+          "rodzice",
+          "mieć",
+          "duży",
+          "dom"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "older couple standing in front of their house"
+    },
+    {
+      "id": "zycie",
+      "word": "życie",
+      "gloss": "life",
+      "pos": "noun",
+      "ipa": "ˈʐɨt͡ɕɛ",
+      "note": null,
+      "image": "media/img/zycie.webp",
+      "image_alt": "two young women laughing in a meadow",
+      "image_basis": "word",
+      "audio": "media/audio/zycie.mp3",
+      "sentence": {
+        "pl": "Życie jest piękne!",
+        "en": "Life is beautiful!",
+        "gap": "___ jest piękne!",
+        "answer": "Życie",
+        "answer_lemma": "życie",
+        "audio": "media/audio/zycie__sentence.mp3",
+        "voice": "Antoni",
+        "lemmas": [
+          "życie",
+          "być",
+          "piękny"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "friends laughing together outdoors in the sun"
+    },
+    {
+      "id": "osoba",
+      "word": "osoba",
+      "gloss": "person",
+      "pos": "noun",
+      "ipa": "ɔˈsɔba",
+      "note": "when counting, as in a table for four (Dutch: persoon)",
+      "back_note": "a human being, a good man, is człowiek",
+      "image": "media/img/osoba.webp",
+      "image_alt": "a restaurant table set for four people",
+      "image_basis": "sentence",
+      "audio": "media/audio/osoba.mp3",
+      "sentence": {
+        "pl": "Ten stół jest dla czterech osób.",
+        "en": "This table is for four people.",
+        "gap": "Ten stół jest dla czterech ___.",
+        "answer": "osób",
+        "answer_lemma": "osoba",
+        "audio": "media/audio/osoba__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "ten",
+          "stół",
+          "być",
+          "dla",
+          "cztery",
+          "osoba"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "restaurant table set for four people"
+    },
+    {
+      "id": "rzecz",
+      "word": "rzecz",
+      "gloss": "thing",
+      "pos": "noun",
+      "ipa": "ʐɛt͡ʂ",
+      "note": null,
+      "image": "media/img/rzecz.webp",
+      "image_alt": "an open bag full of things",
+      "image_basis": "sentence",
+      "audio": "media/audio/rzecz.mp3",
+      "sentence": {
+        "pl": "W torbie mam dużo rzeczy.",
+        "en": "I have a lot of things in my bag.",
+        "gap": "W torbie mam dużo ___.",
+        "answer": "rzeczy",
+        "answer_lemma": "rzecz",
+        "audio": "media/audio/rzecz__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "w",
+          "torba",
+          "mieć",
+          "dużo",
+          "rzecz"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "open bag with many things spilling out"
+    },
+    {
+      "id": "raz",
+      "word": "raz",
+      "gloss": "once, one time",
+      "pos": "noun",
+      "ipa": "ras",
+      "note": null,
+      "back_note": "twice is dwa razy",
+      "image": "media/img/raz.webp",
+      "image_alt": "a man swimming in a pool, captioned once a week",
+      "image_basis": "sentence",
+      "audio": "media/audio/raz.mp3",
+      "sentence": {
+        "pl": "Raz w tygodniu chodzę na basen.",
+        "en": "Once a week I go to the swimming pool.",
+        "gap": "___ w tygodniu chodzę na basen.",
+        "answer": "Raz",
+        "answer_lemma": "raz",
+        "audio": "media/audio/raz__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "raz",
+          "w",
+          "tydzień",
+          "chodzić",
+          "na",
+          "basen"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "man swimming laps in an indoor pool"
+    },
+    {
+      "id": "ostatni",
+      "word": "ostatni",
+      "gloss": "last",
+      "pos": "adjective",
+      "ipa": "ɔsˈtatɲi",
+      "note": null,
+      "image": "media/img/ostatni.webp",
+      "image_alt": "a man wheeling boxes down a street",
+      "image_basis": "sentence",
+      "audio": "media/audio/ostatni.mp3",
+      "sentence": {
+        "pl": "To jest mój ostatni dzień w pracy.",
+        "en": "This is my last day at work.",
+        "gap": "To jest mój ___ dzień w pracy.",
+        "answer": "ostatni",
+        "answer_lemma": "ostatni",
+        "audio": "media/audio/ostatni__sentence.mp3",
+        "voice": "Brian",
+        "lemmas": [
+          "to",
+          "być",
+          "mój",
+          "ostatni",
+          "dzień",
+          "w",
+          "praca"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "office worker leaving with a cardboard box of belongings"
+    },
+    {
+      "id": "jezyk",
+      "word": "język",
+      "gloss": "language; tongue",
+      "pos": "noun",
+      "ipa": "ˈjɛ̃zɨk",
+      "note": null,
+      "image": "media/img/jezyk.webp",
+      "image_alt": "a girl studying with an English dictionary",
+      "image_basis": "word",
+      "audio": "media/audio/jezyk.mp3",
+      "sentence": {
+        "pl": "Polski to trudny język.",
+        "en": "Polish is a difficult language.",
+        "gap": "Polski to trudny ___.",
+        "answer": "język",
+        "answer_lemma": "język",
+        "audio": "media/audio/jezyk__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "polski",
+          "to",
+          "trudny",
+          "język"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "student learning a foreign language with books and notes"
+    },
+    {
+      "id": "polowa",
+      "word": "połowa",
+      "gloss": "half",
+      "pos": "noun",
+      "ipa": "pɔˈwɔva",
+      "note": null,
+      "image": "media/img/polowa.webp",
+      "image_alt": "a pizza with two different halves",
+      "image_basis": "sentence",
+      "audio": "media/audio/polowa.mp3",
+      "sentence": {
+        "pl": "Połowa pizzy jest dla ciebie.",
+        "en": "Half of the pizza is for you.",
+        "gap": "___ pizzy jest dla ciebie.",
+        "answer": "Połowa",
+        "answer_lemma": "połowa",
+        "audio": "media/audio/polowa__sentence.mp3",
+        "voice": "Daniel",
+        "lemmas": [
+          "połowa",
+          "pizza",
+          "być",
+          "dla",
+          "ty"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "half a pizza on a plate"
+    },
+    {
+      "id": "pomagac",
+      "word": "pomagać",
+      "gloss": "to help",
+      "pos": "verb",
+      "ipa": "pɔˈmaɡat͡ɕ",
+      "note": null,
+      "image": "media/img/pomagac.webp",
+      "image_alt": "a young man and an older woman working in a garden",
+      "image_basis": "sentence",
+      "audio": "media/audio/pomagac.mp3",
+      "sentence": {
+        "pl": "Zawsze pomagam babci w ogrodzie.",
+        "en": "I always help my grandma in the garden.",
+        "gap": "Zawsze ___ babci w ogrodzie.",
+        "answer": "pomagam",
+        "answer_lemma": "pomagać",
+        "audio": "media/audio/pomagac__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "zawsze",
+          "pomagać",
+          "babcia",
+          "w",
+          "ogród"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "young man helping his grandmother in the garden"
+    },
+    {
+      "id": "kanapka",
+      "word": "kanapka",
+      "gloss": "sandwich",
+      "pos": "noun",
+      "ipa": "kaˈnapka",
+      "note": null,
+      "image": "media/img/kanapka.webp",
+      "image_alt": "a man with a cheese sandwich",
+      "image_basis": "sentence",
+      "audio": "media/audio/kanapka.mp3",
+      "sentence": {
+        "pl": "Na śniadanie jem kanapkę z serem.",
+        "en": "For breakfast I eat a cheese sandwich.",
+        "gap": "Na śniadanie jem ___ z serem.",
+        "answer": "kanapkę",
+        "answer_lemma": "kanapka",
+        "audio": "media/audio/kanapka__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "na",
+          "śniadanie",
+          "jeść",
+          "kanapka",
+          "z",
+          "ser"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "cheese sandwich on a plate"
+    },
+    {
+      "id": "banan",
+      "word": "banan",
+      "gloss": "banana",
+      "pos": "noun",
+      "ipa": "ˈbanan",
+      "note": null,
+      "image": "media/img/banan.webp",
+      "image_alt": "children laughing and eating bananas",
+      "image_basis": "sentence",
+      "audio": "media/audio/banan.mp3",
+      "sentence": {
+        "pl": "Dzieci bardzo lubią banany.",
+        "en": "Children really like bananas.",
+        "gap": "Dzieci bardzo lubią ___.",
+        "answer": "banany",
+        "answer_lemma": "banan",
+        "audio": "media/audio/banan__sentence.mp3",
+        "voice": "River",
+        "lemmas": [
+          "dziecko",
+          "bardzo",
+          "lubić",
+          "banan"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "children eating bananas"
+    },
+    {
+      "id": "owoce",
+      "word": "owoce",
+      "gloss": "fruit",
+      "pos": "noun",
+      "ipa": "ɔˈvɔt͡sɛ",
+      "note": null,
+      "image": "media/img/owoce.webp",
+      "image_alt": "a bowl of fruit and nuts",
+      "image_basis": "sentence",
+      "audio": "media/audio/owoce.mp3",
+      "sentence": {
+        "pl": "Na stole są owoce.",
+        "en": "There is fruit on the table.",
+        "gap": "Na stole są ___.",
+        "answer": "owoce",
+        "answer_lemma": "owoce",
+        "audio": "media/audio/owoce__sentence.mp3",
+        "voice": "Antoni",
+        "lemmas": [
+          "na",
+          "stół",
+          "być",
+          "owoce"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "bowl of fruit on a kitchen table"
+    },
+    {
+      "id": "warzywa",
+      "word": "warzywa",
+      "gloss": "vegetables",
+      "pos": "noun",
+      "ipa": "vaˈʐɨva",
+      "note": null,
+      "image": "media/img/warzywa.webp",
+      "image_alt": "vegetables on shelves in a shop",
+      "image_basis": "sentence",
+      "audio": "media/audio/warzywa.mp3",
+      "sentence": {
+        "pl": "Kupuję warzywa w sklepie.",
+        "en": "I am buying vegetables in the shop.",
+        "gap": "Kupuję ___ w sklepie.",
+        "answer": "warzywa",
+        "answer_lemma": "warzywa",
+        "audio": "media/audio/warzywa__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "kupować",
+          "warzywa",
+          "w",
+          "sklep"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "vegetables on display in a shop"
+    },
+    {
+      "id": "rekawiczki",
+      "word": "rękawiczki",
+      "gloss": "gloves",
+      "pos": "noun",
+      "ipa": "rɛŋkaˈvʲit͡ʂkʲi",
+      "note": null,
+      "parts": "from ręka (hand)",
+      "image": "media/img/rekawiczki.webp",
+      "image_alt": "a pair of grey knitted gloves",
+      "image_basis": "sentence",
+      "audio": "media/audio/rekawiczki.mp3",
+      "sentence": {
+        "pl": "Gdzie są moje rękawiczki?",
+        "en": "Where are my gloves?",
+        "gap": "Gdzie są moje ___?",
+        "answer": "rękawiczki",
+        "answer_lemma": "rękawiczki",
+        "audio": "media/audio/rekawiczki__sentence.mp3",
+        "voice": "Antoni",
+        "lemmas": [
+          "gdzie",
+          "być",
+          "mój",
+          "rękawiczki"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "pair of winter gloves"
+    },
+    {
+      "id": "kapelusz",
+      "word": "kapelusz",
+      "gloss": "hat (with a brim)",
+      "pos": "noun",
+      "ipa": "kaˈpɛluʂ",
+      "note": null,
+      "back_note": "a cap or a woolly hat is czapka",
+      "image": "media/img/kapelusz.webp",
+      "image_alt": "an old man in a straw hat",
+      "image_basis": "sentence",
+      "audio": "media/audio/kapelusz.mp3",
+      "sentence": {
+        "pl": "Dziadek nosi kapelusz.",
+        "en": "Grandpa wears a hat.",
+        "gap": "Dziadek nosi ___.",
+        "answer": "kapelusz",
+        "answer_lemma": "kapelusz",
+        "audio": "media/audio/kapelusz__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "dziadek",
+          "nosić",
+          "kapelusz"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "old man wearing a brimmed hat"
     }
   ]
 }

@@ -2544,7 +2544,8 @@
      "note": "pracowac"
     },
     "przyjeżdżać": {
-     "gloss": "to arrive (by car, tram, train)"
+     "gloss": "to arrive (by car, train)",
+     "note": "przyjezdzac"
     },
     "przystanek": {
      "gloss": "stop (for a bus or tram)",
@@ -4760,7 +4761,8 @@
      "note": "dzialac"
     },
     "dziewczynka": {
-     "gloss": "little girl"
+     "gloss": "little girl",
+     "note": "dziewczynka"
     },
     "dzień": {
      "gloss": "day",

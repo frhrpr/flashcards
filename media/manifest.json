@@ -104,6 +104,27 @@
     "voice": "JBFqnCBsd6RMkjVDRZzb",
     "voice_name": "George"
   },
+  "media/audio/banan.mp3": {
+    "author": "Frizabela",
+    "commons_file": "Pl-banan.ogg",
+    "fingerprint": "5cc58d6e38510741",
+    "gain_db": 1.4,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-banan.ogg",
+    "seconds": 0.97,
+    "source": "commons",
+    "text": "banan"
+  },
+  "media/audio/banan__sentence.mp3": {
+    "fingerprint": "7720a55ff70633c0",
+    "gain_db": 4.6,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.52,
+    "source": "tts",
+    "text": "Dzieci bardzo lubią banany.",
+    "voice": "SAz9YHcvj6GT2YYXdXww",
+    "voice_name": "River"
+  },
   "media/audio/bank.mp3": {
     "fingerprint": "4380afb0ad2ff890",
     "gain_db": -0.7,
@@ -2090,6 +2111,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/dziewczynka.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-dziewczynka.ogg",
+    "fingerprint": "6d857997f675d68e",
+    "gain_db": -1.3,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-dziewczynka.ogg",
+    "seconds": 1.23,
+    "source": "commons",
+    "text": "dziewczynka"
+  },
+  "media/audio/dziewczynka__sentence.mp3": {
+    "fingerprint": "ba34cad2e17f7017",
+    "gain_db": 2.6,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.28,
+    "source": "tts",
+    "text": "Dziewczynka je lody.",
+    "voice": "onwK4e9ZLuTAKqWW03F9",
+    "voice_name": "Daniel"
+  },
   "media/audio/dziewiec.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-dziewięć.ogg",
@@ -2867,6 +2909,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/jezyk.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-język.ogg",
+    "fingerprint": "07994f356b15e3a6",
+    "gain_db": 2.4,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-j%C4%99zyk.ogg",
+    "seconds": 1.02,
+    "source": "commons",
+    "text": "język"
+  },
+  "media/audio/jezyk__sentence.mp3": {
+    "fingerprint": "7807406672517d57",
+    "gain_db": 2.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.62,
+    "source": "tts",
+    "text": "Polski to trudny język.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
+  },
   "media/audio/jutro.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-jutro.ogg",
@@ -2929,6 +2992,48 @@
     "text": "Kot śpi na kanapie.",
     "voice": "SAz9YHcvj6GT2YYXdXww",
     "voice_name": "River"
+  },
+  "media/audio/kanapka.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-kanapka.ogg",
+    "fingerprint": "45d64a98509a2890",
+    "gain_db": 0.0,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-kanapka.ogg",
+    "seconds": 1.65,
+    "source": "commons",
+    "text": "kanapka"
+  },
+  "media/audio/kanapka__sentence.mp3": {
+    "fingerprint": "ab2cc3e6d2eff723",
+    "gain_db": 2.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.83,
+    "source": "tts",
+    "text": "Na śniadanie jem kanapkę z serem.",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
+  },
+  "media/audio/kapelusz.mp3": {
+    "author": "Marcowy zając",
+    "commons_file": "Pl-kapelusz.ogg",
+    "fingerprint": "3bb4dc7b55bb2c8f",
+    "gain_db": 15.1,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-kapelusz.ogg",
+    "seconds": 1.15,
+    "source": "commons",
+    "text": "kapelusz"
+  },
+  "media/audio/kapelusz__sentence.mp3": {
+    "fingerprint": "9beda1501aa020a3",
+    "gain_db": 2.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.28,
+    "source": "tts",
+    "text": "Dziadek nosi kapelusz.",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
   },
   "media/audio/karta.mp3": {
     "fingerprint": "43705ca9695d7294",
@@ -4321,6 +4426,27 @@
     "text": "Pokój jest mały.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/mama.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-mama.ogg",
+    "fingerprint": "4df3dad37d934017",
+    "gain_db": 0.7,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-mama.ogg",
+    "seconds": 1.07,
+    "source": "commons",
+    "text": "mama"
+  },
+  "media/audio/mama__sentence.mp3": {
+    "fingerprint": "820fa2d6bacbea85",
+    "gain_db": -2.1,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.28,
+    "source": "tts",
+    "text": "Moja mama gotuje zupę.",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
   },
   "media/audio/martwic_sie.mp3": {
     "fingerprint": "850e9c7eeb42098c",
@@ -5971,6 +6097,48 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/osoba.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-osoba.ogg",
+    "fingerprint": "573b130ce24cfe59",
+    "gain_db": 0.2,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-osoba.ogg",
+    "seconds": 0.78,
+    "source": "commons",
+    "text": "osoba"
+  },
+  "media/audio/osoba__sentence.mp3": {
+    "fingerprint": "a71217d22d81ec1b",
+    "gain_db": 1.6,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.96,
+    "source": "tts",
+    "text": "Ten stół jest dla czterech osób.",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
+  },
+  "media/audio/ostatni.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-ostatni.ogg",
+    "fingerprint": "9abb4b641781f7a2",
+    "gain_db": -0.8,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-ostatni.ogg",
+    "seconds": 0.89,
+    "source": "commons",
+    "text": "ostatni"
+  },
+  "media/audio/ostatni__sentence.mp3": {
+    "fingerprint": "8f17c89bbe8a35ec",
+    "gain_db": 2.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.88,
+    "source": "tts",
+    "text": "To jest mój ostatni dzień w pracy.",
+    "voice": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian"
+  },
   "media/audio/otwarty.mp3": {
     "author": "user Equadus (inactive global account)",
     "commons_file": "Pl-otwarty.ogg",
@@ -6029,6 +6197,28 @@
     "gain_db": -1.8,
     "model": "eleven_multilingual_v2",
     "seconds": 1.15,
+    "source": "tts",
+    "text": "Na stole są owoce.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/owoce.mp3": {
+    "fingerprint": "5ab03585c77aefdb",
+    "gain_db": -3.4,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.73,
+    "source": "tts",
+    "text": "owoce",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/owoce__sentence.mp3": {
+    "fingerprint": "3bf9c351fe6b2eca",
+    "gain_db": -0.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.23,
     "source": "tts",
     "text": "Na stole są owoce.",
     "voice": "ErXwobaYiN019PkySvjV",
@@ -6836,6 +7026,27 @@
     "voice": "pFZP5JQG7iQjIQuC4Bku",
     "voice_name": "Lily"
   },
+  "media/audio/polowa.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-połowa.ogg",
+    "fingerprint": "9035aa0430154b74",
+    "gain_db": -1.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-po%C5%82owa.ogg",
+    "seconds": 1.59,
+    "source": "commons",
+    "text": "połowa"
+  },
+  "media/audio/polowa__sentence.mp3": {
+    "fingerprint": "0dcd6e1d3e37ff92",
+    "gain_db": 1.7,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.06,
+    "source": "tts",
+    "text": "Połowa pizzy jest dla ciebie.",
+    "voice": "onwK4e9ZLuTAKqWW03F9",
+    "voice_name": "Daniel"
+  },
   "media/audio/polski.mp3": {
     "author": "Tsca",
     "commons_file": "Pl-polski.ogg",
@@ -6856,6 +7067,27 @@
     "text": "Czytam polską książkę.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/pomagac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-pomagać.ogg",
+    "fingerprint": "33b0160dcfb669a7",
+    "gain_db": -0.2,
+    "licence": "CC BY 2.5 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-pomaga%C4%87.ogg",
+    "seconds": 1.15,
+    "source": "commons",
+    "text": "pomagać"
+  },
+  "media/audio/pomagac__sentence.mp3": {
+    "fingerprint": "c74f88107b5f14f7",
+    "gain_db": 2.1,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.85,
+    "source": "tts",
+    "text": "Zawsze pomagam babci w ogrodzie.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
   },
   "media/audio/pomidor.mp3": {
     "author": "Wyksztalcioch",
@@ -7362,6 +7594,28 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/przyjezdzac.mp3": {
+    "fingerprint": "bc7aafef72167b5c",
+    "gain_db": -3.1,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.91,
+    "source": "tts",
+    "text": "przyjeżdżać",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/przyjezdzac__sentence.mp3": {
+    "fingerprint": "0410e9a211f2088a",
+    "gain_db": 2.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.28,
+    "source": "tts",
+    "text": "Jutro przyjeżdża babcia.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
+  },
   "media/audio/przystanek.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-przystanek.ogg",
@@ -7552,6 +7806,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/raz.mp3": {
+    "author": "Marcowy zając",
+    "commons_file": "Pl-raz.ogg",
+    "fingerprint": "6c31e35eadcfc9ca",
+    "gain_db": 16.7,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-raz.ogg",
+    "seconds": 0.99,
+    "source": "commons",
+    "text": "raz"
+  },
+  "media/audio/raz__sentence.mp3": {
+    "fingerprint": "3952d064ab085291",
+    "gain_db": 3.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.8,
+    "source": "tts",
+    "text": "Raz w tygodniu chodzę na basen.",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
+  },
   "media/audio/razem.mp3": {
     "author": "Beriolon",
     "commons_file": "Pl-razem.ogg",
@@ -7612,6 +7887,28 @@
     "seconds": 1.46,
     "source": "tts",
     "text": "Mam piłkę w ręce.",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
+  "media/audio/rekawiczki.mp3": {
+    "fingerprint": "1279052cc57cdb36",
+    "gain_db": -0.6,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.89,
+    "source": "tts",
+    "text": "rękawiczki",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/rekawiczki__sentence.mp3": {
+    "fingerprint": "3137cbdefc901675",
+    "gain_db": -1.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.25,
+    "source": "tts",
+    "text": "Gdzie są moje rękawiczki?",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
@@ -7677,6 +7974,27 @@
     "text": "Co robisz rano?",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/rodzice.mp3": {
+    "author": "Wyksztalcioch",
+    "commons_file": "Pl-rodzice.ogg",
+    "fingerprint": "d699994fa563154d",
+    "gain_db": 2.3,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-rodzice.ogg",
+    "seconds": 0.76,
+    "source": "commons",
+    "text": "rodzice"
+  },
+  "media/audio/rodzice__sentence.mp3": {
+    "fingerprint": "e8a401fbd36d264d",
+    "gain_db": 3.7,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.38,
+    "source": "tts",
+    "text": "Moi rodzice mają duży dom.",
+    "voice": "SAz9YHcvj6GT2YYXdXww",
+    "voice_name": "River"
   },
   "media/audio/rodzina.mp3": {
     "author": "Derbeth",
@@ -7845,6 +8163,27 @@
     "text": "Rzadko jem mięso.",
     "voice": "nPczCjzI2devNBz1zQrb",
     "voice_name": "Brian"
+  },
+  "media/audio/rzecz.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-rzecz.ogg",
+    "fingerprint": "8c61fa4a71d1eb9b",
+    "gain_db": -1.1,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-rzecz.ogg",
+    "seconds": 0.68,
+    "source": "commons",
+    "text": "rzecz"
+  },
+  "media/audio/rzecz__sentence.mp3": {
+    "fingerprint": "24d1bd58ff2887e7",
+    "gain_db": -2.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.25,
+    "source": "tts",
+    "text": "W torbie mam dużo rzeczy.",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
   },
   "media/audio/rzeka.mp3": {
     "author": "Frizabela",
@@ -9218,6 +9557,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/tata.mp3": {
+    "author": "Frizabela",
+    "commons_file": "Pl-tata.ogg",
+    "fingerprint": "59950a3e218a1875",
+    "gain_db": -1.0,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-tata.ogg",
+    "seconds": 0.78,
+    "source": "commons",
+    "text": "tata"
+  },
+  "media/audio/tata__sentence.mp3": {
+    "fingerprint": "93109ef080be4a07",
+    "gain_db": 2.9,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.18,
+    "source": "tts",
+    "text": "Tata czyta gazetę.",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
+  },
   "media/audio/telefon.mp3": {
     "author": "unknown",
     "commons_file": "Pl-telefon.ogg",
@@ -9811,6 +10171,28 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/warzywa.mp3": {
+    "fingerprint": "f70ade6a2722ed32",
+    "gain_db": 0.5,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.68,
+    "source": "tts",
+    "text": "warzywa",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/warzywa__sentence.mp3": {
+    "fingerprint": "d65610ddc4b61c08",
+    "gain_db": -2.7,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.41,
+    "source": "tts",
+    "text": "Kupuję warzywa w sklepie.",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
+  },
   "media/audio/warzywo.mp3": {
     "author": "Marcowy zając",
     "commons_file": "Pl-warzywo.ogg",
@@ -10358,6 +10740,27 @@
     "text": "Polska wygrała mecz!",
     "voice": "EXAVITQu4vr4xnSDxMaL",
     "voice_name": "Sarah"
+  },
+  "media/audio/wyjezdzac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-wyjeżdżać.ogg",
+    "fingerprint": "6686cd4f80ab6f90",
+    "gain_db": -0.6,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-wyje%C5%BCd%C5%BCa%C4%87.ogg",
+    "seconds": 1.1,
+    "source": "commons",
+    "text": "wyjeżdżać"
+  },
+  "media/audio/wyjezdzac__sentence.mp3": {
+    "fingerprint": "18e075f72053ea51",
+    "gain_db": 4.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.44,
+    "source": "tts",
+    "text": "W sobotę wyjeżdżamy nad morze.",
+    "voice": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian"
   },
   "media/audio/wysoki.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -11082,6 +11485,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/zycie.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-życie.ogg",
+    "fingerprint": "6b456ceee694ad66",
+    "gain_db": 5.5,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-%C5%BCycie.ogg",
+    "seconds": 0.71,
+    "source": "commons",
+    "text": "życie"
+  },
+  "media/audio/zycie__sentence.mp3": {
+    "fingerprint": "82889131e0db941d",
+    "gain_db": 0.4,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.25,
+    "source": "tts",
+    "text": "Życie jest piękne!",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni"
+  },
   "media/img/apteka.webp": {
     "bytes": 119090,
     "check": {
@@ -11144,6 +11568,17 @@
     "source": "unsplash",
     "source_url": "https://unsplash.com/photos/orange-mug-on-a-balcony-railing-with-greenery-STBJ1qEwah4",
     "title": "Orange mug on a balcony railing with greenery"
+  },
+  "media/img/banan.webp": {
+    "author": "supplied by user",
+    "bytes": 47978,
+    "fingerprint": "645d401bd277278e",
+    "licence": "n/a",
+    "original": "banan-supplied.png",
+    "original_size": "1254x1254",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "supplied"
   },
   "media/img/bank.webp": {
     "bytes": 88754,
@@ -12621,6 +13056,24 @@
     "source_url": "https://unsplash.com/photos/man-in-white-dress-shirt-and-woman-in-orange-long-sleeve-shirt-standing-on-green-grass-21H2_zcDEhc",
     "title": "man in white dress shirt and woman in orange long sleeve shirt standing on green grass"
   },
+  "media/img/dziewczynka.webp": {
+    "author": "ruthieprasil",
+    "bytes": 57742,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "232ed16749495ecd",
+    "licence": "Pixabay Content License",
+    "original_size": "960x1280",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/ice-cream-summer-dessert-food-4454547/",
+    "title": "ice cream, summer, dessert, food, nature, sweets, delicious"
+  },
   "media/img/dziewiec.webp": {
     "bytes": 38314,
     "check": {
@@ -13168,6 +13621,18 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/jezyk.webp": {
+    "author": "libellule789",
+    "bytes": 67052,
+    "fingerprint": "f05ae0cfb807158f",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x987",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/girl-english-dictionary-read-2771936/",
+    "title": "girl, english, dictionary, read, reading, studying, book, open, open book, student, young girl, study, school, lessons, think, oxford, language learning, research, english, english, english, english, english, dictionary, reading, studying, book, student, student, study, study, school, school"
+  },
   "media/img/jutro.webp": {
     "bytes": 19890,
     "check": {
@@ -13217,6 +13682,35 @@
     "source": "unsplash",
     "source_url": "https://unsplash.com/photos/a-cat-naps-on-a-sun-drenched-leather-couch-CEZ4i32VfhU",
     "title": "A cat naps on a sun-drenched leather couch"
+  },
+  "media/img/kanapka.webp": {
+    "author": "supplied by user",
+    "bytes": 56028,
+    "fingerprint": "bf0a2553e6d26f13",
+    "licence": "n/a",
+    "original": "kanapka-supplied.png",
+    "original_size": "1254x1254",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "supplied"
+  },
+  "media/img/kapelusz.webp": {
+    "author": "Eduardo Salvatierra",
+    "bytes": 80180,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "b5ce39299e4a770a",
+    "licence": "Unsplash License",
+    "original_size": "1600x1440",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/an-old-man-wearing-a-straw-hat-and-glasses-rvgHgQFQ2j4",
+    "title": "An old man wearing a straw hat and glasses"
   },
   "media/img/karta.webp": {
     "bytes": 110396,
@@ -14261,6 +14755,24 @@
     "prompt": "A tiny, narrow bedroom with just a single bed squeezed between two walls, almost no floor space. Daylight. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/mama.webp": {
+    "author": "Vitor Monthay",
+    "bytes": 59728,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "518145282e4ca1c9",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/woman-in-white-dress-shirt-holding-stainless-steel-cooking-pot-Mdw9A3FQ3gs",
+    "title": "woman in white dress shirt holding stainless steel cooking pot"
   },
   "media/img/martwic_sie.webp": {
     "bytes": 22720,
@@ -15489,6 +16001,35 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/osoba.webp": {
+    "author": "supplied by user",
+    "bytes": 78420,
+    "fingerprint": "4e01d48b21c6d104",
+    "licence": "n/a",
+    "original": "osoba-supplied.png",
+    "original_size": "1086x1086",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "supplied"
+  },
+  "media/img/ostatni.webp": {
+    "author": "Marvin Alexander Avila",
+    "bytes": 66674,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "4a3fdda4e663112e",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/man-pushing-boxes-on-cart-down-cobblestone-street-23-_-Z-m7jw",
+    "title": "Man pushing boxes on cart down cobblestone street"
+  },
   "media/img/otwarty.webp": {
     "bytes": 36134,
     "check": {
@@ -15536,6 +16077,24 @@
     "prompt": "A wooden bowl of mixed fruit on a table — apples, pears and grapes — close up. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/owoce.webp": {
+    "author": "Felix-Mittermeier",
+    "bytes": 185404,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "045043ff056ee2ed",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x720",
+    "process_version": 1,
+    "size": "720x720",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/fruit-bowl-nuts-fruits-peanuts-2993938/",
+    "title": "fruit bowl, nuts, fruits, peanuts, bowl, crystal bowl, oranges, kiwis, pear, citrus fruits, fresh fruits, ripe, still life, healthy, nutrition, food, fresh, delicious, tangerines, eat, clementines, fruit bowl, fruit bowl, nuts, nuts, peanuts, pear, pear, citrus fruits, still life, still life, still life, still life, still life"
   },
   "media/img/padac.webp": {
     "bytes": 185574,
@@ -16119,6 +16678,24 @@
     "source_url": "https://unsplash.com/photos/a-traffic-police-officer-stands-on-a-busy-city-street-SaoyHtqmQGM",
     "title": "A traffic police officer stands on a busy city street"
   },
+  "media/img/polowa.webp": {
+    "author": "japan_style",
+    "bytes": 41152,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "b74d8ca495405230",
+    "licence": "BY",
+    "original_size": "500x375",
+    "process_version": 1,
+    "size": "374x374",
+    "source": "openverse",
+    "source_url": "https://www.flickr.com/photos/41006746@N02/4018425508",
+    "title": "Japanese Seafood & Korean Bulgogi Pizza"
+  },
   "media/img/polski.webp": {
     "bytes": 9822,
     "check": {
@@ -16134,6 +16711,24 @@
     "prompt": "An open book resting on a Polish flag, the flag's white and red halves clearly visible under it. Plain surface. No readable text. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/pomagac.webp": {
+    "author": "Jelly Marketing",
+    "bytes": 114084,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "a97de2257d819bb8",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/adult-and-teenager-gardening-in-backyard-eaJORtMuE-M",
+    "title": "An adult and a teenager examining green plants in a backyard garden"
   },
   "media/img/pomidor.webp": {
     "bytes": 13124,
@@ -16496,6 +17091,24 @@
     "source_url": "https://unsplash.com/photos/two-women-sitting-at-a-table-with-drinks-uzxx6p4CHdQ",
     "title": "two women sitting at a table with drinks"
   },
+  "media/img/przyjezdzac.webp": {
+    "author": "iwin",
+    "bytes": 33468,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "ff8d8d85cedcf413",
+    "licence": "Unsplash License",
+    "original_size": "1600x2845",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/person-with-bags-waiting-on-a-train-platform-3rjGmAekMaM",
+    "title": "Person with bags waiting on a train platform"
+  },
   "media/img/przystanek.webp": {
     "author": "MAILAI",
     "bytes": 185102,
@@ -16644,6 +17257,19 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/raz.webp": {
+    "author": "jarmoluk",
+    "bytes": 103772,
+    "fingerprint": "2e398d98602009d8",
+    "licence": "Pixabay Content License",
+    "note": "centre square, with 1/tydzień lettered on at the teacher's request",
+    "original_size": "1280x851",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/man-swimmer-pool-swimming-pool-462874/",
+    "title": "man, swimmer, pool, swimming pool, water, nature, swim, sports, goggles, male, guy"
+  },
   "media/img/razem.webp": {
     "bytes": 73464,
     "check": {
@@ -16694,6 +17320,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/rekawiczki.webp": {
+    "author": "G",
+    "bytes": 113128,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "088087e4604e1e35",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-pair-of-gloves-sitting-on-top-of-a-wooden-floor-PCw9W3FoJUo",
+    "title": "A pair of gloves sitting on top of a wooden floor"
+  },
   "media/img/restauracja.webp": {
     "bytes": 162124,
     "check": {
@@ -16743,6 +17387,24 @@
     "prompt": "A pair of hands kneading dough on a kitchen table, mid-action. Daylight, no text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/rodzice.webp": {
+    "author": "Monica Saiz",
+    "bytes": 123166,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "826f2fbc7ed46dc7",
+    "licence": "Unsplash License",
+    "original_size": "1600x1200",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/white-concrete-building-near-green-trees-during-daytime-bWKU4zuJYzM",
+    "title": "white concrete building near green trees during daytime"
   },
   "media/img/rodzina.webp": {
     "bytes": 74164,
@@ -16873,6 +17535,24 @@
     "size": "800x800",
     "source": "made in session",
     "title": "16 plates of food emoji, one with meat; green and red glows"
+  },
+  "media/img/rzecz.webp": {
+    "author": "Anita Jankovic",
+    "bytes": 59632,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "c7c19e7cc55333b1",
+    "licence": "Unsplash License",
+    "original_size": "1600x1200",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/black-sunglasses-beside-white-earbuds-and-brown-leather-bag-EOu6RjWX730",
+    "title": "black sunglasses beside white earbuds and brown leather bag"
   },
   "media/img/rzeka.webp": {
     "bytes": 106368,
@@ -17860,6 +18540,24 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/tata.webp": {
+    "author": "Anirudh",
+    "bytes": 58766,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "e4de4cc79d3fbe31",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-man-sitting-on-a-stool-reading-a-newspaper-WHpQTRslzbI",
+    "title": "a man sitting on a stool reading a newspaper"
+  },
   "media/img/telefon.webp": {
     "bytes": 22244,
     "check": {
@@ -18297,6 +18995,24 @@
     "size": "800x800",
     "source": "supplied"
   },
+  "media/img/warzywa.webp": {
+    "author": "Mark Stosberg",
+    "bytes": 165776,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "6a08892ec5103992",
+    "licence": "Unsplash License",
+    "original_size": "1600x900",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-market-with-vegetables-m_2FAHuDup4",
+    "title": "a market with vegetables"
+  },
   "media/img/warzywo.webp": {
     "bytes": 61988,
     "check": {
@@ -18689,6 +19405,18 @@
     "source": "openverse",
     "source_url": "https://www.flickr.com/photos/29456680@N06/5125719973",
     "title": "Afghanistan Women's Soccer vs ISAF"
+  },
+  "media/img/wyjezdzac.webp": {
+    "author": "Nellie Adamyan",
+    "bytes": 72186,
+    "fingerprint": "a6ce4f1c180dcece",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-red-car-with-its-trunk-open-on-the-side-of-the-road-5GqcukT5Mzs",
+    "title": "A red car with its trunk open on the side of the road"
   },
   "media/img/wysoki.webp": {
     "bytes": 140692,
@@ -19214,5 +19942,23 @@
     "prompt": "A hand holding a glass under a running kitchen tap, the glass half full. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/zycie.webp": {
+    "author": "CaiHuuThanh",
+    "bytes": 49654,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "ddd5ffba119641b6",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x853",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/friendship-best-friends-women-happy-6126262/",
+    "title": "friendship, best friends, women, happy, camera, taking photo, laugh, youth, girls, together, friends, meadow, outdoors, friendship day, friendship, friendship, friendship, friendship, best friends, friends, friends, friends, friends, friends"
   }
 }
