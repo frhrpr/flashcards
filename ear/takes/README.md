@@ -17,6 +17,8 @@ sources sit outside the repo is a trap the first time a take needs re-cutting
 | `alan0.mov` | alan | the first 10 of the reading order | 2 | `--reps 2 --speaker alan` |
 | `alan1.mov` | alan | all 39 | 2 | `--reps 2 --noise=-30dB --speaker alan` |
 | `teacher0.wav` | the teacher | the 8 words of the four new pairs | 3 | `--reps 3 --speaker teacher --subset bicz,koszy,basia,miecz,kosi,bic,basza,miec` |
+| `mikolaj0.mp3` | Mikołaj | words 7–31 of the 2026-11-22 sheet | 5 | first cut the last 0.45 s off (a click when he stopped): `ffmpeg -i mikolaj0.mp3 -t 195.0 -c copy`, then `--reps 5 --pad 0.5 --gap 0.5 --speaker mikolaj --subset kasia,moc,kos,placze,miec,owcza,pas-acute,kasa,czar,bicz,kos-acute,miecz,basza,czy,owca,kosz,prosze,piec,basia,bic,mocz,kosi,pas,car,place` |
+| `mikolaj1.mp3` | Mikołaj | words 1–6 of the 2026-11-22 sheet, recorded after `mikolaj0` | 5 | `--reps 5 --pad 0.5 --gap 0.5 --speaker mikolaj --subset koszy,kasza,piecz,pasz,ci,prosie` |
 
 The `--subset` argument always comes from `ear/reading-order.txt`, which is
 the one fixed order every reader is given. `frank0` and `frank1` predate it
@@ -24,7 +26,7 @@ and were read in SETS order instead, which is why their entries above name a
 different order — if either is ever re-cut, use the order it was actually
 read in, not the current sheet.
 
-## teacher0.wav (2026-11-29) — held, not live
+## teacher0.wav (2026-11-29) — held until 2026-12-09, now live
 
 Recorded by the teacher while the volunteer take was still awaited, so that the
 four pairs added on 2026-11-22 had any audio at all. **The 23 clips are in
@@ -64,16 +66,25 @@ again afterwards:
 spikes at 180, 189 and 200 ms). 177–213 ms is silenced, with 2 ms fades, in
 the raw clip itself, so a re-cut of `frank0.wav` brings the click back too.
 
-## Waiting: the 2026-11-22 volunteer sheet
+## Mikołaj's take of the 2026-11-22 sheet (2026-12-09)
 
-Sent 2026-11-22 to a new volunteer: the 31 words of the hardest sets plus the
-four new pairs, each read 3 times, in this order (spaced so that look-alikes
-such as kosz/koszy and Kasia/Basia are at least five apart). It is not the
-full reading order, so split the take with exactly this:
+The sheet sent 2026-11-22 was the 31 words of the hardest sets plus the four new
+pairs, in this order (look-alikes such as kosz/koszy and Kasia/Basia at least
+five apart). It is not the full reading order:
 
-    --reps 3 --subset koszy,kasza,piecz,pasz,ci,prosie,kasia,moc,kos,placze,miec,owcza,pas-acute,kasa,czar,bicz,kos-acute,miecz,basza,czy,owca,kosz,prosze,piec,basia,bic,mocz,kosi,pas,car,place
+    koszy,kasza,piecz,pasz,ci,prosie,kasia,moc,kos,placze,miec,owcza,pas-acute,kasa,czar,bicz,kos-acute,miecz,basza,czy,owca,kosz,prosze,piec,basia,bic,mocz,kosi,pas,car,place
 
-Move this into the table above once the take is in.
+Mikołaj read each word **5 times**, not the 3 asked for, in two files:
+`mikolaj0` (15:14) starts at word 7, Kasia, and runs to the end, and `mikolaj1`
+(15:37) is words 1–6. The order was first guessed the other way round, and the
+teacher caught it by ear. The segment counts came out exact (125 and 30) either
+way, which is the trap the reading-order section below describes. The teacher
+listened to all 155 clips and kept every one. The fifth proszę take carries a
+small noise after the word, but it was heard and kept.
+
+`--gap 0.5` merges that noise into the take before it rather than counting it
+as a word. The ear/held clips from `teacher0.wav` moved into `ear/raw/` the same
+day, so the four new pairs went live with two speakers.
 
 ## The order frank2 and alan1 were read in
 

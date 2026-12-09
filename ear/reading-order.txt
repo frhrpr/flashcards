@@ -9,32 +9,27 @@ further down, and that is the whole exercise.
 
     python3 tools/ear_split.py yourfile.wav
 
-39 of these are already recorded, marked (done) below.
-To record only what is missing, read just the unmarked ones and run:
-
-    python3 tools/ear_split.py yourfile.wav --subset bicz,koszy,basia,miecz,kosi,bic,basza,miec
-
  1. pasz      pasz   (done)
  2. nos       nos   (done)
  3. wiesz     wiesz   (done)
  4. kasza     kasza   (done)
  5. sad       sad   (done)
- 6. bicz      bicz
+ 6. bicz      bicz   (done)
  7. płace     place   (done)
  8. ci        ci   (done)
- 9. koszy     koszy
+ 9. koszy     koszy   (done)
 10. koś       kos-acute   (done)
 11. nić       nic-acute   (done)
 12. syk       syk   (done)
 13. moc       moc   (done)
-14. Basia     basia
+14. Basia     basia   (done)
 15. owca      owca   (done)
 16. wieś      wies-acute   (done)
 17. kosz      kosz   (done)
 18. siad      siad   (done)
 19. nic       nic   (done)
 20. piecz     piecz   (done)
-21. miecz     miecz
+21. miecz     miecz   (done)
 22. pas       pas   (done)
 23. płacze    placze   (done)
 24. mocz      mocz   (done)
@@ -42,10 +37,10 @@ To record only what is missing, read just the unmarked ones and run:
 26. owcza     owcza   (done)
 27. czar      czar   (done)
 28. piec      piec   (done)
-29. kosi      kosi
+29. kosi      kosi   (done)
 30. sum       sum   (done)
 31. kos       kos   (done)
-32. bić       bic
+32. bić       bic   (done)
 33. prosię    prosie   (done)
 34. leczy     leczy   (done)
 35. szyk      szyk   (done)
@@ -56,9 +51,9 @@ To record only what is missing, read just the unmarked ones and run:
 40. noś       nos-acute   (done)
 41. proszę    prosze   (done)
 42. szok      szok   (done)
-43. basza     basza
+43. basza     basza   (done)
 44. Kasia     kasia   (done)
-45. mieć      miec
+45. mieć      miec   (done)
 46. car       car   (done)
 47. leci      leci   (done)
 

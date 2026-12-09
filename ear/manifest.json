@@ -1,5 +1,141 @@
 {
  "words": {
+  "basia": [
+   {
+    "f": "ear/audio/basia/mikolaj__20261209-161135-091.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/basia/mikolaj__20261209-161135-092.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/basia/mikolaj__20261209-161135-093.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/basia/mikolaj__20261209-161135-094.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/basia/mikolaj__20261209-161135-095.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/basia/teacher__20261129-145413-007.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/basia/teacher__20261129-145413-008.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/basia/teacher__20261129-145413-009.mp3",
+    "spk": "teacher"
+   }
+  ],
+  "basza": [
+   {
+    "f": "ear/audio/basza/mikolaj__20261209-161135-061.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/basza/mikolaj__20261209-161135-062.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/basza/mikolaj__20261209-161135-063.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/basza/mikolaj__20261209-161135-064.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/basza/mikolaj__20261209-161135-065.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/basza/teacher__20261129-145413-019.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/basza/teacher__20261129-145413-020.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/basza/teacher__20261129-145413-021.mp3",
+    "spk": "teacher"
+   }
+  ],
+  "bic": [
+   {
+    "f": "ear/audio/bic/mikolaj__20261209-161135-096.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/bic/mikolaj__20261209-161135-097.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/bic/mikolaj__20261209-161135-098.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/bic/mikolaj__20261209-161135-099.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/bic/mikolaj__20261209-161135-100.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/bic/teacher__20261129-145413-016.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/bic/teacher__20261129-145413-017.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/bic/teacher__20261129-145413-018.mp3",
+    "spk": "teacher"
+   }
+  ],
+  "bicz": [
+   {
+    "f": "ear/audio/bicz/mikolaj__20261209-161135-046.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/bicz/mikolaj__20261209-161135-047.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/bicz/mikolaj__20261209-161135-048.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/bicz/mikolaj__20261209-161135-049.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/bicz/mikolaj__20261209-161135-050.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/bicz/teacher__20261129-145413-001.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/bicz/teacher__20261129-145413-002.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/bicz/teacher__20261129-145413-003.mp3",
+    "spk": "teacher"
+   }
+  ],
   "car": [
    {
     "f": "ear/audio/car/alan__20260821-173852-001.mp3",
@@ -32,6 +168,26 @@
    {
     "f": "ear/audio/car/frank2__20260821-140445-003.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/car/mikolaj__20261209-161135-116.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/car/mikolaj__20261209-161135-117.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/car/mikolaj__20261209-161135-118.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/car/mikolaj__20261209-161135-119.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/car/mikolaj__20261209-161135-120.mp3",
+    "spk": "mikolaj"
    }
   ],
   "ci": [
@@ -64,6 +220,26 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/ci/mikolaj__20261209-161143-021.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/ci/mikolaj__20261209-161143-022.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/ci/mikolaj__20261209-161143-023.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/ci/mikolaj__20261209-161143-024.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/ci/mikolaj__20261209-161143-025.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/ci/river__tts-ctx.mp3",
     "spk": "river"
    },
@@ -92,6 +268,26 @@
    {
     "f": "ear/audio/czar/frank2__20260821-140445-090.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/czar/mikolaj__20261209-161135-041.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/czar/mikolaj__20261209-161135-042.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/czar/mikolaj__20261209-161135-043.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/czar/mikolaj__20261209-161135-044.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/czar/mikolaj__20261209-161135-045.mp3",
+    "spk": "mikolaj"
    }
   ],
   "czy": [
@@ -122,6 +318,26 @@
    {
     "f": "ear/audio/czy/frank2__20260821-140445-099.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/czy/mikolaj__20261209-161135-066.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/czy/mikolaj__20261209-161135-067.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/czy/mikolaj__20261209-161135-068.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/czy/mikolaj__20261209-161135-069.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/czy/mikolaj__20261209-161135-070.mp3",
+    "spk": "mikolaj"
    },
    {
     "f": "ear/audio/czy/river__tts-bare.mp3",
@@ -166,6 +382,26 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/kasa/mikolaj__20261209-161135-036.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasa/mikolaj__20261209-161135-037.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasa/mikolaj__20261209-161135-038.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasa/mikolaj__20261209-161135-039.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasa/mikolaj__20261209-161135-040.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/kasa/river__tts-bare.mp3",
     "spk": "river"
    },
@@ -206,6 +442,26 @@
    {
     "f": "ear/audio/kasia/frank2__20260821-140445-039.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/kasia/mikolaj__20261209-161135-001.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasia/mikolaj__20261209-161135-002.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasia/mikolaj__20261209-161135-003.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasia/mikolaj__20261209-161135-004.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasia/mikolaj__20261209-161135-005.mp3",
+    "spk": "mikolaj"
    },
    {
     "f": "ear/audio/kasia/river__tts-bare.mp3",
@@ -258,6 +514,26 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/kasza/mikolaj__20261209-161143-006.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasza/mikolaj__20261209-161143-007.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasza/mikolaj__20261209-161143-008.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasza/mikolaj__20261209-161143-009.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kasza/mikolaj__20261209-161143-010.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/kasza/river__tts-bare.mp3",
     "spk": "river"
    },
@@ -300,6 +576,26 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/kos/mikolaj__20261209-161135-011.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kos/mikolaj__20261209-161135-012.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kos/mikolaj__20261209-161135-013.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kos/mikolaj__20261209-161135-014.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kos/mikolaj__20261209-161135-015.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/kos/river__tts-ctx.mp3",
     "spk": "river"
    },
@@ -330,12 +626,66 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/kos-acute/mikolaj__20261209-161135-051.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kos-acute/mikolaj__20261209-161135-052.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kos-acute/mikolaj__20261209-161135-053.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kos-acute/mikolaj__20261209-161135-054.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kos-acute/mikolaj__20261209-161135-055.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/kos-acute/river__tts-bare.mp3",
     "spk": "river"
    },
    {
     "f": "ear/audio/kos-acute/river__tts-ctx.mp3",
     "spk": "river"
+   }
+  ],
+  "kosi": [
+   {
+    "f": "ear/audio/kosi/mikolaj__20261209-161135-106.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kosi/mikolaj__20261209-161135-107.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kosi/mikolaj__20261209-161135-108.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kosi/mikolaj__20261209-161135-109.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kosi/mikolaj__20261209-161135-110.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kosi/teacher__20261129-145413-013.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/kosi/teacher__20261129-145413-014.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/kosi/teacher__20261129-145413-015.mp3",
+    "spk": "teacher"
    }
   ],
   "kosz": [
@@ -372,12 +722,66 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/kosz/mikolaj__20261209-161135-076.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kosz/mikolaj__20261209-161135-077.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kosz/mikolaj__20261209-161135-078.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kosz/mikolaj__20261209-161135-079.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/kosz/mikolaj__20261209-161135-080.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/kosz/river__tts-ctx.mp3",
     "spk": "river"
    },
    {
     "f": "ear/audio/kosz/sarah__tts.mp3",
     "spk": "sarah"
+   }
+  ],
+  "koszy": [
+   {
+    "f": "ear/audio/koszy/mikolaj__20261209-161143-001.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/koszy/mikolaj__20261209-161143-002.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/koszy/mikolaj__20261209-161143-003.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/koszy/mikolaj__20261209-161143-004.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/koszy/mikolaj__20261209-161143-005.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/koszy/teacher__20261129-145413-004.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/koszy/teacher__20261129-145413-005.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/koszy/teacher__20261129-145413-006.mp3",
+    "spk": "teacher"
    }
   ],
   "leci": [
@@ -432,6 +836,70 @@
     "spk": "frank2"
    }
   ],
+  "miec": [
+   {
+    "f": "ear/audio/miec/mikolaj__20261209-161135-021.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/miec/mikolaj__20261209-161135-022.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/miec/mikolaj__20261209-161135-023.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/miec/mikolaj__20261209-161135-024.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/miec/mikolaj__20261209-161135-025.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/miec/teacher__20261129-145413-023.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/miec/teacher__20261129-145413-024.mp3",
+    "spk": "teacher"
+   }
+  ],
+  "miecz": [
+   {
+    "f": "ear/audio/miecz/mikolaj__20261209-161135-056.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/miecz/mikolaj__20261209-161135-057.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/miecz/mikolaj__20261209-161135-058.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/miecz/mikolaj__20261209-161135-059.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/miecz/mikolaj__20261209-161135-060.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/miecz/teacher__20261129-145413-010.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/miecz/teacher__20261129-145413-011.mp3",
+    "spk": "teacher"
+   },
+   {
+    "f": "ear/audio/miecz/teacher__20261129-145413-012.mp3",
+    "spk": "teacher"
+   }
+  ],
   "moc": [
    {
     "f": "ear/audio/moc/alan__20260824-235944-045.mp3",
@@ -460,6 +928,26 @@
    {
     "f": "ear/audio/moc/frank2__20260821-140445-069.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/moc/mikolaj__20261209-161135-006.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/moc/mikolaj__20261209-161135-007.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/moc/mikolaj__20261209-161135-008.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/moc/mikolaj__20261209-161135-009.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/moc/mikolaj__20261209-161135-010.mp3",
+    "spk": "mikolaj"
    },
    {
     "f": "ear/audio/moc/river__tts-bare.mp3",
@@ -510,6 +998,26 @@
    {
     "f": "ear/audio/mocz/frank2__20260821-140445-024.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/mocz/mikolaj__20261209-161135-101.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/mocz/mikolaj__20261209-161135-102.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/mocz/mikolaj__20261209-161135-103.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/mocz/mikolaj__20261209-161135-104.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/mocz/mikolaj__20261209-161135-105.mp3",
+    "spk": "mikolaj"
    },
    {
     "f": "ear/audio/mocz/river__tts-bare.mp3",
@@ -666,6 +1174,26 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/owca/mikolaj__20261209-161135-071.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/owca/mikolaj__20261209-161135-072.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/owca/mikolaj__20261209-161135-073.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/owca/mikolaj__20261209-161135-074.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/owca/mikolaj__20261209-161135-075.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/owca/river__tts-bare.mp3",
     "spk": "river"
    },
@@ -706,6 +1234,26 @@
    {
     "f": "ear/audio/owcza/frank2__20260821-140445-048.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/owcza/mikolaj__20261209-161135-026.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/owcza/mikolaj__20261209-161135-027.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/owcza/mikolaj__20261209-161135-028.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/owcza/mikolaj__20261209-161135-029.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/owcza/mikolaj__20261209-161135-030.mp3",
+    "spk": "mikolaj"
    },
    {
     "f": "ear/audio/owcza/river__tts-bare.mp3",
@@ -750,6 +1298,26 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/pas/mikolaj__20261209-161135-111.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pas/mikolaj__20261209-161135-112.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pas/mikolaj__20261209-161135-113.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pas/mikolaj__20261209-161135-114.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pas/mikolaj__20261209-161135-115.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/pas/river__tts-bare.mp3",
     "spk": "river"
    },
@@ -792,6 +1360,26 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/pas-acute/mikolaj__20261209-161135-031.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pas-acute/mikolaj__20261209-161135-032.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pas-acute/mikolaj__20261209-161135-033.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pas-acute/mikolaj__20261209-161135-034.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pas-acute/mikolaj__20261209-161135-035.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/pas-acute/river__tts-bare.mp3",
     "spk": "river"
    },
@@ -828,6 +1416,26 @@
    {
     "f": "ear/audio/pasz/frank2__20260821-140445-066.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/pasz/mikolaj__20261209-161143-016.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pasz/mikolaj__20261209-161143-017.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pasz/mikolaj__20261209-161143-018.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pasz/mikolaj__20261209-161143-019.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/pasz/mikolaj__20261209-161143-020.mp3",
+    "spk": "mikolaj"
    },
    {
     "f": "ear/audio/pasz/river__tts-bare.mp3",
@@ -872,6 +1480,26 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/piec/mikolaj__20261209-161135-086.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/piec/mikolaj__20261209-161135-087.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/piec/mikolaj__20261209-161135-088.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/piec/mikolaj__20261209-161135-089.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/piec/mikolaj__20261209-161135-090.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/piec/river__tts-bare.mp3",
     "spk": "river"
    },
@@ -912,6 +1540,26 @@
    {
     "f": "ear/audio/piecz/frank2__20260821-140445-060.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/piecz/mikolaj__20261209-161143-011.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/piecz/mikolaj__20261209-161143-012.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/piecz/mikolaj__20261209-161143-013.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/piecz/mikolaj__20261209-161143-014.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/piecz/mikolaj__20261209-161143-015.mp3",
+    "spk": "mikolaj"
    },
    {
     "f": "ear/audio/piecz/river__tts-bare.mp3",
@@ -956,6 +1604,26 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/place/mikolaj__20261209-161135-121.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/place/mikolaj__20261209-161135-122.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/place/mikolaj__20261209-161135-123.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/place/mikolaj__20261209-161135-124.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/place/mikolaj__20261209-161135-125.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/place/river__tts-bare.mp3",
     "spk": "river"
    },
@@ -996,6 +1664,26 @@
    {
     "f": "ear/audio/placze/frank2__20260821-140445-042.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/placze/mikolaj__20261209-161135-016.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/placze/mikolaj__20261209-161135-017.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/placze/mikolaj__20261209-161135-018.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/placze/mikolaj__20261209-161135-019.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/placze/mikolaj__20261209-161135-020.mp3",
+    "spk": "mikolaj"
    },
    {
     "f": "ear/audio/placze/river__tts-bare.mp3",
@@ -1040,6 +1728,26 @@
     "spk": "frank2"
    },
    {
+    "f": "ear/audio/prosie/mikolaj__20261209-161143-026.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/prosie/mikolaj__20261209-161143-027.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/prosie/mikolaj__20261209-161143-028.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/prosie/mikolaj__20261209-161143-029.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/prosie/mikolaj__20261209-161143-030.mp3",
+    "spk": "mikolaj"
+   },
+   {
     "f": "ear/audio/prosie/river__tts-bare.mp3",
     "spk": "river"
    },
@@ -1080,6 +1788,26 @@
    {
     "f": "ear/audio/prosze/frank2__20260821-140445-063.mp3",
     "spk": "frank2"
+   },
+   {
+    "f": "ear/audio/prosze/mikolaj__20261209-161135-081.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/prosze/mikolaj__20261209-161135-082.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/prosze/mikolaj__20261209-161135-083.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/prosze/mikolaj__20261209-161135-084.mp3",
+    "spk": "mikolaj"
+   },
+   {
+    "f": "ear/audio/prosze/mikolaj__20261209-161135-085.mp3",
+    "spk": "mikolaj"
    },
    {
     "f": "ear/audio/prosze/river__tts-bare.mp3",
