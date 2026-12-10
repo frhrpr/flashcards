@@ -448,6 +448,9 @@ try {
   check((m.episodeWordsHtml(big, () => "new", true).match(/<li>/g) || []).length === Object.keys(big.words).length,
         "and all of them once expanded");
   check(m.episodeWordsHtml(big, () => null) === "", "a learner who knows every word gets no box");
+  const cardedInBox = Object.values(big.words).filter(w => w.note).length;
+  check((m.episodeWordsHtml(big, () => "new", true).match(/ew-play/g) || []).length === cardedInBox,
+        "every carded word in the box has its own play button");
   const mixed = m.episodeWordsHtml(big, w => w === Object.values(big.words)[0] ? "learning" : w === Object.values(big.words)[1] ? "new" : null);
   check(mixed.indexOf("still learning") > mixed.indexOf(">new<"), "new words come before shaky ones");
   check(m.wordStatus({ gloss: "x" }) === "new" && m.wordStatus({ gloss: "x", note: "no_such_note" }) === "new",

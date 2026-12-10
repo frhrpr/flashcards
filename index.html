@@ -160,6 +160,7 @@ button{font-family:inherit;cursor:pointer;border-radius:4px}
 .ew-list{list-style:none;margin:0;padding:0}
 .ew-list li{padding:.28rem 0;display:flex;gap:.5rem;align-items:baseline;flex-wrap:wrap}
 .ew-list .rw{font-size:1.05rem}
+.ew-list .play.ew-play{align-self:center;flex:none}
 .ew-g{color:var(--dim);font-size:.9rem}
 .ew-tag{margin-left:auto;font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;color:var(--dim)}
 .ew-more{background:none;border:0;padding:.3rem 0 0;color:var(--dim);text-decoration:underline;
@@ -2192,8 +2193,12 @@ function episodeWordsHtml(ep, statusOf = wordStatus, all = false){
   ws.sort((a, b) => (a[2] === "new" ? 0 : 1) - (b[2] === "new" ? 0 : 1));
   const shown = all ? ws : ws.slice(0, EW_SHOWN);
   return `<div class="ew" id="ew"><p class="ew-h">Words you may not know</p><ul class="ew-list">` +
+    /* A play button beside every word that has a recording, so hearing it
+       is one tap rather than two (open the sheet, then play). The teacher's
+       request, the day after the box went live. */
     shown.map(([h, w, s]) =>
-      `<li><span class="rw" data-h="${esc(h)}">${esc(h)}</span>` +
+      `<li>${w.note && NOTES[w.note] ? playBtn(NOTES[w.note].audio, `play ${h}`, "ew-play") : ""}` +
+      `<span class="rw" data-h="${esc(h)}">${esc(h)}</span>` +
       `<span class="ew-g">${esc(w.gloss)}</span>` +
       `<span class="ew-tag">${s === "new" ? "new" : "still learning"}</span></li>`).join("") +
     `</ul>${shown.length < ws.length
@@ -2230,6 +2235,7 @@ function renderEpisode(id){
       wireAudio();
       pop.querySelector(".rw-x").addEventListener("click", close);
     }));
+    wireAudio();
     const more = $("#ew-more");
     if (more) more.addEventListener("click", () => {
       $("#ew-box").innerHTML = episodeWordsHtml(ep, wordStatus, true);

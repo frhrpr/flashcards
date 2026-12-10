@@ -235,6 +235,23 @@ def episode_words(story):
     return out
 
 
+FOLD = str.maketrans("ąćęłńóśźżĄĆĘŁŃÓŚŹŻ", "acelnoszzACELNOSZZ")
+
+
+def title_of(slug, body):
+    """The episode's title, with its Polish letters back.
+
+    The slug is ASCII by necessity, so "10-snieg" read straight off it came out
+    as "Snieg" on the page, which the teacher caught (2026-12-10). Each slug
+    word is matched to a word of the story that folds to the same letters,
+    and spelled as the story spells it. A slug word the story never uses
+    (none so far) is kept as it is.
+    """
+    words = {w.lower().translate(FOLD): w.lower() for w in re.findall(r"[^\W\d_]+", body)}
+    parts = [words.get(p, p) for p in re.sub(r"^\d+-", "", slug).split("-")]
+    return " ".join(parts).capitalize()
+
+
 def write_index():
     """listen/episodes.json from every story whose mp3 is in listen/. Newest first."""
     eps = []
@@ -245,8 +262,8 @@ def write_index():
             continue
         dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                               "-of", "csv=p=0", mp3], capture_output=True, text=True).stdout.strip()
-        title = re.sub(r"^\d+-", "", slug).replace("-", " ").capitalize()
         body = story.read_text(encoding="utf-8").split("--- lemmas ---")[0]
+        title = title_of(slug, body)
         text = [p.strip() for p in body.split("--- pytania ---")[0].strip().split("\n\n")]
         eps.append({"id": slug, "title": title, "date": story.name[:10],
                     "audio": f"listen/{slug}.mp3", "seconds": round(float(dur)),
