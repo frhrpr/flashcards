@@ -1,0 +1,114 @@
+W niedzielę Marek i Ania jadą pociągiem do babci. Babcia Ani mieszka daleko, w małym mieście nad morzem. Kot nie jedzie, bo nie lubi pociągów. Zostaje w domu, a sąsiad daje mu jeść.
+
+Rano Marek i Ania czekają na peronie numer dwa. Pociągu nie ma, a ludzie na peronie są źli. Nagle pan na peronie mówi, że dzisiaj pociąg jest na peronie numer pięć. Marek i Ania szybko idą na peron numer pięć.
+
+W pociągu Ania czyta książkę, a Marek śpi. Babcia czeka na nich na peronie. W domu babci jest gorąca zupa, a potem pierogi z serem. Babcia pyta Marka, czy pierogi są smaczne. Marek mówi, że tak, i je bardzo dużo.
+
+Wieczorem Marek i Ania wracają pociągiem do domu. Marek znowu śpi, a Ania czyta. W domu kot śpi na łóżku.
+
+--- pytania ---
+
+Gdzie mieszka babcia? | *nad morzem | w dużym mieście | blisko Ani
+Kto daje kotu jeść? | *sąsiad | babcia | Ania
+Dlaczego ludzie na peronie są źli? | *bo czekają, a pociągu nie ma | bo Marek śpi | bo jest niedziela
+[order] Który peron jest dobry? | numer dwa | *numer pięć
+Co robi Marek w pociągu? | *śpi | czyta | je pierogi
+Co jedzą u babci? | *zupę, a potem pierogi | tylko pierogi | tylko zupę
+[order] Marek lubi pierogi babci. | *prawda | nieprawda | nie wiemy
+
+--- lemmas ---
+# one 'token = headword' per line; '-' means not vocabulary
+W = w
+niedzielę = niedziela
+Marek = -
+i = i
+Ania = -
+jadą = jechać
+pociągiem = pociąg
+do = do
+babci = babcia
+Babcia = babcia
+Ani = -
+mieszka = mieszkać
+daleko = daleko
+małym = mały
+mieście = miasto
+nad = nad
+morzem = morze
+Kot = kot
+nie = nie
+jedzie = jechać
+bo = bo
+lubi = lubić
+pociągów = pociąg
+Zostaje = zostać
+domu = dom
+a = a
+sąsiad = sąsiad
+daje = dawać
+mu = on
+jeść = jeść
+Rano = rano
+czekają = czekać
+na = na
+peronie = peron
+numer = numer
+dwa = dwa
+Pociągu = pociąg
+ma = mieć
+ludzie = ludzie
+są = być
+źli = zły
+Nagle = nagle
+pan = pan
+mówi = mówić
+że = że
+dzisiaj = dzisiaj
+pociąg = pociąg
+jest = być
+pięć = pięć
+szybko = szybko
+idą = iść
+peron = peron
+czyta = czytać
+książkę = książka
+śpi = spać
+czeka = czekać
+nich = oni
+gorąca = gorący
+zupa = zupa
+potem = potem
+pierogi = pierogi
+z = z
+serem = ser
+pyta = pytać
+Marka = -
+czy = czy
+smaczne = smaczny
+tak = tak
+je = jeść
+bardzo = bardzo
+dużo = dużo
+Wieczorem = wieczór
+wracają = wracać
+znowu = znowu
+łóżku = łóżko
+pytania = pytanie
+Gdzie = gdzie
+dużym = duży
+blisko = blisko
+Kto = kto
+kotu = kot
+Dlaczego = dlaczego
+niedziela = niedziela
+Który = który
+dobry = dobry
+Co = co
+robi = robić
+jedzą = jeść
+u = u
+zupę = zupa
+tylko = tylko
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć

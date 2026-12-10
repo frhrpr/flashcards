@@ -2,6 +2,298 @@
   "schema": 1,
   "episodes": [
     {
+      "id": "11-klucz",
+      "title": "Klucz",
+      "date": "2026-12-10",
+      "audio": "listen/11-klucz.mp3",
+      "seconds": 56,
+      "text": [
+        "Wieczorem Marek wraca z pracy, ale nie ma klucza. Klucz jest w domu, na stole w kuchni. Ania jest u siostry i wraca późno. Marek dzwoni do Ani, ale ona nie odpowiada.",
+        "Kot siedzi w oknie i patrzy na Marka. Marek siedzi na ławce na ulicy i czeka. Jest zimno i pada śnieg.",
+        "Nagle przychodzi sąsiad. Pyta, dlaczego Marek siedzi na ulicy. Marek mówi, że nie ma klucza. Sąsiad mówi: „Chodź do mnie na herbatę!” U sąsiada Marek pije gorącą herbatę i razem oglądają mecz w telewizorze.",
+        "Późno wieczorem Ania dzwoni do Marka. Ona już jest w domu, więc Marek wraca. W kuchni czeka kot, bardzo głodny."
+      ],
+      "questions": [
+        {
+          "q": "Gdzie jest klucz?",
+          "options": [
+            "u sąsiada",
+            "w kuchni",
+            "u Ani"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Gdzie jest Ania wieczorem?",
+          "options": [
+            "u sąsiada",
+            "w pracy",
+            "u siostry"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Ania odpowiada, kiedy Marek dzwoni.",
+          "options": [
+            "prawda",
+            "nieprawda",
+            "nie wiemy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Gdzie Marek czeka najpierw?",
+          "options": [
+            "u sąsiada",
+            "u siostry",
+            "na ulicy"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Co robią Marek i sąsiad?",
+          "options": [
+            "czytają gazetę",
+            "grają w piłkę",
+            "piją herbatę i oglądają mecz"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Dlaczego kot czeka w kuchni?",
+          "options": [
+            "bo jest zły",
+            "bo chce jeść",
+            "bo pada śnieg"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "10-snieg",
+      "title": "Snieg",
+      "date": "2026-12-10",
+      "audio": "listen/10-snieg.mp3",
+      "seconds": 53,
+      "text": [
+        "Rano Ania patrzy na ulicę i widzi śnieg. Ulica, drzewa i samochody są białe. Marek i Ania chcą iść na spacer do parku. Ania bierze czapkę i szalik. Marek nie bierze czapki, bo myśli, że nie jest bardzo zimno. Kot patrzy na śnieg, ale nie chce wychodzić.",
+        "W parku jest dużo dzieci. Dzieci skaczą w śniegu i krzyczą. Duży pies też skacze w śniegu. Potem Marek mówi, że ma zimne uszy. Ania się śmieje i daje mu szalik.",
+        "Potem idą do małego sklepu i kupują gorącą czekoladę. W domu Marek pije czekoladę, a Ania herbatę. Kot śpi na krześle. Marek mówi: „Jutro biorę czapkę!”"
+      ],
+      "questions": [
+        {
+          "q": "Co Ania widzi rano?",
+          "options": [
+            "że jest słońce",
+            "że wszystko jest białe",
+            "że pada deszcz"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Dlaczego Marek nie bierze czapki?",
+          "options": [
+            "bo nie lubi czapek",
+            "bo ma szalik",
+            "bo myśli, że jest ciepło"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Kto nie chce wychodzić?",
+          "options": [
+            "pies",
+            "kot",
+            "Marek"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co robią dzieci w parku?",
+          "options": [
+            "śpią",
+            "skaczą i krzyczą",
+            "jedzą czekoladę"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Dlaczego Ania daje Markowi szalik?",
+          "options": [
+            "bo się śmieje",
+            "bo pies skacze",
+            "bo Markowi jest zimno"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Co pije Ania w domu?",
+          "options": [
+            "wodę",
+            "czekoladę",
+            "herbatę"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Jutro Marek bierze czapkę.",
+          "options": [
+            "prawda",
+            "nieprawda",
+            "nie wiemy"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "09-babcia",
+      "title": "Babcia",
+      "date": "2026-12-10",
+      "audio": "listen/09-babcia.mp3",
+      "seconds": 66,
+      "text": [
+        "W niedzielę Marek i Ania jadą pociągiem do babci. Babcia Ani mieszka daleko, w małym mieście nad morzem. Kot nie jedzie, bo nie lubi pociągów. Zostaje w domu, a sąsiad daje mu jeść.",
+        "Rano Marek i Ania czekają na peronie numer dwa. Pociągu nie ma, a ludzie na peronie są źli. Nagle pan na peronie mówi, że dzisiaj pociąg jest na peronie numer pięć. Marek i Ania szybko idą na peron numer pięć.",
+        "W pociągu Ania czyta książkę, a Marek śpi. Babcia czeka na nich na peronie. W domu babci jest gorąca zupa, a potem pierogi z serem. Babcia pyta Marka, czy pierogi są smaczne. Marek mówi, że tak, i je bardzo dużo.",
+        "Wieczorem Marek i Ania wracają pociągiem do domu. Marek znowu śpi, a Ania czyta. W domu kot śpi na łóżku."
+      ],
+      "questions": [
+        {
+          "q": "Gdzie mieszka babcia?",
+          "options": [
+            "blisko Ani",
+            "w dużym mieście",
+            "nad morzem"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Kto daje kotu jeść?",
+          "options": [
+            "babcia",
+            "Ania",
+            "sąsiad"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Dlaczego ludzie na peronie są źli?",
+          "options": [
+            "bo jest niedziela",
+            "bo Marek śpi",
+            "bo czekają, a pociągu nie ma"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Który peron jest dobry?",
+          "options": [
+            "numer dwa",
+            "numer pięć"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co robi Marek w pociągu?",
+          "options": [
+            "czyta",
+            "śpi",
+            "je pierogi"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co jedzą u babci?",
+          "options": [
+            "tylko pierogi",
+            "zupę, a potem pierogi",
+            "tylko zupę"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Marek lubi pierogi babci.",
+          "options": [
+            "prawda",
+            "nieprawda",
+            "nie wiemy"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "08-restauracja",
+      "title": "Restauracja",
+      "date": "2026-12-10",
+      "audio": "listen/08-restauracja.mp3",
+      "seconds": 61,
+      "text": [
+        "W piątek wieczorem Ania jest zmęczona i nie chce gotować. Marek też nie chce gotować, więc idą razem do restauracji. Restauracja jest blisko domu.",
+        "W restauracji jest dużo ludzi, więc Marek i Ania czekają pięć minut. Potem siadają, a kelner pyta, co chcą jeść. Ania zamawia zupę i naleśniki, a Marek pizzę i herbatę.",
+        "Zupa jest gorąca i bardzo smaczna, ale pizza jest zimna. Marek mówi: „Przepraszam, ta pizza jest zimna.” Kelner bierze pizzę i zaraz wraca. Teraz pizza jest gorąca i Marek jest zadowolony.",
+        "Potem Ania zamawia lody, a Marek ciasto. Kiedy płacą rachunek, nagle pada deszcz. Marek nie ma parasola, ale Ania ma. Wracają do domu razem, pod jednym parasolem."
+      ],
+      "questions": [
+        {
+          "q": "Dlaczego Marek i Ania idą do restauracji?",
+          "options": [
+            "bo pada deszcz",
+            "bo nie chcą dzisiaj gotować",
+            "bo chcą jeść lody"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co Ania zamawia najpierw?",
+          "options": [
+            "lody",
+            "zupę i naleśniki",
+            "pizzę i herbatę"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Dlaczego Marek mówi „przepraszam”?",
+          "options": [
+            "bo nie ma parasola",
+            "bo pizza nie jest gorąca",
+            "bo czekają pięć minut"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co robi kelner z zimną pizzą?",
+          "options": [
+            "bierze ją i zaraz wraca",
+            "zostawia ją na stole",
+            "daje ją Ani"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co Marek zamawia potem?",
+          "options": [
+            "ciasto",
+            "zupę",
+            "lody"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Marek ma parasol.",
+          "options": [
+            "prawda",
+            "nieprawda",
+            "nie wiemy"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
       "id": "07-jezioro",
       "title": "Jezioro",
       "date": "2026-11-30",

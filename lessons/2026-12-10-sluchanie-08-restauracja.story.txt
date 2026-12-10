@@ -1,0 +1,105 @@
+W piątek wieczorem Ania jest zmęczona i nie chce gotować. Marek też nie chce gotować, więc idą razem do restauracji. Restauracja jest blisko domu.
+
+W restauracji jest dużo ludzi, więc Marek i Ania czekają pięć minut. Potem siadają, a kelner pyta, co chcą jeść. Ania zamawia zupę i naleśniki, a Marek pizzę i herbatę.
+
+Zupa jest gorąca i bardzo smaczna, ale pizza jest zimna. Marek mówi: „Przepraszam, ta pizza jest zimna.” Kelner bierze pizzę i zaraz wraca. Teraz pizza jest gorąca i Marek jest zadowolony.
+
+Potem Ania zamawia lody, a Marek ciasto. Kiedy płacą rachunek, nagle pada deszcz. Marek nie ma parasola, ale Ania ma. Wracają do domu razem, pod jednym parasolem.
+
+--- pytania ---
+
+Dlaczego Marek i Ania idą do restauracji? | *bo nie chcą dzisiaj gotować | bo pada deszcz | bo chcą jeść lody
+Co Ania zamawia najpierw? | *zupę i naleśniki | pizzę i herbatę | lody
+Dlaczego Marek mówi „przepraszam”? | *bo pizza nie jest gorąca | bo czekają pięć minut | bo nie ma parasola
+Co robi kelner z zimną pizzą? | *bierze ją i zaraz wraca | zostawia ją na stole | daje ją Ani
+Co Marek zamawia potem? | *ciasto | lody | zupę
+[order] Marek ma parasol. | prawda | *nieprawda | nie wiemy
+
+--- lemmas ---
+# one 'token = headword' per line; '-' means not vocabulary
+W = w
+piątek = piątek
+wieczorem = wieczór
+Ania = -
+nie = nie
+chce = chcieć
+gotować = gotować
+bo = bo
+dzisiaj = dzisiaj
+dużo = dużo
+Marek = -
+też = też
+więc = więc
+idą = iść
+razem = razem
+do = do
+restauracji = restauracja
+Restauracja = restauracja
+jest = być
+blisko = blisko
+domu = dom
+ludzi = ludzie
+i = i
+czekają = czekać
+pięć = pięć
+minut = minuta
+Potem = potem
+siadają = siadać
+a = a
+kelner = kelner
+pyta = pytać
+co = co
+zamawia = zamawiać
+zupę = zupa
+z = z
+herbatę = herbata
+Zupa = zupa
+gorąca = gorący
+bardzo = bardzo
+smaczna = smaczny
+ale = ale
+mówi = mówić
+Przepraszam = przepraszam
+bierze = brać
+zaraz = zaraz
+wraca = wracać
+Teraz = teraz
+lody = lody
+ciasto = ciasto
+Kiedy = kiedy
+płacą = płacić
+rachunek = rachunek
+nagle = nagle
+pada = padać
+deszcz = deszcz
+ma = mieć
+parasola = parasol
+Wracają = wracać
+pod = pod
+jednym = jeden
+parasolem = parasol
+jeść = jeść
+pytania = pytanie
+Dlaczego = dlaczego
+chcą = chcieć
+najpierw = najpierw
+robi = robić
+zostawia = zostawiać
+na = na
+stole = stół
+daje = dawać
+parasol = parasol
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+zmęczona = zmęczony
+naleśniki = naleśniki
+zadowolony = zadowolony
+Ani = -
+pizzę = pizza
+pizza = pizza
+pizzą = pizza
+ta = ten
+zimna = zimny
+zimną = zimny
+ją = ona

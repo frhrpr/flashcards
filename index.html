@@ -2102,6 +2102,14 @@ try {
 
 const epState = id => listenStates[id] || {};
 const epNew = ep => !epState(ep.id).done;
+/* An episode unfinished for more than a week lights the Listening tile up.
+   Judged by the episode's own date, not by when he last listened: the
+   teacher's rule (2026-12-10). With one episode a week, a student who keeps
+   up never sees it; one who stopped sees it on the eighth day. Evert had
+   left 5, 6 and 7 unopened for weeks behind an ordinary-looking tile. */
+const EP_OVERDUE_DAYS = 7;
+const epOverdue = ep => epNew(ep) && !!ep.date &&
+  (midnight(Date.now()) - midnight(new Date(ep.date + "T00:00").getTime())) / MS_DAY > EP_OVERDUE_DAYS;
 const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
 // The app's own labels are English, like the rest of it; only the stories
@@ -2503,6 +2511,9 @@ function renderLanding(){
       ${e ? tile("go-ear", "Ear training", `${e} trials · about ${earMins(e)}`, !!v)
           : idle("Ear training", earIdleLabel())}
       ${!EPISODES.length ? ""
+        : EPISODES.some(epOverdue)
+          ? `<button class="mode urge" id="go-listen"><span class="mode-n">Listening</span>` +
+            `<span class="mode-sub">${esc(newStories(EPISODES.filter(epNew).length))} waiting for you!</span></button>`
         : EPISODES.some(epNew) ? tile("go-listen", "Listening", newStories(EPISODES.filter(epNew).length), false)
         : reopen("go-listen", "Listening", doneStories(EPISODES.length))}
       ${!STORIES.length ? ""

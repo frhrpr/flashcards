@@ -540,6 +540,11 @@ following spoken Polish at all, so the vocabulary is deliberately easy (only
 words he knows well) and the sentences short; difficulty comes from the
 audio, not the words.
 
+- **Every lesson and every homework comes with a new listening episode.**
+  The teacher's standing rule, 2026-12-10, after the 2026-12-06 lesson went
+  out without one and nobody noticed. Draft it alongside the homework,
+  unasked, and show both together. Not "if there is time", and not only when
+  the teacher remembers to ask.
 - **Source is a story file**, `lessons/<date>-sluchanie-<NN>-<slug>.story.txt`:
   paragraphs, then `--- pytania ---` with one question per line
   (`Co pije Marek rano? | wodę | *kawę | lody`, star on the answer), then the
@@ -582,6 +587,13 @@ audio, not the words.
   done", dashed like a finished Vocab), but still tappable, because episodes
   can be re-listened. It was a quiet grey link until 2026-10-25, when the
   teacher could not find it; the Reading tile does the same.
+  **An episode left unfinished for more than 7 days turns the tile green**
+  (the `urge` style of the catch-up link), with "N new stories waiting for
+  you!" (`epOverdue`, 2026-12-10). It goes by the episode's own date, not
+  by when he last listened. That is the teacher's rule: at one episode a week,
+  a student who keeps up never sees it. Evert had left 5–7 unopened for
+  weeks behind the plain tile. Reading does not get it, by the teacher's
+  choice, because he reads the stories on the PDFs he is sent.
 - **Stepped up a little on 2026-11-23** (episode 6), at the teacher's
   request: about 140 words and 70 seconds instead of 75 and 50, sentences
   joined with *bo, ale, więc, kiedy*, three options per question, some
@@ -1181,6 +1193,15 @@ Deferred on purpose: 4 grades instead of 2, and a stats screen.
   bulletproof and to surface errors rather than swallow them. Validate at
   every boundary, make re-runs idempotent and resumable, put failures in a
   visible list rather than a log, dry-run anything that spends money.
+- **Stories must sound like Polish people talk, not like a textbook.**
+  The teacher flagged this on 2026-12-10. Adults in everyday narration are
+  not *szczęśliwy*: "Marek jest szczęśliwy" is something nobody says, and the
+  stories had used it 24 times. Say *zadowolony*, or show it some other way.
+  The drafts also kept falling back on the same stock pieces: fish with rice
+  whenever anyone orders, and the cat waiting hungry in the kitchen at the
+  end. Vary them, and read each draft once asking "would a Pole say this?".
+  If a phrase is only there because the vocabulary allows it, rewrite it or
+  card the word that would make it natural.
 - **Lessons are stories.** Each lesson introduces ~10 new words inside a
   short story built from the deck plus those words, because a narrative gives
   each word a hook and the story's lines can become the card sentences later.

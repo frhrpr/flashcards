@@ -423,6 +423,17 @@ try {
   m.renderLanding();
   check(m.state().html.includes("go-listen") && m.state().html.includes(m.newStories(eps.length)),
         "landing offers a new listening episode as a tile");
+  const iso = ms => { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+  const aged = n => [{ ...eps[0], date: iso(Date.now() - n * 86400000) }];
+  m.setEpisodes(aged(8));
+  m.renderLanding();
+  check(m.state().html.includes('mode urge" id="go-listen"') && m.state().html.includes("waiting for you!"),
+        "an episode unfinished for more than a week lights the Listening tile up");
+  m.setEpisodes(aged(7));
+  m.renderLanding();
+  check(!m.state().html.includes('mode urge" id="go-listen"') && m.state().html.includes("go-listen"),
+        "a week-old one does not, yet");
+  m.setEpisodes(eps);
   m.renderEpisode(eps[0].id);
   const ep0 = m.state().html;
   check(ep0.includes("<audio") && ep0.includes("lq-gate") && !ep0.includes("lq-opt"),

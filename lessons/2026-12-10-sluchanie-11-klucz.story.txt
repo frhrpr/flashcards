@@ -1,0 +1,95 @@
+Wieczorem Marek wraca z pracy, ale nie ma klucza. Klucz jest w domu, na stole w kuchni. Ania jest u siostry i wraca późno. Marek dzwoni do Ani, ale ona nie odpowiada.
+
+Kot siedzi w oknie i patrzy na Marka. Marek siedzi na ławce na ulicy i czeka. Jest zimno i pada śnieg.
+
+Nagle przychodzi sąsiad. Pyta, dlaczego Marek siedzi na ulicy. Marek mówi, że nie ma klucza. Sąsiad mówi: „Chodź do mnie na herbatę!” U sąsiada Marek pije gorącą herbatę i razem oglądają mecz w telewizorze.
+
+Późno wieczorem Ania dzwoni do Marka. Ona już jest w domu, więc Marek wraca. W kuchni czeka kot, bardzo głodny.
+
+--- pytania ---
+
+Gdzie jest klucz? | *w kuchni | u Ani | u sąsiada
+Gdzie jest Ania wieczorem? | *u siostry | w pracy | u sąsiada
+[order] Ania odpowiada, kiedy Marek dzwoni. | prawda | *nieprawda | nie wiemy
+Gdzie Marek czeka najpierw? | *na ulicy | u sąsiada | u siostry
+Co robią Marek i sąsiad? | *piją herbatę i oglądają mecz | grają w piłkę | czytają gazetę
+Dlaczego kot czeka w kuchni? | *bo chce jeść | bo jest zły | bo pada śnieg
+
+--- lemmas ---
+# one 'token = headword' per line; '-' means not vocabulary
+Wieczorem = wieczór
+Marek = -
+wraca = wracać
+z = z
+pracy = praca
+ale = ale
+nie = nie
+ma = mieć
+klucza = klucz
+Klucz = klucz
+jest = być
+w = w
+domu = dom
+na = na
+stole = stół
+kuchni = kuchnia
+Ania = -
+u = u
+siostry = siostra
+i = i
+późno = późno
+dzwoni = dzwonić
+do = do
+Ani = -
+ona = ona
+odpowiada = odpowiadać
+Kot = kot
+siedzi = siedzieć
+oknie = okno
+patrzy = patrzeć
+Marka = -
+ławce = ławka
+ulicy = ulica
+czeka = czekać
+zimno = zimny
+pada = padać
+śnieg = śnieg
+Nagle = nagle
+przychodzi = przychodzić
+sąsiad = sąsiad
+Pyta = pytać
+dlaczego = dlaczego
+mówi = mówić
+że = że
+Chodź = chodzić
+mnie = ja
+herbatę = herbata
+sąsiada = sąsiad
+pije = pić
+gorącą = gorący
+razem = razem
+oglądają = oglądać
+mecz = mecz
+telewizorze = telewizor
+już = już
+więc = więc
+bo = bo
+bardzo = bardzo
+głodny = głodny
+pytania = pytanie
+Gdzie = gdzie
+kiedy = kiedy
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+najpierw = najpierw
+Co = co
+robią = robić
+piją = pić
+grają = grać
+piłkę = piłka
+czytają = czytać
+gazetę = gazeta
+chce = chcieć
+jeść = jeść
+zły = zły

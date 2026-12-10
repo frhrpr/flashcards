@@ -1,0 +1,104 @@
+Rano Ania patrzy na ulicę i widzi śnieg. Ulica, drzewa i samochody są białe. Marek i Ania chcą iść na spacer do parku. Ania bierze czapkę i szalik. Marek nie bierze czapki, bo myśli, że nie jest bardzo zimno. Kot patrzy na śnieg, ale nie chce wychodzić.
+
+W parku jest dużo dzieci. Dzieci skaczą w śniegu i krzyczą. Duży pies też skacze w śniegu. Potem Marek mówi, że ma zimne uszy. Ania się śmieje i daje mu szalik.
+
+Potem idą do małego sklepu i kupują gorącą czekoladę. W domu Marek pije czekoladę, a Ania herbatę. Kot śpi na krześle. Marek mówi: „Jutro biorę czapkę!”
+
+--- pytania ---
+
+Co Ania widzi rano? | *że wszystko jest białe | że pada deszcz | że jest słońce
+Dlaczego Marek nie bierze czapki? | *bo myśli, że jest ciepło | bo ma szalik | bo nie lubi czapek
+Kto nie chce wychodzić? | *kot | pies | Marek
+Co robią dzieci w parku? | *skaczą i krzyczą | śpią | jedzą czekoladę
+Dlaczego Ania daje Markowi szalik? | *bo Markowi jest zimno | bo się śmieje | bo pies skacze
+Co pije Ania w domu? | *herbatę | czekoladę | wodę
+[order] Jutro Marek bierze czapkę. | *prawda | nieprawda | nie wiemy
+
+--- lemmas ---
+# one 'token = headword' per line; '-' means not vocabulary
+Rano = rano
+Ania = -
+patrzy = patrzeć
+na = na
+ulicę = ulica
+i = i
+widzi = widzieć
+śnieg = śnieg
+Ulica = ulica
+drzewa = drzewo
+samochody = samochód
+są = być
+białe = biały
+Marek = -
+chcą = chcieć
+iść = iść
+spacer = spacer
+do = do
+parku = park
+bierze = brać
+czapkę = czapka
+szalik = szalik
+nie = nie
+czapki = czapka
+bo = bo
+myśli = myśleć
+że = że
+jest = być
+bardzo = bardzo
+zimno = zimny
+Kot = kot
+ale = ale
+chce = chcieć
+wychodzić = wychodzić
+W = w
+dużo = dużo
+dzieci = dziecko
+skaczą = skakać
+śniegu = śnieg
+krzyczą = krzyczeć
+pies = pies
+też = też
+skacze = skakać
+Potem = potem
+mówi = mówić
+ma = mieć
+zimne = zimny
+uszy = ucho
+się = się
+śmieje = śmiać się
+daje = dawać
+mu = on
+idą = iść
+małego = mały
+sklepu = sklep
+kupują = kupować
+gorącą = gorący
+czekoladę = czekolada
+domu = dom
+pije = pić
+a = a
+herbatę = herbata
+śpi = spać
+krześle = krzesło
+Jutro = jutro
+biorę = brać
+pytania = pytanie
+Co = co
+wszystko = wszystko
+pada = padać
+deszcz = deszcz
+słońce = słońce
+Dlaczego = dlaczego
+ciepło = ciepły
+lubi = lubić
+czapek = czapka
+Kto = kto
+robią = robić
+śpią = spać
+jedzą = jeść
+Markowi = -
+wodę = woda
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+Duży = duży
