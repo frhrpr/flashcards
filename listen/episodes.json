@@ -68,7 +68,173 @@
           ],
           "answer": 1
         }
-      ]
+      ],
+      "words": {
+        "wieczór": {
+          "gloss": "evening",
+          "note": "wieczor"
+        },
+        "wracać": {
+          "gloss": "to come back",
+          "note": "wracac"
+        },
+        "praca": {
+          "gloss": "work, job",
+          "note": "praca"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "mieć": {
+          "gloss": "to have",
+          "note": "miec"
+        },
+        "klucz": {
+          "gloss": "key",
+          "note": "klucz"
+        },
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "stół": {
+          "gloss": "table",
+          "note": "stol"
+        },
+        "kuchnia": {
+          "gloss": "kitchen",
+          "note": "kuchnia"
+        },
+        "siostra": {
+          "gloss": "sister",
+          "note": "siostra"
+        },
+        "późno": {
+          "gloss": "late",
+          "note": "pozno"
+        },
+        "dzwonić": {
+          "gloss": "to call, to ring",
+          "note": "dzwonic"
+        },
+        "odpowiadać": {
+          "gloss": "to answer",
+          "note": "odpowiadac"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "siedzieć": {
+          "gloss": "to be sitting",
+          "note": "siedziec"
+        },
+        "okno": {
+          "gloss": "window",
+          "note": "okno"
+        },
+        "patrzeć": {
+          "gloss": "to look",
+          "note": "patrzec"
+        },
+        "ławka": {
+          "gloss": "bench",
+          "note": "lawka"
+        },
+        "ulica": {
+          "gloss": "street",
+          "note": "ulica"
+        },
+        "czekać": {
+          "gloss": "to wait",
+          "note": "czekac"
+        },
+        "zimny": {
+          "gloss": "cold",
+          "note": "zimny"
+        },
+        "padać": {
+          "gloss": "to fall",
+          "note": "padac"
+        },
+        "śnieg": {
+          "gloss": "snow",
+          "note": "snieg"
+        },
+        "nagle": {
+          "gloss": "suddenly",
+          "note": "nagle"
+        },
+        "przychodzić": {
+          "gloss": "to come, arrive",
+          "note": "przychodzic"
+        },
+        "sąsiad": {
+          "gloss": "neighbour",
+          "note": "sasiad"
+        },
+        "pytać": {
+          "gloss": "to ask",
+          "note": "pytac"
+        },
+        "dlaczego": {
+          "gloss": "why",
+          "note": "dlaczego"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "chodzić": {
+          "gloss": "to go (regularly, on foot), to walk",
+          "note": "chodzic"
+        },
+        "herbata": {
+          "gloss": "tea",
+          "note": "herbata"
+        },
+        "pić": {
+          "gloss": "to drink",
+          "note": "pic"
+        },
+        "gorący": {
+          "gloss": "hot",
+          "note": "goracy"
+        },
+        "razem": {
+          "gloss": "together",
+          "note": "razem"
+        },
+        "oglądać": {
+          "gloss": "to watch, look at",
+          "note": "ogladac"
+        },
+        "mecz": {
+          "gloss": "match (sport)",
+          "note": "mecz"
+        },
+        "telewizor": {
+          "gloss": "television",
+          "note": "telewizor"
+        },
+        "już": {
+          "gloss": "already; right away",
+          "note": "juz"
+        },
+        "bardzo": {
+          "gloss": "very",
+          "note": "bardzo"
+        },
+        "głodny": {
+          "gloss": "hungry",
+          "note": "glodny"
+        }
+      }
     },
     {
       "id": "10-snieg",
@@ -145,7 +311,193 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "words": {
+        "rano": {
+          "gloss": "in the morning",
+          "note": "rano"
+        },
+        "patrzeć": {
+          "gloss": "to look",
+          "note": "patrzec"
+        },
+        "ulica": {
+          "gloss": "street",
+          "note": "ulica"
+        },
+        "widzieć": {
+          "gloss": "to see",
+          "note": "widziec"
+        },
+        "śnieg": {
+          "gloss": "snow",
+          "note": "snieg"
+        },
+        "drzewo": {
+          "gloss": "tree",
+          "note": "drzewo"
+        },
+        "samochód": {
+          "gloss": "car",
+          "note": "samochod"
+        },
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "biały": {
+          "gloss": "white",
+          "note": "bialy"
+        },
+        "chcieć": {
+          "gloss": "to want",
+          "note": "chciec"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "spacer": {
+          "gloss": "walk, stroll",
+          "note": "spacer"
+        },
+        "park": {
+          "gloss": "park",
+          "note": "park"
+        },
+        "brać": {
+          "gloss": "to take",
+          "note": "brac"
+        },
+        "czapka": {
+          "gloss": "hat, cap",
+          "note": "czapka"
+        },
+        "szalik": {
+          "gloss": "scarf",
+          "note": "szalik"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "myśleć": {
+          "gloss": "to think",
+          "note": "myslec"
+        },
+        "bardzo": {
+          "gloss": "very",
+          "note": "bardzo"
+        },
+        "zimny": {
+          "gloss": "cold",
+          "note": "zimny"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "wychodzić": {
+          "gloss": "to go out, leave",
+          "note": "wychodzic"
+        },
+        "dużo": {
+          "gloss": "a lot, many",
+          "note": "duzo"
+        },
+        "dziecko": {
+          "gloss": "child",
+          "note": "dziecko"
+        },
+        "skakać": {
+          "gloss": "to jump",
+          "note": "skakac"
+        },
+        "krzyczeć": {
+          "gloss": "to shout, scream",
+          "note": "krzyczec"
+        },
+        "duży": {
+          "gloss": "big",
+          "note": "duzy"
+        },
+        "pies": {
+          "gloss": "dog",
+          "note": "pies"
+        },
+        "też": {
+          "gloss": "also, too",
+          "note": "tez"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "mieć": {
+          "gloss": "to have",
+          "note": "miec"
+        },
+        "ucho": {
+          "gloss": "ear",
+          "note": "ucho"
+        },
+        "śmiać się": {
+          "gloss": "to laugh",
+          "note": "smiac_sie"
+        },
+        "dawać": {
+          "gloss": "to give",
+          "note": "dawac"
+        },
+        "mały": {
+          "gloss": "small",
+          "note": "maly"
+        },
+        "sklep": {
+          "gloss": "shop",
+          "note": "sklep"
+        },
+        "kupować": {
+          "gloss": "to buy",
+          "note": "kupowac"
+        },
+        "gorący": {
+          "gloss": "hot",
+          "note": "goracy"
+        },
+        "czekolada": {
+          "gloss": "chocolate",
+          "note": "czekolada"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "pić": {
+          "gloss": "to drink",
+          "note": "pic"
+        },
+        "herbata": {
+          "gloss": "tea",
+          "note": "herbata"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        },
+        "krzesło": {
+          "gloss": "chair",
+          "note": "krzeslo"
+        },
+        "jutro": {
+          "gloss": "tomorrow",
+          "note": "jutro"
+        }
+      }
     },
     {
       "id": "09-babcia",
@@ -222,7 +574,209 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "words": {
+        "niedziela": {
+          "gloss": "Sunday",
+          "note": "niedziela"
+        },
+        "jechać": {
+          "gloss": "to go by vehicle (now, one trip)",
+          "note": "jechac"
+        },
+        "pociąg": {
+          "gloss": "train",
+          "note": "pociag"
+        },
+        "babcia": {
+          "gloss": "grandmother",
+          "note": "babcia"
+        },
+        "mieszkać": {
+          "gloss": "to live",
+          "note": "mieszkac"
+        },
+        "daleko": {
+          "gloss": "far",
+          "note": "daleko"
+        },
+        "mały": {
+          "gloss": "small",
+          "note": "maly"
+        },
+        "miasto": {
+          "gloss": "town, city",
+          "note": "miasto"
+        },
+        "morze": {
+          "gloss": "sea",
+          "note": "morze"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "lubić": {
+          "gloss": "to like",
+          "note": "lubic"
+        },
+        "zostać": {
+          "gloss": "to stay, to remain",
+          "note": "zostac"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "sąsiad": {
+          "gloss": "neighbour",
+          "note": "sasiad"
+        },
+        "dawać": {
+          "gloss": "to give",
+          "note": "dawac"
+        },
+        "jeść": {
+          "gloss": "to eat",
+          "note": "jesc"
+        },
+        "rano": {
+          "gloss": "in the morning",
+          "note": "rano"
+        },
+        "czekać": {
+          "gloss": "to wait",
+          "note": "czekac"
+        },
+        "peron": {
+          "gloss": "platform",
+          "note": "peron"
+        },
+        "numer": {
+          "gloss": "number",
+          "note": "numer"
+        },
+        "dwa": {
+          "gloss": "two",
+          "note": "dwa"
+        },
+        "mieć": {
+          "gloss": "to have",
+          "note": "miec"
+        },
+        "ludzie": {
+          "gloss": "people",
+          "note": "ludzie"
+        },
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "zły": {
+          "gloss": "bad",
+          "note": "zly"
+        },
+        "nagle": {
+          "gloss": "suddenly",
+          "note": "nagle"
+        },
+        "pan": {
+          "gloss": "sir, Mr",
+          "note": "pan"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "dzisiaj": {
+          "gloss": "today",
+          "note": "dzisiaj"
+        },
+        "pięć": {
+          "gloss": "five",
+          "note": "piec_5"
+        },
+        "szybko": {
+          "gloss": "quickly, fast",
+          "note": "szybko"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "czytać": {
+          "gloss": "to read",
+          "note": "czytac"
+        },
+        "książka": {
+          "gloss": "book",
+          "note": "ksiazka"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        },
+        "gorący": {
+          "gloss": "hot",
+          "note": "goracy"
+        },
+        "zupa": {
+          "gloss": "soup",
+          "note": "zupa"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "pierogi": {
+          "gloss": "filled dumplings",
+          "note": "pierogi"
+        },
+        "ser": {
+          "gloss": "cheese",
+          "note": "ser"
+        },
+        "pytać": {
+          "gloss": "to ask",
+          "note": "pytac"
+        },
+        "smaczny": {
+          "gloss": "tasty",
+          "note": "smaczny"
+        },
+        "tak": {
+          "gloss": "yes",
+          "note": "tak"
+        },
+        "bardzo": {
+          "gloss": "very",
+          "note": "bardzo"
+        },
+        "dużo": {
+          "gloss": "a lot, many",
+          "note": "duzo"
+        },
+        "wieczór": {
+          "gloss": "evening",
+          "note": "wieczor"
+        },
+        "wracać": {
+          "gloss": "to come back",
+          "note": "wracac"
+        },
+        "znowu": {
+          "gloss": "again",
+          "note": "znowu"
+        },
+        "łóżko": {
+          "gloss": "bed",
+          "note": "lozko"
+        }
+      }
     },
     {
       "id": "08-restauracja",
@@ -291,7 +845,209 @@
           ],
           "answer": 1
         }
-      ]
+      ],
+      "words": {
+        "piątek": {
+          "gloss": "Friday",
+          "note": "piatek"
+        },
+        "wieczór": {
+          "gloss": "evening",
+          "note": "wieczor"
+        },
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "zmęczony": {
+          "gloss": "tired",
+          "note": "zmeczony"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "chcieć": {
+          "gloss": "to want",
+          "note": "chciec"
+        },
+        "gotować": {
+          "gloss": "to cook",
+          "note": "gotowac"
+        },
+        "też": {
+          "gloss": "also, too",
+          "note": "tez"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "razem": {
+          "gloss": "together",
+          "note": "razem"
+        },
+        "restauracja": {
+          "gloss": "restaurant",
+          "note": "restauracja"
+        },
+        "blisko": {
+          "gloss": "near, close by",
+          "note": "blisko"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "dużo": {
+          "gloss": "a lot, many",
+          "note": "duzo"
+        },
+        "ludzie": {
+          "gloss": "people",
+          "note": "ludzie"
+        },
+        "czekać": {
+          "gloss": "to wait",
+          "note": "czekac"
+        },
+        "pięć": {
+          "gloss": "five",
+          "note": "piec_5"
+        },
+        "minuta": {
+          "gloss": "minute",
+          "note": "minuta"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "siadać": {
+          "gloss": "to sit down",
+          "note": "siadac"
+        },
+        "kelner": {
+          "gloss": "waiter",
+          "note": "kelner"
+        },
+        "pytać": {
+          "gloss": "to ask",
+          "note": "pytac"
+        },
+        "jeść": {
+          "gloss": "to eat",
+          "note": "jesc"
+        },
+        "zamawiać": {
+          "gloss": "to order (food, a taxi)",
+          "note": "zamawiac"
+        },
+        "zupa": {
+          "gloss": "soup",
+          "note": "zupa"
+        },
+        "naleśniki": {
+          "gloss": "pancakes",
+          "note": "nalesniki"
+        },
+        "pizza": {
+          "gloss": "pizza",
+          "note": "pizza"
+        },
+        "herbata": {
+          "gloss": "tea",
+          "note": "herbata"
+        },
+        "gorący": {
+          "gloss": "hot",
+          "note": "goracy"
+        },
+        "bardzo": {
+          "gloss": "very",
+          "note": "bardzo"
+        },
+        "smaczny": {
+          "gloss": "tasty",
+          "note": "smaczny"
+        },
+        "zimny": {
+          "gloss": "cold",
+          "note": "zimny"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "przepraszam": {
+          "gloss": "excuse me, sorry",
+          "note": "przepraszam"
+        },
+        "brać": {
+          "gloss": "to take",
+          "note": "brac"
+        },
+        "zaraz": {
+          "gloss": "in a moment, soon",
+          "note": "zaraz"
+        },
+        "wracać": {
+          "gloss": "to come back",
+          "note": "wracac"
+        },
+        "teraz": {
+          "gloss": "now",
+          "note": "teraz"
+        },
+        "zadowolony": {
+          "gloss": "pleased, satisfied",
+          "note": "zadowolony"
+        },
+        "lody": {
+          "gloss": "ice cream",
+          "note": "lody"
+        },
+        "ciasto": {
+          "gloss": "cake",
+          "note": "ciasto"
+        },
+        "kiedy": {
+          "gloss": "when",
+          "note": "kiedy"
+        },
+        "płacić": {
+          "gloss": "to pay",
+          "note": "placic"
+        },
+        "rachunek": {
+          "gloss": "the bill",
+          "note": "rachunek"
+        },
+        "nagle": {
+          "gloss": "suddenly",
+          "note": "nagle"
+        },
+        "padać": {
+          "gloss": "to fall",
+          "note": "padac"
+        },
+        "deszcz": {
+          "gloss": "rain",
+          "note": "deszcz"
+        },
+        "mieć": {
+          "gloss": "to have",
+          "note": "miec"
+        },
+        "parasol": {
+          "gloss": "umbrella",
+          "note": "parasol"
+        },
+        "jeden": {
+          "gloss": "one",
+          "note": "jeden"
+        }
+      }
     },
     {
       "id": "07-jezioro",
@@ -378,7 +1134,201 @@
           ],
           "answer": 2
         }
-      ]
+      ],
+      "words": {
+        "sobota": {
+          "gloss": "Saturday",
+          "note": "sobota"
+        },
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "ciepły": {
+          "gloss": "warm",
+          "note": "cieply"
+        },
+        "słońce": {
+          "gloss": "sun",
+          "note": "slonce"
+        },
+        "chcieć": {
+          "gloss": "to want",
+          "note": "chciec"
+        },
+        "jechać": {
+          "gloss": "to go by vehicle (now, one trip)",
+          "note": "jechac"
+        },
+        "rower": {
+          "gloss": "bicycle",
+          "note": "rower"
+        },
+        "jezioro": {
+          "gloss": "lake",
+          "note": "jezioro"
+        },
+        "brać": {
+          "gloss": "to take",
+          "note": "brac"
+        },
+        "chleb": {
+          "gloss": "bread",
+          "note": "chleb"
+        },
+        "ser": {
+          "gloss": "cheese",
+          "note": "ser"
+        },
+        "woda": {
+          "gloss": "water",
+          "note": "woda"
+        },
+        "piłka": {
+          "gloss": "ball",
+          "note": "pilka"
+        },
+        "książka": {
+          "gloss": "book",
+          "note": "ksiazka"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "lubić": {
+          "gloss": "to like",
+          "note": "lubic"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "łóżko": {
+          "gloss": "bed",
+          "note": "lozko"
+        },
+        "dużo": {
+          "gloss": "a lot, many",
+          "note": "duzo"
+        },
+        "ludzie": {
+          "gloss": "people",
+          "note": "ludzie"
+        },
+        "dziecko": {
+          "gloss": "child",
+          "note": "dziecko"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "długi": {
+          "gloss": "long",
+          "note": "dlugi"
+        },
+        "pływać": {
+          "gloss": "to swim (regularly, or around)",
+          "note": "plywac"
+        },
+        "myśleć": {
+          "gloss": "to think",
+          "note": "myslec"
+        },
+        "bardzo": {
+          "gloss": "very",
+          "note": "bardzo"
+        },
+        "zimny": {
+          "gloss": "cold",
+          "note": "zimny"
+        },
+        "siedzieć": {
+          "gloss": "to be sitting",
+          "note": "siedziec"
+        },
+        "ławka": {
+          "gloss": "bench",
+          "note": "lawka"
+        },
+        "czytać": {
+          "gloss": "to read",
+          "note": "czytac"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "grać": {
+          "gloss": "to play",
+          "note": "grac"
+        },
+        "kiedy": {
+          "gloss": "when",
+          "note": "kiedy"
+        },
+        "wracać": {
+          "gloss": "to come back",
+          "note": "wracac"
+        },
+        "głodny": {
+          "gloss": "hungry",
+          "note": "glodny"
+        },
+        "jeść": {
+          "gloss": "to eat",
+          "note": "jesc"
+        },
+        "ptak": {
+          "gloss": "bird",
+          "note": "ptak"
+        },
+        "też": {
+          "gloss": "also, too",
+          "note": "tez"
+        },
+        "patrzeć": {
+          "gloss": "to look",
+          "note": "patrzec"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "wieczór": {
+          "gloss": "evening",
+          "note": "wieczor"
+        },
+        "zmęczony": {
+          "gloss": "tired",
+          "note": "zmeczony"
+        },
+        "szczęśliwy": {
+          "gloss": "happy",
+          "note": "szczesliwy"
+        },
+        "czekać": {
+          "gloss": "to wait",
+          "note": "czekac"
+        },
+        "kuchnia": {
+          "gloss": "kitchen",
+          "note": "kuchnia"
+        },
+        "dostać": {
+          "gloss": "to get, receive",
+          "note": "dostac"
+        }
+      }
     },
     {
       "id": "06-parasol",
@@ -468,7 +1418,185 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "words": {
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "niedziela": {
+          "gloss": "Sunday",
+          "note": "niedziela"
+        },
+        "chcieć": {
+          "gloss": "to want",
+          "note": "chciec"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "park": {
+          "gloss": "park",
+          "note": "park"
+        },
+        "rano": {
+          "gloss": "in the morning",
+          "note": "rano"
+        },
+        "padać": {
+          "gloss": "to fall",
+          "note": "padac"
+        },
+        "deszcz": {
+          "gloss": "rain",
+          "note": "deszcz"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "pisać": {
+          "gloss": "to write",
+          "note": "pisac"
+        },
+        "list": {
+          "gloss": "letter",
+          "note": "list"
+        },
+        "mieć": {
+          "gloss": "to have",
+          "note": "miec"
+        },
+        "czytać": {
+          "gloss": "to read",
+          "note": "czytac"
+        },
+        "książka": {
+          "gloss": "book",
+          "note": "ksiazka"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        },
+        "łóżko": {
+          "gloss": "bed",
+          "note": "lozko"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "lubić": {
+          "gloss": "to like",
+          "note": "lubic"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "kuchnia": {
+          "gloss": "kitchen",
+          "note": "kuchnia"
+        },
+        "robić": {
+          "gloss": "to do, to make",
+          "note": "robic"
+        },
+        "obiad": {
+          "gloss": "dinner",
+          "note": "obiad"
+        },
+        "chleb": {
+          "gloss": "bread",
+          "note": "chleb"
+        },
+        "mleko": {
+          "gloss": "milk",
+          "note": "mleko"
+        },
+        "móc": {
+          "gloss": "can, to be able to",
+          "note": "moc"
+        },
+        "sklep": {
+          "gloss": "shop",
+          "note": "sklep"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "parasol": {
+          "gloss": "umbrella",
+          "note": "parasol"
+        },
+        "stół": {
+          "gloss": "table",
+          "note": "stol"
+        },
+        "brać": {
+          "gloss": "to take",
+          "note": "brac"
+        },
+        "kupować": {
+          "gloss": "to buy",
+          "note": "kupowac"
+        },
+        "ser": {
+          "gloss": "cheese",
+          "note": "ser"
+        },
+        "kiedy": {
+          "gloss": "when",
+          "note": "kiedy"
+        },
+        "wracać": {
+          "gloss": "to come back",
+          "note": "wracac"
+        },
+        "już": {
+          "gloss": "already; right away",
+          "note": "juz"
+        },
+        "słońce": {
+          "gloss": "sun",
+          "note": "slonce"
+        },
+        "zupa": {
+          "gloss": "soup",
+          "note": "zupa"
+        },
+        "herbata": {
+          "gloss": "tea",
+          "note": "herbata"
+        },
+        "siedzieć": {
+          "gloss": "to be sitting",
+          "note": "siedziec"
+        },
+        "krzesło": {
+          "gloss": "chair",
+          "note": "krzeslo"
+        },
+        "patrzeć": {
+          "gloss": "to look",
+          "note": "patrzec"
+        },
+        "pić": {
+          "gloss": "to drink",
+          "note": "pic"
+        },
+        "znowu": {
+          "gloss": "again",
+          "note": "znowu"
+        }
+      }
     },
     {
       "id": "05-zakupy",
@@ -553,7 +1681,129 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "words": {
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "sobota": {
+          "gloss": "Saturday",
+          "note": "sobota"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "sklep": {
+          "gloss": "shop",
+          "note": "sklep"
+        },
+        "kupować": {
+          "gloss": "to buy",
+          "note": "kupowac"
+        },
+        "chleb": {
+          "gloss": "bread",
+          "note": "chleb"
+        },
+        "mleko": {
+          "gloss": "milk",
+          "note": "mleko"
+        },
+        "ser": {
+          "gloss": "cheese",
+          "note": "ser"
+        },
+        "kawa": {
+          "gloss": "coffee",
+          "note": "kawa"
+        },
+        "czekolada": {
+          "gloss": "chocolate",
+          "note": "czekolada"
+        },
+        "też": {
+          "gloss": "also, too",
+          "note": "tez"
+        },
+        "ryba": {
+          "gloss": "fish",
+          "note": "ryba"
+        },
+        "pytać": {
+          "gloss": "to ask",
+          "note": "pytac"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "dzisiaj": {
+          "gloss": "today",
+          "note": "dzisiaj"
+        },
+        "robić": {
+          "gloss": "to do, to make",
+          "note": "robic"
+        },
+        "zupa": {
+          "gloss": "soup",
+          "note": "zupa"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "wracać": {
+          "gloss": "to come back",
+          "note": "wracac"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "kuchnia": {
+          "gloss": "kitchen",
+          "note": "kuchnia"
+        },
+        "herbata": {
+          "gloss": "tea",
+          "note": "herbata"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "siedzieć": {
+          "gloss": "to be sitting",
+          "note": "siedziec"
+        },
+        "krzesło": {
+          "gloss": "chair",
+          "note": "krzeslo"
+        },
+        "patrzeć": {
+          "gloss": "to look",
+          "note": "patrzec"
+        },
+        "wieczór": {
+          "gloss": "evening",
+          "note": "wieczor"
+        },
+        "jeść": {
+          "gloss": "to eat",
+          "note": "jesc"
+        },
+        "pić": {
+          "gloss": "to drink",
+          "note": "pic"
+        }
+      }
     },
     {
       "id": "04-deszcz",
@@ -639,7 +1889,137 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "words": {
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "sobota": {
+          "gloss": "Saturday",
+          "note": "sobota"
+        },
+        "rano": {
+          "gloss": "in the morning",
+          "note": "rano"
+        },
+        "padać": {
+          "gloss": "to fall",
+          "note": "padac"
+        },
+        "deszcz": {
+          "gloss": "rain",
+          "note": "deszcz"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "czytać": {
+          "gloss": "to read",
+          "note": "czytac"
+        },
+        "książka": {
+          "gloss": "book",
+          "note": "ksiazka"
+        },
+        "robić": {
+          "gloss": "to do, to make",
+          "note": "robic"
+        },
+        "zupa": {
+          "gloss": "soup",
+          "note": "zupa"
+        },
+        "kuchnia": {
+          "gloss": "kitchen",
+          "note": "kuchnia"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "siedzieć": {
+          "gloss": "to be sitting",
+          "note": "siedziec"
+        },
+        "okno": {
+          "gloss": "window",
+          "note": "okno"
+        },
+        "patrzeć": {
+          "gloss": "to look",
+          "note": "patrzec"
+        },
+        "lubić": {
+          "gloss": "to like",
+          "note": "lubic"
+        },
+        "pytać": {
+          "gloss": "to ask",
+          "note": "pytac"
+        },
+        "nic": {
+          "gloss": "nothing",
+          "note": "nic"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "słońce": {
+          "gloss": "sun",
+          "note": "slonce"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "park": {
+          "gloss": "park",
+          "note": "park"
+        },
+        "tak": {
+          "gloss": "yes",
+          "note": "tak"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        },
+        "łóżko": {
+          "gloss": "bed",
+          "note": "lozko"
+        },
+        "wieczór": {
+          "gloss": "evening",
+          "note": "wieczor"
+        },
+        "wracać": {
+          "gloss": "to come back",
+          "note": "wracac"
+        },
+        "jeść": {
+          "gloss": "to eat",
+          "note": "jesc"
+        },
+        "znowu": {
+          "gloss": "again",
+          "note": "znowu"
+        },
+        "ulica": {
+          "gloss": "street",
+          "note": "ulica"
+        }
+      }
     },
     {
       "id": "03-ryba",
@@ -730,7 +2110,125 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "words": {
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "sobota": {
+          "gloss": "Saturday",
+          "note": "sobota"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "sklep": {
+          "gloss": "shop",
+          "note": "sklep"
+        },
+        "kupować": {
+          "gloss": "to buy",
+          "note": "kupowac"
+        },
+        "ryba": {
+          "gloss": "fish",
+          "note": "ryba"
+        },
+        "chleb": {
+          "gloss": "bread",
+          "note": "chleb"
+        },
+        "mleko": {
+          "gloss": "milk",
+          "note": "mleko"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "czytać": {
+          "gloss": "to read",
+          "note": "czytac"
+        },
+        "książka": {
+          "gloss": "book",
+          "note": "ksiazka"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        },
+        "krzesło": {
+          "gloss": "chair",
+          "note": "krzeslo"
+        },
+        "wracać": {
+          "gloss": "to come back",
+          "note": "wracac"
+        },
+        "kuchnia": {
+          "gloss": "kitchen",
+          "note": "kuchnia"
+        },
+        "stół": {
+          "gloss": "table",
+          "note": "stol"
+        },
+        "park": {
+          "gloss": "park",
+          "note": "park"
+        },
+        "pytać": {
+          "gloss": "to ask",
+          "note": "pytac"
+        },
+        "tak": {
+          "gloss": "yes",
+          "note": "tak"
+        },
+        "dobrze": {
+          "gloss": "well; okay",
+          "note": "dobrze"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "zostać": {
+          "gloss": "to stay, to remain",
+          "note": "zostac"
+        },
+        "wieczór": {
+          "gloss": "evening",
+          "note": "wieczor"
+        },
+        "mieć": {
+          "gloss": "to have",
+          "note": "miec"
+        },
+        "patrzeć": {
+          "gloss": "to look",
+          "note": "patrzec"
+        },
+        "siedzieć": {
+          "gloss": "to be sitting",
+          "note": "siedziec"
+        },
+        "bardzo": {
+          "gloss": "very",
+          "note": "bardzo"
+        },
+        "szczęśliwy": {
+          "gloss": "happy",
+          "note": "szczesliwy"
+        }
+      }
     },
     {
       "id": "02-pierogi",
@@ -820,7 +2318,165 @@
           ],
           "answer": 1
         }
-      ]
+      ],
+      "words": {
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "wieczór": {
+          "gloss": "evening",
+          "note": "wieczor"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "nagle": {
+          "gloss": "suddenly",
+          "note": "nagle"
+        },
+        "ktoś": {
+          "gloss": "someone",
+          "note": "ktos"
+        },
+        "dzwonić": {
+          "gloss": "to call, to ring",
+          "note": "dzwonic"
+        },
+        "drzwi": {
+          "gloss": "door",
+          "note": "drzwi"
+        },
+        "przyjaciel": {
+          "gloss": "friend",
+          "note": "przyjaciel"
+        },
+        "cześć": {
+          "gloss": "hi, bye",
+          "note": "czesc"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "restauracja": {
+          "gloss": "restaurant",
+          "note": "restauracja"
+        },
+        "pytać": {
+          "gloss": "to ask",
+          "note": "pytac"
+        },
+        "tak": {
+          "gloss": "yes",
+          "note": "tak"
+        },
+        "jeszcze": {
+          "gloss": "still, yet",
+          "note": "jeszcze"
+        },
+        "praca": {
+          "gloss": "work, job",
+          "note": "praca"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "dobrze": {
+          "gloss": "well; okay",
+          "note": "dobrze"
+        },
+        "jechać": {
+          "gloss": "to go by vehicle (now, one trip)",
+          "note": "jechac"
+        },
+        "tam": {
+          "gloss": "there",
+          "note": "tam"
+        },
+        "rower": {
+          "gloss": "bicycle",
+          "note": "rower"
+        },
+        "razem": {
+          "gloss": "together",
+          "note": "razem"
+        },
+        "zostać": {
+          "gloss": "to stay, to remain",
+          "note": "zostac"
+        },
+        "dużo": {
+          "gloss": "a lot, many",
+          "note": "duzo"
+        },
+        "ludzie": {
+          "gloss": "people",
+          "note": "ludzie"
+        },
+        "jeść": {
+          "gloss": "to eat",
+          "note": "jesc"
+        },
+        "pierogi": {
+          "gloss": "filled dumplings",
+          "note": "pierogi"
+        },
+        "mięso": {
+          "gloss": "meat",
+          "note": "mieso"
+        },
+        "zupa": {
+          "gloss": "soup",
+          "note": "zupa"
+        },
+        "pić": {
+          "gloss": "to drink",
+          "note": "pic"
+        },
+        "woda": {
+          "gloss": "water",
+          "note": "woda"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "przychodzić": {
+          "gloss": "to come, arrive",
+          "note": "przychodzic"
+        },
+        "herbata": {
+          "gloss": "tea",
+          "note": "herbata"
+        },
+        "cytryna": {
+          "gloss": "lemon",
+          "note": "cytryna"
+        },
+        "kelner": {
+          "gloss": "waiter",
+          "note": "kelner"
+        },
+        "wracać": {
+          "gloss": "to come back",
+          "note": "wracac"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        },
+        "łóżko": {
+          "gloss": "bed",
+          "note": "lozko"
+        }
+      }
     },
     {
       "id": "01-sobota",
@@ -912,7 +2568,169 @@
           ],
           "answer": 1
         }
-      ]
+      ],
+      "words": {
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "sobota": {
+          "gloss": "Saturday",
+          "note": "sobota"
+        },
+        "rano": {
+          "gloss": "in the morning",
+          "note": "rano"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "pić": {
+          "gloss": "to drink",
+          "note": "pic"
+        },
+        "kawa": {
+          "gloss": "coffee",
+          "note": "kawa"
+        },
+        "jeść": {
+          "gloss": "to eat",
+          "note": "jesc"
+        },
+        "chleb": {
+          "gloss": "bread",
+          "note": "chleb"
+        },
+        "ser": {
+          "gloss": "cheese",
+          "note": "ser"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "ryba": {
+          "gloss": "fish",
+          "note": "ryba"
+        },
+        "słońce": {
+          "gloss": "sun",
+          "note": "slonce"
+        },
+        "ciepły": {
+          "gloss": "warm",
+          "note": "cieply"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "park": {
+          "gloss": "park",
+          "note": "park"
+        },
+        "pytać": {
+          "gloss": "to ask",
+          "note": "pytac"
+        },
+        "tak": {
+          "gloss": "yes",
+          "note": "tak"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        },
+        "łóżko": {
+          "gloss": "bed",
+          "note": "lozko"
+        },
+        "ludzie": {
+          "gloss": "people",
+          "note": "ludzie"
+        },
+        "dziecko": {
+          "gloss": "child",
+          "note": "dziecko"
+        },
+        "grać": {
+          "gloss": "to play",
+          "note": "grac"
+        },
+        "piłka": {
+          "gloss": "ball",
+          "note": "pilka"
+        },
+        "drzewo": {
+          "gloss": "tree",
+          "note": "drzewo"
+        },
+        "siedzieć": {
+          "gloss": "to be sitting",
+          "note": "siedziec"
+        },
+        "kobieta": {
+          "gloss": "woman",
+          "note": "kobieta"
+        },
+        "ławka": {
+          "gloss": "bench",
+          "note": "lawka"
+        },
+        "czytać": {
+          "gloss": "to read",
+          "note": "czytac"
+        },
+        "książka": {
+          "gloss": "book",
+          "note": "ksiazka"
+        },
+        "patrzeć": {
+          "gloss": "to look",
+          "note": "patrzec"
+        },
+        "ptak": {
+          "gloss": "bird",
+          "note": "ptak"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "sklep": {
+          "gloss": "shop",
+          "note": "sklep"
+        },
+        "kupować": {
+          "gloss": "to buy",
+          "note": "kupowac"
+        },
+        "lody": {
+          "gloss": "ice cream",
+          "note": "lody"
+        },
+        "woda": {
+          "gloss": "water",
+          "note": "woda"
+        },
+        "wieczór": {
+          "gloss": "evening",
+          "note": "wieczor"
+        },
+        "chcieć": {
+          "gloss": "to want",
+          "note": "chciec"
+        }
+      }
     }
   ]
 }

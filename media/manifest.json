@@ -10825,6 +10825,28 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/zadowolony.mp3": {
+    "fingerprint": "53cdb2f90cb556ad",
+    "gain_db": 0.3,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.86,
+    "source": "tts",
+    "text": "zadowolony",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/zadowolony__sentence.mp3": {
+    "fingerprint": "66828ed8337049b8",
+    "gain_db": 3.7,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.72,
+    "source": "tts",
+    "text": "Jestem zadowolony z nowej pracy.",
+    "voice": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian"
+  },
   "media/audio/zajety.mp3": {
     "fingerprint": "500cbb1f0c92798f",
     "gain_db": -1.1,
@@ -19465,6 +19487,24 @@
     "prompt": "A person sitting down at a desk and opening a notebook, pen not yet in hand, about to start. Morning light. No readable text. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/zadowolony.webp": {
+    "author": "Vitaly Gariev",
+    "bytes": 39504,
+    "check": {
+      "model": "gemini-flash-latest",
+      "problem": "",
+      "verdict": "ok",
+      "why": ""
+    },
+    "fingerprint": "fa0d27c5e30273e6",
+    "licence": "Unsplash License",
+    "original_size": "1600x900",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/man-smiling-in-modern-office-setting-o0WJ8AlIPJE",
+    "title": "Man smiling in modern office setting"
   },
   "media/img/zajety.webp": {
     "bytes": 38764,

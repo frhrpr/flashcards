@@ -153,6 +153,17 @@ button{font-family:inherit;cursor:pointer;border-radius:4px}
 .rw-head{font-size:1.25rem;font-weight:300;display:flex;gap:.5rem;align-items:center}
 .rw-gloss{color:var(--dim);margin-top:.2rem}
 .rw-x{margin-left:auto;align-self:flex-start;background:none;border:0;color:var(--dim);font-size:1.2rem}
+/* The words box on an episode page: what this learner may not know. */
+.ew{border:1px solid var(--line);background:var(--card);padding:.7rem .9rem;margin:.2rem 0 .9rem}
+.ew-h{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--dim);margin:0 0 .4rem}
+.ew-list{list-style:none;margin:0;padding:0}
+.ew-list li{padding:.28rem 0;display:flex;gap:.5rem;align-items:baseline;flex-wrap:wrap}
+.ew-list .rw{font-size:1.05rem}
+.ew-g{color:var(--dim);font-size:.9rem}
+.ew-tag{margin-left:auto;font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;color:var(--dim)}
+.ew-more{background:none;border:0;padding:.3rem 0 0;color:var(--dim);text-decoration:underline;
+  text-underline-offset:3px;font-size:.85rem;cursor:pointer}
 
 
 /* ── the sibilant hint sheet ──────────────────────────────────────── */
@@ -2150,6 +2161,45 @@ function renderListenList(){
   $("#lq-back").addEventListener("click", renderLanding);
 }
 
+/* The words box at the top of an episode page (2026-12-10). Every headword
+   of the story comes with the episode (listen.py); which of them to show is
+   decided here, per learner, from their own card state:
+     "new"       no approved card yet, or a card they have not met;
+     "learning"  met less than a week ago, or its recognition or listening
+                 card missed in the last fortnight.
+   Anything else they know, and grammar words and names never come at all.
+   Shown before the first listen, like the vocabulary box above a listening
+   exercise in a textbook: it is a list of words, not the text. */
+const EW_NEW_DAYS = 7, EW_MISS_DAYS = 14, EW_SHOWN = 8;
+function wordStatus(w){
+  if (!w.note || !NOTES[w.note]) return "new";
+  const st = cardStates[cardKey(w.note, "recognition")];
+  if (!st) return "new";
+  if (st.introduced != null && today() - st.introduced < EW_NEW_DAYS * MS_DAY) return "learning";
+  /* Misses on the recognition and listening cards only: those are the
+     skills a listening exercise needs. A missed production card counted too
+     at first, and put mieć, brać and pięć in nearly every box. */
+  const since = Date.now() - EW_MISS_DAYS * MS_DAY;
+  const keys = [cardKey(w.note, "recognition"), cardKey(w.note, "listening")];
+  return reviewLog.some(e => e.ts >= since && e.grade === "again" && keys.includes(e.card))
+    ? "learning" : null;
+}
+/* Pure given statusOf, so smoke.mjs can check it. New words first, then the
+   shaky ones, each in story order; capped, with the rest behind a tap. */
+function episodeWordsHtml(ep, statusOf = wordStatus, all = false){
+  const ws = Object.entries(ep.words || {}).map(([h, w]) => [h, w, statusOf(w)]).filter(x => x[2]);
+  if (!ws.length) return "";
+  ws.sort((a, b) => (a[2] === "new" ? 0 : 1) - (b[2] === "new" ? 0 : 1));
+  const shown = all ? ws : ws.slice(0, EW_SHOWN);
+  return `<div class="ew" id="ew"><p class="ew-h">Words you may not know</p><ul class="ew-list">` +
+    shown.map(([h, w, s]) =>
+      `<li><span class="rw" data-h="${esc(h)}">${esc(h)}</span>` +
+      `<span class="ew-g">${esc(w.gloss)}</span>` +
+      `<span class="ew-tag">${s === "new" ? "new" : "still learning"}</span></li>`).join("") +
+    `</ul>${shown.length < ws.length
+      ? `<button class="ew-more" id="ew-more">and ${ws.length - shown.length} more</button>` : ""}</div>`;
+}
+
 function renderEpisode(id){
   const ep = EPISODES.find(e => e.id === id);
   if (!ep) return renderListenList();
@@ -2160,10 +2210,33 @@ function renderEpisode(id){
       <h2 class="lq-title">${esc(ep.title)}</h2>
       <audio id="lq-audio" controls preload="auto" src="${esc(ep.audio)}"></audio>
     </div>
+    <div id="ew-box">${episodeWordsHtml(ep)}</div>
     <div id="lq-gate"></div>
     <div id="lq-qs"></div>
     <div id="lq-text"></div>
-    <button class="lighter" id="lq-back">← all stories</button>`;
+    <button class="lighter" id="lq-back">← all stories</button>
+    <div id="rd-pop" hidden></div>`;
+  /* A tap on a word opens the same sheet as in Reading: the card's picture
+     and recording when there is an approved card, the gloss otherwise. */
+  const pop = $("#rd-pop");
+  let lit = null;
+  const close = () => { pop.hidden = true; if (lit) lit.classList.remove("on"); lit = null; };
+  const wireWords = () => {
+    $("#ew-box").querySelectorAll(".rw").forEach(w => w.addEventListener("click", () => {
+      if (lit) lit.classList.remove("on");
+      lit = w; w.classList.add("on");
+      pop.innerHTML = wordPopHtml(ep, w.dataset.h);
+      pop.hidden = false;
+      wireAudio();
+      pop.querySelector(".rw-x").addEventListener("click", close);
+    }));
+    const more = $("#ew-more");
+    if (more) more.addEventListener("click", () => {
+      $("#ew-box").innerHTML = episodeWordsHtml(ep, wordStatus, true);
+      wireWords();
+    });
+  };
+  wireWords();
   const gate = $("#lq-gate");
   const showGo = () => {
     gate.innerHTML = `<button class="reveal" id="lq-go">Questions</button>`;

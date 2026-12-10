@@ -184,6 +184,57 @@ def questions(path, warn=None):
     return out
 
 
+def episode_words(story):
+    """The words of the story a learner might need glossed, in order of first use.
+
+    For the box at the top of an episode page (2026-12-10). Each headword
+    maps to {"gloss", "note"?}: "note" only when it has an approved card,
+    so the app can judge from the learner's own card state whether it is new
+    to them or still shaky, and show the card's picture and recording on a
+    tap. A word with no approved card yet is "new" to everyone and gets a
+    plain gloss. Names ("-") and grammar words (flashcard: no in vocab.csv)
+    are left out: they are not what the box is for.
+
+    Glosses come from the card, else from reading.FUNCTION_GLOSS, never from
+    vocab.csv's notes column (see the Reading section of CLAUDE.md). A word
+    with neither fails the build, as it does in reading.py.
+    """
+    import csv
+    from reading import FUNCTION_GLOSS, WORD
+    text = story.read_text(encoding="utf-8")
+    body, _, block = text.partition("--- lemmas ---")
+    lemmas = {}
+    for line in block.splitlines():
+        line = line.split("#", 1)[0]
+        if "=" in line:
+            tok, head = (x.strip() for x in line.split("=", 1))
+            lemmas[tok.lower()] = head.rstrip("?").strip()
+    with open(REPO / "deck/vocab.csv", encoding="utf-8") as f:
+        grammar = {r["word"] for r in csv.DictReader(f) if r["flashcard"] == "no"}
+    notes = json.loads((REPO / "deck/notes.json").read_text(encoding="utf-8"))["notes"]
+    cards = {n["word"]: n for n in notes if n.get("kind") != "form"}
+    out, missing = {}, []
+    for m in WORD.finditer(body.split("--- pytania ---")[0]):
+        head = lemmas.get(m.group().lower())
+        if head is None:
+            sys.exit(f"listen: {story.name}: {m.group()!r} is not in the lemma block — run storycheck")
+        if head == "-" or head in grammar or head in out:
+            continue
+        n = cards.get(head)
+        if n and n.get("reviewed"):
+            out[head] = {"gloss": n["gloss"], "note": n["id"]}
+        elif n:
+            out[head] = {"gloss": n["gloss"]}
+        elif head in FUNCTION_GLOSS:
+            out[head] = {"gloss": FUNCTION_GLOSS[head]}
+        else:
+            missing.append(head)
+    if missing:
+        sys.exit(f"listen: {story.name}: no gloss for {', '.join(missing)} — "
+                 "card it or add it to FUNCTION_GLOSS in tools/reading.py")
+    return out
+
+
 def write_index():
     """listen/episodes.json from every story whose mp3 is in listen/. Newest first."""
     eps = []
@@ -199,7 +250,8 @@ def write_index():
         text = [p.strip() for p in body.split("--- pytania ---")[0].strip().split("\n\n")]
         eps.append({"id": slug, "title": title, "date": story.name[:10],
                     "audio": f"listen/{slug}.mp3", "seconds": round(float(dur)),
-                    "text": text, "questions": questions(story)})
+                    "text": text, "questions": questions(story),
+                    "words": episode_words(story)})
     eps.sort(key=lambda e: (e["date"], e["id"]), reverse=True)
     (LISTEN / "episodes.json").write_text(
         json.dumps({"schema": 1, "episodes": eps}, ensure_ascii=False, indent=2) + "\n",

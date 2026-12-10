@@ -562,12 +562,31 @@ audio, not the words.
   single take. `--per-sentence` still exists.
   **`--voice <name>` reads an episode in another voice** (2026-12-02), and
   `listen/voices.json` remembers it per episode, so a later retake keeps it.
-  Episodes 1–7 are River. Changing a finished episode's voice needs
-  `--retake`. Per-character voices in dialogue are not built: a take per
+  Episodes 1–11 are River. Changing a finished episode's voice needs
+  `--retake`. **From episode 12 on, vary the voice** (asked 2026-12-10):
+  not River every time, and not the same voice twice in a row. Pick from
+  `SENTENCE_POOL` in `audio.py`, and say which voice was used when the
+  episode is shown. A voice nobody has heard read a whole minute yet gets
+  extra attention when the teacher listens (Antoni was dropped for sounding
+  aggressive over a minute). Per-character voices in dialogue are not built: a take per
   speaker would bring back the stitched sound the single take replaced.
 - **Own cast: Marek, Ania and their cat.** Not Sven and Ewa. A foreign name
   makes the model switch to English even when pinned to Polish — "Swen" got
   an English W. Reading stories keep their cast; a name on paper is harmless.
+- **A "Words you may not know" box sits under the player** (2026-12-10, the
+  teacher's idea). `listen.py` writes every headword of the story into
+  `episodes.json` with its gloss (from the card, else `FUNCTION_GLOSS`), and
+  the card id when the card is approved. Grammar words and names are left
+  out. The app picks, per learner, the words that are **new** (no approved
+  card yet, or a card they have not met) or **still learning** (met under 7
+  days ago, or the recognition or listening card missed in the last 14 days).
+  New words are listed first, at most 8, with "and N more" behind a tap. A
+  tap opens the Reading word sheet, with the card's picture and recording.
+  It is shown before the first listen, like a textbook's vocabulary box,
+  because it lists words, not the text. A missed production card does not
+  count: it put *mieć* and *brać* in nearly every box. **After approving a
+  card for a word an episode uses, run `listen.py --index`**, or the box
+  keeps offering the plain gloss instead of the card.
 - **Questions only after he has heard it to the end once** (the `ended`
   event, stored as `heard`). Questions read first turn listening into
   keyword-spotting. The player stays above them, sticky, so he can go back.

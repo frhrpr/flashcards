@@ -119,7 +119,7 @@ export { schedule, fuzzDays, FUZZ };
 export { requeue, isPractice, RELEARN_SHORT, RELEARN_LONG, RELEARN_GAP };
 export const relearnSize = () => relearn.size;
 export const setQueue = q => { queue = q; relearn = new Map(); };
-export { renderEpisode, renderListenList, questionsHtml, newStories, listenStates };
+export { renderEpisode, renderListenList, questionsHtml, newStories, listenStates, episodeWordsHtml, wordStatus };
 export const setEpisodes = e => { EPISODES = e; };
 export { renderStory, renderReadList, storyHtml, wordPopHtml, readingStates };
 export const setStories = s => { STORIES = s; };
@@ -434,6 +434,24 @@ try {
   check(!m.state().html.includes('mode urge" id="go-listen"') && m.state().html.includes("go-listen"),
         "a week-old one does not, yet");
   m.setEpisodes(eps);
+  // the words box: every headword carries a gloss, card ids are real, and
+  // grammar words and names never reach it
+  const deckIds = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, "deck/notes.json"), "utf8")).notes.map(n => n.id));
+  check(eps.every(e => e.words && Object.values(e.words).every(w => w.gloss && (!w.note || deckIds.has(w.note)))),
+        "every episode word has a gloss, and any card it names exists");
+  check(eps.every(e => !("i" in e.words) && !("w" in e.words) && !("Marek" in e.words)),
+        "grammar words and names are not in an episode's word list");
+  const big = eps.find(e => Object.keys(e.words).length > 8);
+  const allNew = m.episodeWordsHtml(big, () => "new");
+  check((allNew.match(/<li>/g) || []).length === 8 && allNew.includes("ew-more"),
+        "the words box shows eight, with the rest behind 'and N more'");
+  check((m.episodeWordsHtml(big, () => "new", true).match(/<li>/g) || []).length === Object.keys(big.words).length,
+        "and all of them once expanded");
+  check(m.episodeWordsHtml(big, () => null) === "", "a learner who knows every word gets no box");
+  const mixed = m.episodeWordsHtml(big, w => w === Object.values(big.words)[0] ? "learning" : w === Object.values(big.words)[1] ? "new" : null);
+  check(mixed.indexOf("still learning") > mixed.indexOf(">new<"), "new words come before shaky ones");
+  check(m.wordStatus({ gloss: "x" }) === "new" && m.wordStatus({ gloss: "x", note: "no_such_note" }) === "new",
+        "a word with no approved card counts as new");
   m.renderEpisode(eps[0].id);
   const ep0 = m.state().html;
   check(ep0.includes("<audio") && ep0.includes("lq-gate") && !ep0.includes("lq-opt"),

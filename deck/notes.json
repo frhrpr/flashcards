@@ -18355,6 +18355,44 @@
       ],
       "reviewed": true,
       "image_query": "old man wearing a brimmed hat"
+    },
+    {
+      "id": "zadowolony",
+      "word": "zadowolony",
+      "gloss": "pleased, satisfied",
+      "pos": "adjective",
+      "ipa": "zadɔvɔˈlɔnɨ",
+      "note": "Dutch: tevreden",
+      "back_note": "really happy, overjoyed, is szczęśliwy",
+      "image": "media/img/zadowolony.webp",
+      "image_alt": "a smiling man leaning on his office desk",
+      "image_basis": "sentence",
+      "audio": "media/audio/zadowolony.mp3",
+      "sentence": {
+        "pl": "Jestem zadowolony z nowej pracy.",
+        "en": "I'm pleased with my new job.",
+        "gap": "Jestem ___ z nowej pracy.",
+        "answer": "zadowolony",
+        "answer_lemma": "zadowolony",
+        "audio": "media/audio/zadowolony__sentence.mp3",
+        "voice": "Brian",
+        "speaker": "m",
+        "lemmas": [
+          "być",
+          "zadowolony",
+          "z",
+          "nowy",
+          "praca"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "smiling man satisfied at his office desk",
+      "priority": true
     }
   ]
 }
