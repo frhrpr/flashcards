@@ -155,6 +155,8 @@ try {
         }
         check(out.length > 0 && !out.includes("undefined") && !out.includes("[object"),
               `${n.id} ${type} ${which} renders cleanly`);
+        // The IPA tie bar drew as boxes on Evert's phone (2026-12-11).
+        if (out.includes("\u0361")) check(false, `${n.id} ${type} ${which} shows an IPA tie bar`);
       }
     }
   }
@@ -256,8 +258,8 @@ try {
     const st = m.state();
     const tr = st.earQueue[st.earIdx];
     const out = st.html;
-    check(out.includes("opt-word") && !out.includes("undefined"),
-          `ear ${tr.key} trial renders cleanly`);
+    check(out.includes("opt-word") && !out.includes("undefined") && !out.includes("\u0361"),
+          `ear ${tr.key} trial renders cleanly, no IPA tie bar`);
     // Alternate right and wrong so both feedback paths and both branches of
     // the retirement rule get exercised.
     m.answerEar(st.earIdx % 2 ? tr.other : tr.target);

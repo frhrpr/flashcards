@@ -1375,7 +1375,9 @@ function wireAudio(){
    Polish word and its audio. */
 const pieces = {
   word:    n => `<div class="front">${esc(n.word)}</div>`,
-  ipa:     n => n.ipa ? `<div class="ipa">[${esc(n.ipa)}]</div>` : "",
+  // The tie bar is dropped for display: some phone fonts have no glyph for
+  // U+0361 and draw boxes instead (2026-12-11). notes.json keeps it.
+  ipa:     n => n.ipa ? `<div class="ipa">[${esc(n.ipa.replace(/\u0361/g, ""))}]</div>` : "",
   gloss:   n => `<div class="back">${esc(n.gloss)}</div>`,
   image:   n => n.image
     ? `<img src="${esc(n.image)}" alt="${esc(n.image_alt || "")}">` : "",
@@ -1617,7 +1619,10 @@ function grade(g){
    Burying is not a concern for the same reason: kasa exists as both a
    vocab note and an ear word, but an ear trial never touches `queue`. */
 
-const SOUND_IPA   = { s:"/s/", sz:"/ʂ/", si:"/ɕ/", c:"/t͡s/", cz:"/t͡ʂ/", ci:"/t͡ɕ/" };
+/* No tie bar (t͡ʂ): Evert's phone has no glyph for U+0361 and drew /t□□/,
+   so cz and ć looked the same. Card IPA drops it at display for the same
+   reason (see LAYOUT's ipa). */
+const SOUND_IPA   = { s:"/s/", sz:"/ʂ/", si:"/ɕ/", c:"/ts/", cz:"/tʂ/", ci:"/tɕ/" };
 /* Unused in the app — tools/progress.py parses it out of this file to label
    the rows and columns of the confusion matrix. Deleting it as dead code
    breaks the report, so it lives here next to the sounds it names. */

@@ -86,6 +86,18 @@ small noise after the word, but it was heard and kept.
 as a word. The ear/held clips from `teacher0.wav` moved into `ear/raw/` the same
 day, so the four new pairs went live with two speakers.
 
+## Three pairs out, two to record (2026-12-11)
+
+`czy/ci`, `leci/leczy` and `kosi/koszy` left `SETS`: before i/y the vowel
+differs too ([i] after ś/ć, [ɨ] after sz/cz), so they were never minimal
+pairs. Their clips stay in `ear/raw/` and their `WORDS` entries stay, so every
+`--subset` above still re-cuts correctly. The reading order was regenerated
+the same day, so no take so far was read in the current one.
+
+**Waiting:** `leć/lecz` and `cieszę/czeszę`, to be recorded by Polish
+speakers when the teacher is in Poland (from 2026-12-15). Not yet in
+`WORDS`/`SETS`; add them first, then print the sheet with `ear_split.py`.
+
 ## The order frank2 and alan1 were read in
 
 The reading order was regenerated on 2026-11-22, when four pairs were added

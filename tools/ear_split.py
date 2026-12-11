@@ -345,7 +345,10 @@ def main():
 
     if args.subset:
         want = [w.strip() for w in args.subset.split(",") if w.strip()]
-        bad = [w for w in want if w not in order]
+        # Checked against WORDS, not the order: an old take may name a word
+        # whose pair has since left SETS (czy/ci, leci/leczy, kosi/koszy on
+        # 2026-12-11), and its clips still belong in that word's folder.
+        bad = [w for w in want if w not in spell]
         if bad:
             die(f"unknown word(s): {', '.join(bad)}  (see ear/raw/_WORDS.txt)")
     else:
