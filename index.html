@@ -373,19 +373,23 @@ const SETS = [
   ["nos","nos-acute"],
 
   ["nic","nic-acute"],
-  ["czy","ci"],
   ["car","czar"],
   ["moc","mocz"],
   ["piec","piecz"],
-  ["leci","leczy"],
   ["place","placze"],
   ["owca","owcza"],
 
   ["miec","miecz"],
   ["bic","bicz"],
-  ["basia","basza"],
-  ["kosi","koszy"]
+  ["basia","basza"]
 ];
+/* czy/ci, leci/leczy and kosi/koszy were pairs until 2026-12-11 and are
+   not minimal pairs: ś/ć before a vowel is spelled si/ci and the vowel is
+   [i], while sz/cz are followed by [ɨ], spelled y. So the contrast before
+   i/y always comes with a different vowel, and the vowel gives the answer
+   away. Their WORDS entries stay, so the recordings and the old log entries
+   keep their labels. smoke.mjs fails any pair whose letters around the
+   contrast differ. */
 /* ── end of ear content ───────────────────────────────────────────── */
 
 /* ══════════════════════════════════════════════════════════════════

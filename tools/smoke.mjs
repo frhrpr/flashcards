@@ -116,6 +116,7 @@ export const requested = () => asked;
 export { bankOrder, introducible, interleave, NOTES, openHint, hintOpens, HINT_SETS };
 export { cardRetired, RETIRE_IVL, stats, cardStates };
 export { schedule, fuzzDays, FUZZ };
+export { WORDS };
 export { requeue, isPractice, RELEARN_SHORT, RELEARN_LONG, RELEARN_GAP };
 export const relearnSize = () => relearn.size;
 export const setQueue = q => { queue = q; relearn = new Map(); };
@@ -236,6 +237,16 @@ try {
   check(s0.PAIRS.length > 0, `${s0.PAIRS.length} minimal pairs derived from SETS`);
   check(s0.livePairs.length > 0, `${s0.livePairs.length} of them have recordings`);
   check(s0.PAIRS.every(p => p.length === 2), "every trial is a two-way choice");
+  // A minimal pair differs in the sibilant and nothing else. The letters
+  // around it must match (bar a name's capital), or something else, usually
+  // the vowel, gives the answer away: czy/ci, leci/leczy and kosi/koszy were
+  // live for months like that. Before i/y it cannot be done at all, because
+  // ś/ć take [i] and sz/cz take [ɨ].
+  const around = id => [m.WORDS[id].w[0].toLowerCase(), m.WORDS[id].w[2]].join("|");
+  const notMinimal = s0.PAIRS.filter(([a, b]) => around(a) !== around(b));
+  check(notMinimal.length === 0,
+        "every ear pair differs only in its sibilant" +
+        (notMinimal.length ? `: not ${notMinimal.map(p => p.join("/")).join(", ")}` : ""));
 
   // Drive a whole session: the queue builder, every trial face, grading,
   // the trailing window, and the closing screen.

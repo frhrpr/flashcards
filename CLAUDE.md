@@ -813,13 +813,26 @@ pairs: hear a word, tap which of two you heard.
   `deck/vocab.csv`, so the word count stays honest. They live in `WORDS` and
   `SETS` in `index.html` rather than a JSON file because `ear_build.py` and
   `ear_split.py` parse them straight out of it.
+- **A pair differs in the sibilant and in nothing else.** Same letters
+  before it, same letters after it. The teacher caught three that broke this
+  on 2026-12-11: `czy/ci`, `leci/leczy` and `kosi/koszy`. All three put the
+  contrast before i/y, where it cannot be minimal at all: `ś`/`ć` before a
+  vowel are spelled `si`/`ci` and take [i], while `sz`/`cz` take [ɨ],
+  spelled `y`. So the vowel gives the answer away. `czy/ci` and
+  `leci/leczy` came over with the sibilants repo; `kosi/koszy` was added
+  here on 2026-11-22 and recorded twice before anyone noticed. They are out
+  of `SETS`, and their `WORDS` entries and recordings stay so the old log
+  keeps its labels. `smoke.mjs` now fails any pair whose letters around the
+  contrast differ (a name's capital aside). Test the contrast word-finally
+  (`leć/lecz`) or before another vowel (`cieszę/czeszę`), never before i/y.
 - The old per-browser `localStorage` stats (`pl-sibilants-v1`) were dropped
   rather than migrated — per-browser, modest, and never reached the teacher.
 
 ### Recording new pairs
 
 1. Add the words to `WORDS` and the row to `SETS` in `index.html`. They ship
-   immediately and are skipped until audio exists.
+   immediately and are skipped until audio exists. Only true minimal pairs:
+   see the rule above, which `smoke.mjs` enforces.
 2. `python3 tools/ear_split.py` — rewrites `ear/reading-order.txt`, marking
    what is already recorded and printing the `--subset` line for the rest.
 3. Read the unmarked words into one take, ~1 s of silence between each.
@@ -876,8 +889,10 @@ plus 12 `kind: "form"` conjugation drills. 206 cards across four types
 (66 recognition, 66 listening, 62 production, 12 form); four notes carry no
 `production` card (see the gloss-collision rule above).
 
-Ear training holds **24 minimal pairs** derived from 18 contrast sets, every
-one recorded by two speakers (Alan and Frank; see `ear/takes/README.md`).
+Ear training holds **25 minimal pairs** derived from 19 contrast sets, all
+recorded by Alan, Frank and Mikołaj, some with TTS voices too (see
+`ear/takes/README.md`). Three pairs were taken out on 2026-12-11 for not
+being minimal (see the rule under Ear training).
 The c/cz/ć pairs were recorded on 2026-08-24 — this line said otherwise until
 2026-10-25 and sent a reminder about them round for two months.
 
