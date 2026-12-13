@@ -613,6 +613,12 @@ audio, not the words.
   a student who keeps up never sees it. Evert had left 5–7 unopened for
   weeks behind the plain tile. Reading does not get it, by the teacher's
   choice, because he reads the stories on the PDFs he is sent.
+  **And once, ever, a note says it out loud** (`nudgeListening`,
+  2026-12-13, the teacher's request): on the first landing with an overdue
+  episode, a sheet says how many stories are waiting, "no pressure", with
+  Take a look / Maybe later. It is recorded in a top-level `nudges: {listen:
+  ts}` field when shown, so it never comes back on a reload or another device.
+  Peek and test sessions show it without recording it.
 - **Stepped up a little on 2026-11-23** (episode 6), at the teacher's
   request: about 140 words and 70 seconds instead of 75 and 50, sentences
   joined with *bo, ale, więc, kiedy*, three options per question, some

@@ -2924,7 +2924,8 @@
         "production",
         "listening"
       ],
-      "reviewed": true
+      "reviewed": true,
+      "priority": true
     },
     {
       "id": "rok",
@@ -12211,7 +12212,8 @@
         "production",
         "listening"
       ],
-      "reviewed": true
+      "reviewed": true,
+      "priority": true
     },
     {
       "id": "chory",
@@ -13650,7 +13652,8 @@
         "production",
         "listening"
       ],
-      "reviewed": true
+      "reviewed": true,
+      "priority": true
     },
     {
       "id": "odwiedzac",
@@ -17695,7 +17698,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "grandmother arriving at a train station with a suitcase"
+      "image_query": "grandmother arriving at a train station with a suitcase",
+      "priority": true
     },
     {
       "id": "dziewczynka",
@@ -17800,7 +17804,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "mother cooking soup in a kitchen"
+      "image_query": "mother cooking soup in a kitchen",
+      "priority": true
     },
     {
       "id": "tata",
@@ -18010,7 +18015,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "man swimming laps in an indoor pool"
+      "image_query": "man swimming laps in an indoor pool",
+      "priority": true
     },
     {
       "id": "ostatni",

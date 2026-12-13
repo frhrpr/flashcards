@@ -66,6 +66,7 @@ const allCards = ${JSON.stringify(deck.notes.flatMap(n =>
   (n.cards || []).map(c => `${n.id}__${c}`)))};
 let cardStates = {}, reviewLog = [], fresh = [], lockedCount = 0;
 let earStates = {}, doneDays = {}, hintOpens = {}, listenStates = {}, readingStates = {};
+let nudges = {};
 let queue = [], current = null, revealed = false, writeError = null, earLoadError = null;
 const dueCards = [];
 let vocabLight = false;
@@ -122,6 +123,8 @@ export const relearnSize = () => relearn.size;
 export const setQueue = q => { queue = q; relearn = new Map(); };
 export { renderEpisode, renderListenList, questionsHtml, newStories, listenStates, episodeWordsHtml, wordStatus };
 export const setEpisodes = e => { EPISODES = e; };
+export { nudgeListening };
+export const setNudges = v => { nudges = v; };
 export { renderStory, renderReadList, storyHtml, wordPopHtml, readingStates };
 export const setStories = s => { STORIES = s; };
 export { unlocked, UNLOCK_REPS, extraPlan };
@@ -446,6 +449,19 @@ try {
   m.renderLanding();
   check(!m.state().html.includes('mode urge" id="go-listen"') && m.state().html.includes("go-listen"),
         "a week-old one does not, yet");
+  // the once-ever listening note
+  check(m.nudgeListening() === null, "no listening note when nothing is over a week old");
+  m.setEpisodes(aged(8));
+  const nudge = m.nudgeListening();
+  check(nudge && nudge.innerHTML.includes("1 short listening story") === false &&
+        nudge.innerHTML.includes("A short listening story is") && nudge.innerHTML.includes("No pressure"),
+        "an overdue episode brings the listening note");
+  check(m.nudgeListening() === null, "and it is shown only once");
+  m.setNudges({});
+  m.setEpisodes([...aged(8), { ...eps[0], id: "x2", date: iso(Date.now()) }]);
+  check((m.nudgeListening() || {}).innerHTML.includes("2 short listening stories are"),
+        "the note counts every unfinished episode, not only the old ones");
+  m.setNudges({});
   m.setEpisodes(eps);
   // the words box: every headword carries a gloss, card ids are real, and
   // grammar words and names never reach it

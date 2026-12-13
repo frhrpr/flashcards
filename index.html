@@ -712,6 +712,8 @@ let listenStates = {};
 let readingStates = {};
 /* Per-profile choices from the settings sheet. Only `newWords` so far. */
 let settings = {};
+/* One-off notes already shown, by name: {listen: ts}. See nudgeListening. */
+let nudges = {};
 let docExists = false;
 try {
   const snap = await getDoc(docRef);
@@ -725,6 +727,7 @@ try {
   listenStates = docExists ? (snap.data().listen || {}) : {};
   readingStates = docExists ? (snap.data().reading || {}) : {};
   settings  = docExists ? (snap.data().settings || {}) : {};
+  nudges    = docExists ? (snap.data().nudges || {}) : {};
 } catch (e) {
   showError("Couldn't reach Firestore.\n\n" + e.message +
     "\n\nCheck: the config is correct, Firestore is enabled, and the\n" +
@@ -999,7 +1002,7 @@ async function firstWrite(){
   await write.set(docRef, {
     cards: cardStates, ear: earStates, done: doneDays, hints: hintOpens,
     extra: extraRuns, listen: listenStates, reading: readingStates,
-    settings, log: reviewLog, logBytes: logBytes(), updated: Date.now()
+    settings, nudges, log: reviewLog, logBytes: logBytes(), updated: Date.now()
   });
   docExists = true;
 }
@@ -2137,6 +2140,47 @@ const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 // and the questions are Polish.
 const newStories = n => `${n} new ${n === 1 ? "story" : "stories"}`;
 
+/* A one-off note on the landing, once per profile ever (the teacher's
+   request, 2026-12-13): when an episode has sat unfinished for over a week,
+   say so out loud, kindly, once. The green tile keeps saying it quietly
+   afterwards. Recorded in the top-level `nudges` field when shown, not when
+   dismissed, so a reload or his other device never shows it twice. A peek
+   or test session shows it but records nothing. Returns the sheet so
+   smoke.mjs can read it. */
+function nudgeListening(){
+  if (nudges.listen || !EPISODES.some(epOverdue)) return null;
+  const n = EPISODES.filter(epNew).length;
+  nudges = { ...nudges, listen: Date.now() };
+  if (!READ_ONLY) {
+    writeChain = writeChain
+      .then(() => docExists
+        ? write.update(docRef, "nudges", nudges, "updated", Date.now())
+        : firstWrite())
+      .then(() => { writeError = null; })
+      .catch(e => { writeError = e; console.error("save failed", e); })
+      .finally(renderWarning);
+  }
+  const el = document.createElement("div");
+  el.className = "sheet";
+  el.innerHTML = `
+    <div class="sheet-in">
+      <h3>Listening</h3>
+      <p>${n === 1 ? "A short listening story is" : `${n} short listening stories are`}
+      waiting for you. Each one is about a minute: you listen, then answer a few
+      questions.</p>
+      <p>Have a listen whenever you feel like it. No pressure!</p>
+      <button class="close" id="nudge-go">Take a look</button>
+      <button class="lighter" id="nudge-later">Maybe later</button>
+    </div>`;
+  document.body.appendChild(el);
+  el.querySelector("#nudge-later").addEventListener("click", () => el.remove());
+  el.querySelector("#nudge-go").addEventListener("click", () => {
+    el.remove();
+    renderListenList();
+  });
+  return el;
+}
+
 function setListen(id, patch){
   listenStates[id] = { ...epState(id), ...patch };
   if (READ_ONLY) return;
@@ -2658,6 +2702,7 @@ if (migrated && docExists && !READ_ONLY) {
 }
 
 renderLanding();
+nudgeListening();
 </script>
 </body>
 </html>

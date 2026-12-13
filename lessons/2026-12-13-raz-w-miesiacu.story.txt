@@ -1,0 +1,215 @@
+Raz w miesiącu
+
+Raz w miesiącu Sven i jego przyjaciel Kuba jeżdżą razem na basen. Kuba ma samochód, więc to on zawsze przyjeżdża do Svena.
+
+W sobotę Sven czeka z torbą na ulicy, ale Kuba nie przyjeżdża. Sven dzwoni do niego, ale Kuba nie odpowiada. Sven dzwoni jeszcze raz i jeszcze raz. Nic.
+
+Sven idzie do kuchni, gdzie Ewa pije kawę.
+
+— Kuba nie odpowiada — mówi Sven. — To dziwne. Czuję, że coś jest nie tak.
+
+— Może jeszcze śpi — odpowiada Ewa. — Jest sobota.
+
+— Nie, Kuba zawsze wstaje rano, też w niedzielę.
+
+— Kuba to dobry człowiek, ale trochę dziwny — mówi Ewa.
+
+Sven nie chce czekać. Idzie na przystanek i jedzie tramwajem do Kuby. Tramwaj jedzie dwadzieścia minut, a Sven dzwoni i dzwoni. Kuba nie odpowiada. Z przystanku Sven biegnie do jego domu.
+
+Sven dzwoni do drzwi, ale nikt nie otwiera. Wtedy słyszy muzykę. Gra bardzo głośno. Drzwi nie są zamknięte, więc Sven wchodzi.
+
+Kuba stoi w kuchni i myje okno. Muzyka gra tak głośno, że Kuba nic nie słyszy. Sven krzyczy jeszcze raz, bardzo głośno, i wtedy Kuba go widzi.
+
+— Sven! Co ty tutaj robisz?
+
+— Jak to co? Basen! Dzwonię do ciebie od godziny!
+
+— Przepraszam! Jutro przychodzi moja mama, więc myję okna. A mój telefon… nie wiem, gdzie jest. Szukam go od rana, ale nie mogę go znaleźć.
+
+— To łatwe — mówi Sven. — Ja dzwonię, a my słuchamy.
+
+Sven dzwoni. Najpierw jest cicho. Potem Sven i Kuba słyszą telefon, ale bardzo cicho. Nie ma go w pokoju. Nie ma go w łazience. Sven otwiera lodówkę. Telefon leży tam i jest bardzo zimny.
+
+Sven się śmieje. Kuba też.
+
+Kuba chce jeszcze włączyć muzykę i myć okno, ale Sven mówi:
+
+— Nie! Okno może czekać. Jedziemy na basen!
+
+Na basenie Kuba pływa szybko, a Sven nie tak szybko, ale są zadowoleni. A telefon Kuby jest w samochodzie, w torbie. Nie w lodówce.
+
+--- pytania ---
+
+Dlaczego to Kuba zawsze przyjeżdża do Svena? | *bo Sven nie ma samochodu | bo Kuba mieszka blisko basenu | bo Sven nie lubi tramwaju
+Dlaczego Sven czuje, że coś jest nie tak? | *bo Kuba zwykle odpowiada od razu, a dzisiaj nie | bo Kuba jeszcze śpi | bo Ewa jest zła
+[order] Ewa myśli, że Kuba jeszcze śpi. | *prawda | nieprawda | nie wiemy
+Jak Sven jedzie do Kuby? | *najpierw tramwajem, potem biegnie | samochodem Kuby | tylko biegnie
+Dlaczego Kuba nie słyszy, kiedy Sven dzwoni do drzwi? | *bo w kuchni muzyka gra bardzo głośno | bo jest w łazience | bo jeszcze śpi
+Dlaczego Kuba myje okna w sobotę rano? | *bo jutro przychodzi do niego mama | bo nie chce jechać na basen | bo okno jest bardzo duże
+Gdzie jest telefon Kuby? | *w lodówce | w pokoju | w łazience
+Kto na basenie pływa szybko? | *Kuba | Sven | Ewa
+
+--- lemmas ---
+Raz = raz
+w = w
+miesiącu = miesiąc
+Sven = -
+i = i
+jego = jego
+przyjaciel = przyjaciel
+Kuba = -
+jeżdżą = jeździć
+razem = razem
+na = na
+basen = basen
+ma = mieć
+samochód = samochód
+więc = więc
+to = to
+on = on
+zawsze = zawsze
+przyjeżdża = przyjeżdżać
+do = do
+Svena = -
+sobotę = sobota
+czeka = czekać
+z = z
+torbą = torba
+ale = ale
+nie = nie
+dzwoni = dzwonić
+niego = on
+ulicy = ulica
+nie = nie
+odpowiada = odpowiadać
+jeszcze = jeszcze
+Nic = nic
+idzie = iść
+kuchni = kuchnia
+gdzie = gdzie
+Ewa = -
+pije = pić
+kawę = kawa
+mówi = mówić
+dziwne = dziwny
+Czuję = czuć
+że = że
+coś = coś
+jest = być
+tak = tak
+Może = może
+śpi = spać
+sobota = sobota
+Wstaje = wstawać
+bardzo = bardzo
+niedzielę = niedziela
+dobry = dobry
+człowiek = człowiek
+trochę = trochę
+dziwny = dziwny
+chce = chcieć
+czekać = czekać
+przystanek = przystanek
+jedzie = jechać
+tramwajem = tramwaj
+Kuby = -
+Tramwaj = tramwaj
+dwadzieścia = dwadzieścia
+minut = minuta
+a = a
+przystanku = przystanek
+biegnie = biec
+domu = dom
+drzwi = drzwi
+nikt = nikt
+otwiera = otwierać
+Wtedy = wtedy
+słyszy = słyszeć
+muzykę = muzyka
+są = być
+zamknięte = zamknięty
+wchodzi = wchodzić
+stoi = stać
+myje = myć
+okno = okno
+Muzyka = muzyka
+gra = grać
+głośno = głośno
+krzyczy = krzyczeć
+go = on
+widzi = widzieć
+Co = co
+ty = ty
+tutaj = tutaj
+robisz = robić
+Jak = jak
+Dzwonię = dzwonić
+ciebie = ty
+od = od
+godziny = godzina
+Przepraszam = przepraszam
+Jutro = jutro
+przychodzi = przychodzić
+moja = mój
+mama = mama
+myję = myć
+okna = okno
+mój = mój
+telefon = telefon
+wiem = wiedzieć
+Szukam = szukać
+rana = rano
+mogę = móc
+znaleźć = znaleźć
+łatwe = łatwy
+Ja = ja
+my = my
+słuchamy = słuchać
+Najpierw = najpierw
+cicho = cicho
+Potem = potem
+słyszą = słyszeć
+pokoju = pokój
+łazience = łazienka
+lodówkę = lodówka
+leży = leżeć
+tam = tam
+się = się
+śmieje = śmiać się
+też = też
+włączyć = włączyć
+myć = myć
+Jedziemy = jechać
+basenie = basen
+pływa = pływać
+szybko = szybko
+zadowoleni = zadowolony
+samochodzie = samochód
+torbie = torba
+lodówce = lodówka
+Dlaczego = dlaczego
+bo = bo
+samochodu = samochód
+mieszka = mieszkać
+blisko = blisko
+basenu = basen
+lubi = lubić
+tramwaju = tramwaj
+czuje = czuć
+zwykle = zwykle
+razu = raz
+dzisiaj = dzisiaj
+zła = zły
+myśli = myśleć
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+samochodem = samochód
+kiedy = kiedy
+rano = rano
+jechać = jechać
+duże = duży
+Kto = kto
+pytania = pytanie
+zimny = zimny
+tylko = tylko
