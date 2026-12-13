@@ -1,5 +1,3 @@
-Raz w miesiącu
-
 Raz w miesiącu Sven i jego przyjaciel Kuba jeżdżą razem na basen. Kuba ma samochód, więc to on zawsze przyjeżdża do Svena.
 
 W sobotę Sven czeka z torbą na ulicy, ale Kuba nie przyjeżdża. Sven dzwoni do niego, ale Kuba nie odpowiada. Sven dzwoni jeszcze raz i jeszcze raz. Nic.
@@ -37,6 +35,20 @@ Kuba chce jeszcze włączyć muzykę i myć okno, ale Sven mówi:
 — Nie! Okno może czekać. Jedziemy na basen!
 
 Na basenie Kuba pływa szybko, a Sven nie tak szybko, ale są zadowoleni. A telefon Kuby jest w samochodzie, w torbie. Nie w lodówce.
+
+Jest wieczór, ale Ewa ma dużo pracy. :: Ewa / ? / pracować → Ewa jeszcze pracuje.
+Jest późno rano. Ewa dzwoni do Svena. :: ty / ? / spać? → (…)
+Jest słońce. :: deszcz / ? / padać → (…)
+Sven czeka i czeka na przystanku, ale… :: tramwaj / ? / jechać → (…)
+Kuba może iść na basen, bo… :: okno / ? / być / czysty → (…)
+Babcia Kuby jest bardzo stara, ale… :: ona / ? / jeździć / na rowerze → (…)
+— Idziemy jeść? — Nie… :: ja / ? / być / głodny → (…)
+Dziadek jest stary i zmęczony, więc… :: on / ? / pracować → (…)
+— Masz telefon? — Tak… :: ja / ? / mieć / telefon → (…)
+Sven czeka na basenie, ale… :: Kuba / ? / myć / okno → (…)
+Sven dzwoni do Kuby, ale… :: Kuba / ? / odpowiadać → (…)
+Ewa wstaje i idzie do kuchni. :: Sven / ? / pić / kawa → (…)
+Sven i Ewa mają teraz samochód, więc… :: oni / ? / jeździć / tramwaj → (…)
 
 --- pytania ---
 
@@ -213,3 +225,35 @@ Kto = kto
 pytania = pytanie
 zimny = zimny
 tylko = tylko
+Babcia = babcia
+Dziadek = dziadek
+Idziemy = iść
+Masz = mieć
+być = być
+czysty = czysty
+deszcz = deszcz
+dużo = dużo
+głodny = głodny
+iść = iść
+jeść = jeść
+jeździć = jeździć
+kawa = kawa
+mają = mieć
+mieć = mieć
+odpowiadać = odpowiadać
+ona = ona
+oni = oni
+padać = padać
+pić = pić
+pracować = pracować
+pracuje = pracować
+pracy = praca
+późno = późno
+rowerze = rower
+spać = spać
+stara = stary
+stary = stary
+słońce = słońce
+teraz = teraz
+wieczór = wieczór
+zmęczony = zmęczony
