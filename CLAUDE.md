@@ -49,6 +49,8 @@ tools/listen.py     listening episodes: story file → listen/<slug>.mp3 + liste
 tools/reading.py    reading stories: story files → read/stories.json
 listen/             episode mp3s and episodes.json — generated, do not edit
 read/stories.json   reading stories for the app — generated, do not edit
+read/books.json     book parts for the app — generated, do not edit
+book/<id>/          a novel retold in parts: see book/README.md
 out/                sheets, PDFs, review/progress pages, image inbox — gitignored
 ```
 
@@ -655,6 +657,36 @@ live before they had seen it. The tool prints what is waiting.
 - The story on screen ends at the questions or at the first paragraph with
   a `(…)` gap: lesson files carry their gap exercises after the text, and
   those are for paper.
+
+## Books
+
+Added 2026-12-13, for a learner who found the stories too easy: *Kariera
+Nikodema Dyzmy* (Dołęga-Mostowicz, 1932, public domain), retold part by part
+at A2–B1 on its own tile, which every profile sees. How to add a part is in
+`book/README.md`. The decisions, all the teacher's:
+
+- **Public domain only.** A simplified retelling is a derivative work
+  (*opracowanie*), and this site is public. In 2026 that means an author who
+  died in 1955 or earlier.
+- **Harder on purpose**: past tense, many new words, natural Polish. So
+  storycheck's new-word errors are expected here. It still maps every token,
+  and that mapping is the tap gloss. No audio. Book words do not become cards
+  (not yet, anyway).
+- **Parts of about 600–800 words**, two per original chapter, eight questions
+  each. The teacher sets the release pace. A part goes live only once its id
+  is in `read/approved.txt`.
+- **Nothing unpleasant is cut.** Mańka's trade, Walenty's remark about Jews:
+  part of the value is seeing how people thought then. Context goes in a
+  one-off English **introduction** and in **notes** (`notes.txt`, a dotted
+  word with *, read on a tap). There are at most two or three notes per part,
+  only where a reader today would misread the passage. They are factual, with
+  no moral, and they name a prejudice as a prejudice. The original's names
+  are kept.
+- **A glossary per book**, growing part by part. It wins over a card's gloss
+  because the book uses other senses, and then shows no card picture.
+- Progress is saved under `reading` by part id, exactly as for a story.
+  `smoke.mjs` builds every part, approved or not, through
+  `reading.py --books-all`.
 
 ## Story questions
 

@@ -143,7 +143,7 @@ def copied_run(answer, story_text, n=COPY_RUN):
     return None
 
 
-def questions(path, warn=None):
+def questions(path, warn=None, dated=None):
     """One per line: question | option | *right option | option. Exactly one
     star per line, at least two options, or this refuses.
 
@@ -156,7 +156,8 @@ def questions(path, warn=None):
     if "--- pytania ---" not in body:
         return []
     story, qpart = body.split("--- pytania ---", 1)
-    new_rules = path.name[:10] >= RULES_FROM
+    # Book parts carry no date in their file name; reading.py passes one.
+    new_rules = (dated or path.name[:10]) >= RULES_FROM
     out = []
     for line in qpart.strip().splitlines():
         if not line.strip():

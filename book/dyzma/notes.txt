@@ -1,0 +1,6 @@
+# Context notes, one per line: part file stem | word as it appears in the text | note.
+# The note is attached to the first occurrence of that word in the part.
+# English, factual, two or three per part at most; show every new one to the teacher.
+01a | książeczki | In Poland at the time, prostitution was legal but controlled. A registered woman had to carry a health booklet, a książeczka, with the dates of her medical checks. Without it she could be arrested. Walentowa is hinting that Mańka pays the family's rent this way: to złapać gościa is to find a client.
+01a | Żydów | Many of the traders at the Kercelak market, especially those buying and selling second-hand clothes, were Jewish. They did not work on Saturday, the Jewish Sabbath. Swoi, "our own people", means Christian Poles. Dividing people like this into "us" and "them" was normal then: Jews had lived in Poland for centuries, but many Poles still saw them as outsiders, and hostility towards them grew during the 1930s.
+01b | frenologię | Phrenology was a 19th-century idea that a person's character can be read from the shape of their skull. By the 1930s scientists had long rejected it, so the minister is judging Dyzma by his jaw on the strength of nonsense. The drunk colonel mishears it as chronologia, the order of dates in time, and wonders what dates have to do with character.

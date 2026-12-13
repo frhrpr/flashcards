@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Reading stories for the app: story files → read/stories.json.
+"""Reading stories for the app: story files → read/stories.json, and
+books told in parts (book/<id>/) → read/books.json.
 
-    python3 tools/reading.py          # rebuild the list
+    python3 tools/reading.py          # rebuild the list, and read/books.json
+    python3 tools/reading.py --books-all   # every book part, approved or not, to stdout
 
 Every story file in lessons/ dated FIRST or later that has a `--- pytania ---`
 section AND whose id is listed in read/approved.txt goes in, listening
@@ -101,7 +103,11 @@ def glosses():
     return look
 
 
-def build(story, look):
+def build(story, look, sid=None, title=None, date=None, notes=None):
+    """One story as the app wants it. A book part passes its own id, title
+    and date (its file name carries none) and its context notes, a list of
+    (word, text): each note is attached to the first token spelled like its
+    word, as a third element on that segment, an index into "notes"."""
     text = story.read_text(encoding="utf-8")
     body, _, block = text.partition("--- lemmas ---")
     lemmas = {}
@@ -140,20 +146,129 @@ def build(story, look):
     if missing:
         sys.exit(f"reading: {story.name}: no gloss for {', '.join(missing)} — "
                  "add it to FUNCTION_GLOSS")
-    qs = questions(story)
+    qs = questions(story, dated=date)
     if not qs:
         sys.exit(f"reading: {story.name}: no questions")
-    return {"id": story_id(story), "title": title_of(story), "date": story.name[:10],
-            "paras": paras, "words": words, "questions": qs}
+    out = {"id": sid or story_id(story), "title": title or title_of(story),
+           "date": date or story.name[:10], "paras": paras, "words": words,
+           "questions": qs}
+    if notes:
+        segs = [s for p in paras for s in p if len(s) == 2]
+        for i, (word, _) in enumerate(notes):
+            hit = next((s for s in segs if s[0].lower() == word.lower()
+                        and len(s) == 2), None)
+            if hit is None:
+                sys.exit(f"reading: {story.name}: note on {word!r}, but no such word "
+                         "in the text (names cannot carry a note)")
+            hit.append(i)
+        out["notes"] = [text for _, text in notes]
+    return out
 
 
 def story_id(path):
     return re.sub(r"^\d{4}-\d{2}-\d{2}-(homework-)?", "", path.name.replace(".story.txt", ""))
 
 
+# ── books ────────────────────────────────────────────────────────────
+# A book is a public-domain novel retold in parts, one folder under book/
+# (see book/README.md). Its parts are story files in the usual format, with a
+# glossary that grows part by part and context notes in notes.txt. A part goes
+# live only when its id ("dyzma-01a") is in read/approved.txt, like a story.
+BOOKS = ROOT / "book"
+BOOKS_OUT = ROOT / "read" / "books.json"
+
+
+def _lines(path):
+    """Non-blank, non-comment lines, split on " | "."""
+    out = []
+    for n, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip() or raw.lstrip().startswith("#"):
+            continue
+        parts = [x.strip() for x in raw.split(" | ")]
+        if any(not x for x in parts):
+            sys.exit(f"reading: {path.relative_to(ROOT)}:{n}: empty field: {raw!r}")
+        out.append((n, parts))
+    return out
+
+
+def book_glossary(folder):
+    """headword -> gloss. Wins over a card's gloss: a book uses words in senses
+    the cards do not (drogi is "dear" in Panie drogi, not "expensive"), and a
+    card's picture would then show the wrong one, so an entry here shows none."""
+    path, gl = folder / "glossary.txt", {}
+    for n, parts in _lines(path):
+        if len(parts) != 2:
+            sys.exit(f"reading: {path.relative_to(ROOT)}:{n}: want 'headword | gloss'")
+        if parts[0] in gl:
+            sys.exit(f"reading: {path.relative_to(ROOT)}:{n}: {parts[0]!r} twice")
+        gl[parts[0]] = parts[1]
+    return gl
+
+
+def book_notes(folder):
+    """part stem -> [(word, note text)], in file order."""
+    path, notes = folder / "notes.txt", {}
+    if not path.exists():
+        return notes
+    for n, parts in _lines(path):
+        if len(parts) != 3:
+            sys.exit(f"reading: {path.relative_to(ROOT)}:{n}: want 'part | word | note'")
+        notes.setdefault(parts[0], []).append((parts[1], parts[2]))
+    return notes
+
+
+def build_book(folder, look, approved, everything=False):
+    """The book with its approved parts, or every part with everything=True
+    (smoke.mjs and the preview use that; read/books.json never does)."""
+    meta = json.loads((folder / "book.json").read_text(encoding="utf-8"))
+    gl, notes = book_glossary(folder), book_notes(folder)
+
+    def look_book(head):
+        return {"gloss": gl[head]} if head in gl else look(head)
+
+    intro = [p.strip() for p in (folder / "intro.txt").read_text(encoding="utf-8")
+             .split("\n\n") if p.strip()]
+    stems = [Path(pt["file"]).name.replace(".story.txt", "") for pt in meta["parts"]]
+    stray = set(notes) - set(stems)
+    if stray:
+        sys.exit(f"reading: {folder.name}/notes.txt names parts that do not exist: {sorted(stray)}")
+    parts, used = [], set()
+    for i, (pt, stem) in enumerate(zip(meta["parts"], stems), 1):
+        sid = f"{folder.name}-{stem}"
+        if not everything and sid not in approved:
+            print(f"  waiting for approval, not published: {sid}")
+            continue
+        part = build(folder / pt["file"], look_book, sid=sid, title=pt["title"],
+                     date="9999-12-31", notes=notes.get(stem))
+        del part["date"]
+        part.update({"n": i, "chapter": pt["chapter"]})
+        used |= set(part["words"])
+        parts.append(part)
+    if everything:
+        unused = sorted(set(gl) - used)
+        if unused:
+            print(f"  {folder.name}/glossary.txt: not used by any part: {', '.join(unused)}",
+                  file=sys.stderr)
+    return {"id": folder.name, "title": meta["title"], "author": meta["author"],
+            "year": meta["year"], "intro": intro, "parts": parts}
+
+
+def all_books(look, approved, everything=False):
+    books = [build_book(f, look, approved, everything)
+             for f in sorted(BOOKS.iterdir()) if (f / "book.json").exists()] \
+        if BOOKS.exists() else []
+    return [b for b in books if b["parts"]]
+
+
 def main():
     look = glosses()
     approved = {l.split("#")[0].strip() for l in APPROVED.read_text(encoding="utf-8").splitlines()} - {""}
+    if "--books-all" in sys.argv:
+        # Every part, approved or not, as JSON on stdout: for smoke.mjs and a
+        # local preview. Never written to read/.
+        json.dump({"schema": 1, "books": all_books(look, approved, everything=True)},
+                  sys.stdout, ensure_ascii=False)
+        return 0
     cands = [s for s in sorted((ROOT / "lessons").glob("*.story.txt"))
              if s.name[:10] >= FIRST and "-sluchanie-" not in s.name
              and "--- pytania ---" in s.read_text(encoding="utf-8")]
@@ -173,6 +288,21 @@ def main():
         print(f"  {s['date']}  {s['title']:<14} {n} words, {len(s['words'])} headwords, "
               f"{len(s['questions'])} questions")
     print(f"wrote {OUT.relative_to(ROOT)} ({len(stories)} stories)")
+
+    books = all_books(look, approved)
+    clash = {p["id"] for b in books for p in b["parts"]} & set(ids)
+    if clash:
+        sys.exit(f"reading: book part ids clash with story ids: {sorted(clash)}")
+    BOOKS_OUT.write_text(json.dumps({"schema": 1, "books": books}, ensure_ascii=False,
+                                    indent=1) + "\n", encoding="utf-8")
+    for b in books:
+        for pt in b["parts"]:
+            n = sum(len(x) >= 2 for p in pt["paras"] for x in p)
+            print(f"  {b['id']} {pt['n']:>2}. {pt['title']:<16} {n} words, "
+                  f"{len(pt['words'])} headwords, {len(pt.get('notes', []))} notes, "
+                  f"{len(pt['questions'])} questions")
+    print(f"wrote {BOOKS_OUT.relative_to(ROOT)} ({len(books)} books, "
+          f"{sum(len(b['parts']) for b in books)} parts)")
     return 0
 
 

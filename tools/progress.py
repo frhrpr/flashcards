@@ -654,6 +654,12 @@ def report_reading(reading):
     if not path.exists():
         return
     stories = json.loads(path.read_text(encoding="utf-8"))["stories"]
+    # Book parts are saved under `reading` like stories; list them after.
+    books = ROOT / "read/books.json"
+    if books.exists():
+        for b in json.loads(books.read_text(encoding="utf-8"))["books"]:
+            stories += [{**pt, "title": f"{b['id']} {pt['n']}. {pt['title']}"}
+                        for pt in b["parts"]]
     if not stories:
         return
     print("\n  reading (first answers only; tapped words, most first)")

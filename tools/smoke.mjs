@@ -12,6 +12,7 @@
  * cannot drift from the app. If the markers move, this fails loudly.
  */
 import fs from "fs";
+import { execFileSync } from "child_process";
 import path from "path";
 import { fileURLToPath } from "url";
 
@@ -127,6 +128,8 @@ export { nudgeListening };
 export const setNudges = v => { nudges = v; };
 export { renderStory, renderReadList, storyHtml, wordPopHtml, readingStates };
 export const setStories = s => { STORIES = s; };
+export { renderBook, renderBookIntro };
+export const setBooks = b => { BOOKS = b; };
 export { unlocked, UNLOCK_REPS, extraPlan };
 export { typicalSession, catchUp, CATCHUP_RATIO, reviewLog };
 export const forgetPreloads = () => { preloaded.clear(); asked.length = 0; };
@@ -534,6 +537,61 @@ try {
         "with everything done, reading stays a tile, finished-looking but tappable");
   for (const st of sts) delete m.readingStates[st.id];
   m.setStories([]);
+
+  // ── books ───────────────────────────────────────────────────────
+  // Every part, approved or not, built by the real tool: a draft part that
+  // will not render should fail here, before anyone approves it.
+  const books = JSON.parse(execFileSync("python3", [path.join(ROOT, "tools/reading.py"), "--books-all"],
+                                        { encoding: "utf8" })).books;
+  const parts = books.flatMap(b => b.parts);
+  check(books.length > 0 && parts.length > 0, "at least one book with parts builds");
+  check(parts.every(pt => pt.questions.length && pt.questions.every(q =>
+          q.options.length >= 2 && q.answer >= 0 && q.answer < q.options.length)),
+        "every book part has questions with answers inside their options");
+  check(parts.every(pt => pt.paras.every(p => p.every(([, h]) => !h || (pt.words[h] && pt.words[h].gloss)))),
+        "every tappable word in a book has a gloss");
+  check(!parts.some(pt => sts.some(st => st.id === pt.id)), "book part ids never clash with story ids");
+  check(books.every(b => b.intro.length && b.parts.every((pt, i) => pt.n === i + 1)),
+        "every book has an introduction and its parts are numbered in order");
+  for (const pt of parts) {
+    const html = m.storyHtml(pt);
+    const marked = (html.match(/class="rw nt"/g) || []).length;
+    check(marked === (pt.notes || []).length,
+          `${pt.id}: each context note is marked once in the text (${marked} of ${(pt.notes || []).length})`);
+    check((html.match(/class="rw/g) || []).length === pt.paras.flat().filter(([, h]) => h).length,
+          `${pt.id}: one tappable span per word, noted or not`);
+  }
+  const noted = parts.find(pt => pt.notes && pt.notes.length);
+  if (noted) {
+    const [t, h, k] = noted.paras.flat().find(s => s.length === 3);
+    const withNote = m.wordPopHtml(noted, h, String(k));
+    check(withNote.includes("rw-note") && withNote.includes(noted.notes[k].slice(0, 30).replace(/"/g, "&quot;")),
+          "tapping a marked word shows its note under the gloss");
+    check(!m.wordPopHtml(noted, h).includes("rw-note"), "an unmarked tap shows no note");
+  }
+  m.setBooks(books);
+  m.renderLanding();
+  check(m.state().html.includes(`go-book-${books[0].id}`) && /\d new parts?</.test(m.state().html),
+        "landing offers a book with unread parts as a tile");
+  m.renderBook(books[0].id);
+  const bk = m.state().html;
+  check(bk.includes("read this first") && books[0].parts.every(pt => bk.includes(`data-st="${pt.id}"`)),
+        "a book's contents put the introduction first and list every part");
+  m.renderBookIntro(books[0].id);
+  check(m.state().html.includes("Start reading") && m.state().html.includes("bk-intro"),
+        "the introduction leads into part 1 the first time");
+  m.renderStory(books[0].parts[0].id);
+  const bp = m.state().html;
+  check(bp.includes(`1. ${books[0].parts[0].title}`.replace(/"/g, "&quot;")) && bp.includes("← contents") && bp.includes("lq-gate"),
+        "a book part opens like a story, numbered, with the way back to the contents");
+  for (const pt of books[0].parts) m.readingStates[pt.id] = { read: 1, done: 1 };
+  m.renderLanding();
+  check(m.state().html.includes(`is-done reopen" id="go-book-${books[0].id}"`) && m.state().html.includes("parts done"),
+        "with every part done, the book stays a tile, finished-looking but tappable");
+  m.renderBook(books[0].id);
+  check(!m.state().html.includes("read this first"), "once part 1 is read, the introduction is no longer pushed");
+  for (const pt of books[0].parts) delete m.readingStates[pt.id];
+  m.setBooks([]);
   delete m.state().doneDays[day];
   // Preloading: the cards behind the current one must already have been
   // requested, or every flip waits on a round trip it could have started.

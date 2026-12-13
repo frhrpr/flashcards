@@ -1,0 +1,10 @@
+{
+  "title": "Kariera Nikodema Dyzmy",
+  "author": "Tadeusz Dołęga-Mostowicz",
+  "year": 1932,
+  "source": "https://wolnelektury.pl/katalog/lektura/kariera-nikodema-dyzmy/ (public domain)",
+  "parts": [
+    {"file": "01a.story.txt", "title": "Zaproszenie", "chapter": 1},
+    {"file": "01b.story.txt", "title": "Szkoda sałatki", "chapter": 1}
+  ]
+}

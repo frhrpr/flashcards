@@ -16,3 +16,5 @@ lista
 sasiad
 zwykle-ale-nie-dzisiaj
 nad-morzem
+dyzma-01a
+dyzma-01b
