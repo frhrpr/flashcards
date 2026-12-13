@@ -1,0 +1,249 @@
+Od soboty Sven i Ewa mieszkają w nowym mieszkaniu. Mieszkanie jest duże i ładne, ale jeszcze nie wszystko działa. Lodówka już działa, ale w łazience jeszcze nie ma wody.
+
+W niedzielę rano Sven chce włączyć telewizor, ale telewizor też jeszcze nie działa.
+
+— Tutaj nic nie działa! — mówi Sven.
+
+— Lodówka działa — odpowiada Ewa. — I mamy kawę. To jest ważne.
+
+Książki jeszcze leżą w torbach. Ewa myje okna, a Sven niesie stół do kuchni. Potem Sven szuka telefonu, ale nie może go znaleźć.
+
+— Może jest w lodówce? — śmieje się Ewa.
+
+Telefon nie jest w lodówce. Jest w torbie z książkami.
+
+Nagle słyszą, że ktoś dzwoni do drzwi. To sąsiad, stary pan z psem. Mieszka tutaj od zawsze i codziennie chodzi z psem do parku.
+
+— Dzień dobry! Pan już tutaj mieszka? — pyta sąsiad.
+
+— Tak, od soboty — odpowiada Sven. — Ale jeszcze nic nie działa. W łazience nie ma wody.
+
+— Nie ma wody? To łatwe — mówi sąsiad.
+
+Sąsiad idzie do łazienki i coś robi. Jedna minuta i w łazience już jest woda.
+
+— A telewizor? — pyta Sven.
+
+— Telewizor? Ja nie mam telewizora — mówi sąsiad. — Ja już nie oglądam telewizji. Czytam książki i chodzę z psem do parku.
+
+— Może kawy? — pyta Ewa.
+
+— Nie, dziękuję. Pies czeka, a ja jeszcze idę do sklepu — mówi sąsiad i wychodzi.
+
+Wieczorem przychodzą przyjaciele Svena i Ewy. Telewizor jeszcze nie działa, ale nikt go nie potrzebuje. Siedzą razem w kuchni, jedzą, piją i się śmieją.
+
+— Ten sąsiad to dobry człowiek — mówi Sven.
+
+— Tak — mówi Ewa. — Czuję, że tutaj będzie dobrze.
+
+Rano Sven znowu szuka telefonu. Ewa otwiera lodówkę i się śmieje.
+
+— Jeszcze pracujesz? — Nie… :: ja / ? / pracować → Nie, już nie pracuję.
+— Już jesteś głodny? — Nie… :: ja / ? / być / głodny → (…)
+— Telewizor już działa? — Tak… :: on / ? / działać → (…)
+— Babcia jeszcze jeździ na rowerze? — Tak… :: ona / ? / jeździć / na rowerze → (…)
+— Jeszcze mieszkacie z mamą? — Nie… :: my / ? / mieszkać / z / mama → (…)
+— Sven już wie? — Nie… :: on / ? / wiedzieć → (…)
+— Pada jeszcze? — Nie… :: deszcz / ? / padać → (…)
+— Już masz bilet? — Tak… :: ja / ? / mieć / bilet → (…)
+— Kuba jeszcze myje okna? — Tak… :: on / ? / myć / okna → (…)
+— Dzieci już śpią? — Nie… :: dzieci / ? / spać → (…)
+— Jeszcze pływasz codziennie? — Tak… :: ja / ? / pływać / codziennie → (…)
+— Ewa jest już w pracy? — Tak… :: ona / ? / być / w pracy → (…)
+— Jeszcze chodzisz na basen? — Nie… :: ja / ? / chodzić / na / basen → (…)
+
+--- pytania ---
+
+Dlaczego Sven nie może rano oglądać telewizji? | *bo telewizor nie działa | bo w łazience nie ma wody | bo Ewa myje okna
+[order] Sven i Ewa mieszkają tutaj od niedzieli. | prawda | *nieprawda | nie wiemy
+Gdzie jest telefon Svena, kiedy go szuka? | *w torbie | w lodówce | w łazience
+Dlaczego sąsiad codziennie wychodzi z domu? | *bo jego pies musi iść do parku | bo pracuje w parku | bo nie ma telewizora
+Dlaczego w łazience nagle jest woda? | *bo sąsiad wie, co robić | bo Sven włącza telewizor | bo Ewa myje okna
+Dlaczego sąsiad nie ogląda telewizji? | *bo nie ma telewizora | bo telewizor nie działa | bo jest zmęczony
+[order] Wieczorem przyjaciele oglądają telewizję. | prawda | *nieprawda | nie wiemy
+Gdzie jest telefon Svena w poniedziałek rano? | *w lodówce | w torbie | w łazience
+
+--- lemmas ---
+Od = od
+soboty = sobota
+Sven = -
+i = i
+Ewa = -
+mieszkają = mieszkać
+w = w
+nowym = nowy
+mieszkaniu = mieszkanie
+Mieszkanie = mieszkanie
+jest = być
+duże = duży
+ładne = ładny
+ale = ale
+jeszcze = jeszcze
+nie = nie
+wszystko = wszystko
+działa = działać
+Lodówka = lodówka
+już = już
+łazience = łazienka
+ma = mieć
+wody = woda
+niedzielę = niedziela
+rano = rano
+chce = chcieć
+włączyć = włączyć
+telewizor = telewizor
+też = też
+Tutaj = tutaj
+nic = nic
+mówi = mówić
+odpowiada = odpowiadać
+mamy = mieć
+kawę = kawa
+To = to
+ważne = ważny
+Książki = książka
+leżą = leżeć
+torbach = torba
+myje = myć
+okna = okno
+a = a
+niesie = nieść
+stół = stół
+do = do
+kuchni = kuchnia
+Potem = potem
+szuka = szukać
+telefonu = telefon
+może = móc
+go = on
+znaleźć = znaleźć
+lodówce = lodówka
+śmieje = śmiać się
+się = się
+Telefon = telefon
+torbie = torba
+z = z
+książkami = książka
+Nagle = nagle
+słyszą = słyszeć
+że = że
+ktoś = ktoś
+dzwoni = dzwonić
+drzwi = drzwi
+sąsiad = sąsiad
+stary = stary
+pan = pan
+psem = pies
+Mieszka = mieszkać
+zawsze = zawsze
+codziennie = codziennie
+chodzi = chodzić
+parku = park
+Dzień = dzień
+dobry = dobry
+pyta = pytać
+Tak = tak
+łatwe = łatwy
+idzie = iść
+łazienki = łazienka
+coś = coś
+robi = robić
+Jedna = jeden
+minuta = minuta
+woda = woda
+razem = razem
+poniedziałek = poniedziałek
+Ja = ja
+mam = mieć
+telewizora = telewizor
+oglądam = oglądać
+telewizji = telewizja
+Czytam = czytać
+chodzę = chodzić
+Wieczorem = wieczór
+przychodzą = przychodzić
+przyjaciele = przyjaciel
+Svena = -
+Ewy = -
+nikt = nikt
+potrzebuje = potrzebować
+siedzą = siedzieć
+jedzą = jeść
+piją = pić
+śmieją = śmiać się
+Ten = ten
+człowiek = człowiek
+Czuję = czuć
+będzie = być
+dobrze = dobrze
+znowu = znowu
+otwiera = otwierać
+lodówkę = lodówka
+pracujesz = pracować
+pracować = pracować
+pracuję = pracować
+jesteś = być
+głodny = głodny
+być = być
+on = on
+działać = działać
+Babcia = babcia
+jeździ = jeździć
+na = na
+rowerze = rower
+ona = ona
+jeździć = jeździć
+mieszkacie = mieszkać
+mamą = mama
+my = my
+mieszkać = mieszkać
+mama = mama
+wie = wiedzieć
+wiedzieć = wiedzieć
+Pada = padać
+deszcz = deszcz
+padać = padać
+masz = mieć
+bilet = bilet
+mieć = mieć
+Kuba = -
+myć = myć
+Dzieci = dziecko
+śpią = spać
+spać = spać
+pływasz = pływać
+pływać = pływać
+pracy = praca
+chodzisz = chodzić
+basen = basen
+chodzić = chodzić
+pytania = pytanie
+Dlaczego = dlaczego
+oglądać = oglądać
+bo = bo
+niedzieli = niedziela
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+Gdzie = gdzie
+kiedy = kiedy
+wychodzi = wychodzić
+domu = dom
+jego = jego
+pies = pies
+musi = musieć
+iść = iść
+pracuje = pracować
+co = co
+robić = robić
+włącza = włączyć
+ogląda = oglądać
+zmęczony = zmęczony
+oglądają = oglądać
+telewizję = telewizja
+kawy = kawa
+dziękuję = dziękować
+czeka = czekać
+sklepu = sklep
+sąsiad = sąsiad
+idę = iść

@@ -1,0 +1,103 @@
+W niedzielę rano Ania już nie śpi, ale Marek jeszcze śpi. Ania pije wodę i idzie do parku, bo w niedzielę zawsze biega.
+
+W parku jest zimno, ale Ania lubi biegać, kiedy jest zimno. Nagle pada deszcz. Ania nie ma parasola, więc szybko biegnie do domu.
+
+W domu Marek już nie śpi. Jest w kuchni i robi śniadanie: chleb, ser, jajka i herbatę.
+
+— Jesteś mokra! — mówi Marek.
+
+— Tak, bo pada — mówi Ania. — A ty już robisz śniadanie?
+
+— Tak. Jesteś głodna?
+
+— Bardzo!
+
+Jedzą w kuchni. Kot jeszcze śpi na krześle. Potem już nie pada, ale Ania już nie chce biegać. Chce pić herbatę i czytać książkę.
+
+--- pytania ---
+
+Co robi Marek, kiedy Ania wstaje? | *jeszcze śpi | robi śniadanie | biega w parku
+Dlaczego Ania idzie do parku? | *bo lubi biegać | bo pada deszcz | bo kot jest w parku
+Dlaczego Ania szybko wraca do domu? | *bo pada, a ona nie ma parasola | bo jest głodna | bo Marek dzwoni
+Co Marek robi w kuchni? | *śniadanie | herbatę dla kota | nic, jeszcze śpi
+[order] Ania jest głodna. | *prawda | nieprawda | nie wiemy
+Gdzie śpi kot? | *na krześle | na łóżku | na stole
+Co Ania chce robić potem? | *czytać i pić herbatę | biegać w parku | spać
+
+--- lemmas ---
+W = w
+niedzielę = niedziela
+rano = rano
+Ania = -
+już = już
+nie = nie
+śpi = spać
+ale = ale
+Marek = -
+jeszcze = jeszcze
+pije = pić
+wodę = woda
+i = i
+idzie = iść
+do = do
+parku = park
+bo = bo
+zawsze = zawsze
+biega = biegać
+jest = być
+zimno = zimny
+lubi = lubić
+biegać = biegać
+kiedy = kiedy
+Nagle = nagle
+pada = padać
+deszcz = deszcz
+ma = mieć
+parasola = parasol
+więc = więc
+szybko = szybko
+biegnie = biec
+domu = dom
+kuchni = kuchnia
+robi = robić
+śniadanie = śniadanie
+chleb = chleb
+ser = ser
+jajka = jajko
+herbatę = herbata
+Jesteś = być
+mokra = mokry
+mówi = mówić
+Tak = tak
+A = a
+ty = ty
+robisz = robić
+głodna = głodny
+Bardzo = bardzo
+Jedzą = jeść
+Kot = kot
+na = na
+krześle = krzesło
+Potem = potem
+chce = chcieć
+pić = pić
+czytać = czytać
+książkę = książka
+pytania = pytanie
+Co = co
+wstaje = wstawać
+Dlaczego = dlaczego
+wraca = wracać
+ona = ona
+dzwoni = dzwonić
+dla = dla
+kota = kot
+nic = nic
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+Gdzie = gdzie
+łóżku = łóżko
+stole = stół
+robić = robić
+spać = spać
