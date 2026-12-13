@@ -10,6 +10,7 @@ book/<id>/intro.txt     "About this book", in English, paragraphs
 book/<id>/NNx.story.txt one part: text, --- pytania ---, --- lemmas ---
 book/<id>/glossary.txt  headword | gloss, for every word with no approved card
 book/<id>/notes.txt     part | word | context note, in English
+book/<id>/phrases.txt   phrase | gloss: idioms glossed as a whole, book-wide
 ```
 
 ## Adding a part
@@ -19,6 +20,12 @@ book/<id>/notes.txt     part | word | context note, in English
    questions rules in CLAUDE.md. Keep the original's names, and keep what is
    unpleasant in it. The teacher asked for that: the point is partly to see
    how people thought then.
+   **Keep it plain.** Retell the original; do not add to it. The first
+   revision of chapter 1 grew backstory and idioms the original had and the
+   learner did not need (*mruknął*, *psie pieniądze*, *Pilnuj pan siebie*,
+   *raut*). The teacher had them taken out again. Cut an idiom by default.
+   Keep one only if it is useful or carries the original's character, and
+   then list it in `phrases.txt`, so that a tap shows the whole phrase.
 2. `python3 tools/storycheck.py book/<id>/NNx.story.txt --stub` for the lemma
    block, then fill it in. Run storycheck for the counts. It will report many
    new words, and that is expected here: the book is meant to be above the

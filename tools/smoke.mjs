@@ -569,6 +569,21 @@ try {
           "tapping a marked word shows its note under the gloss");
     check(!m.wordPopHtml(noted, h).includes("rw-note"), "an unmarked tap shows no note");
   }
+  for (const pt of parts.filter(pt => pt.phrases)) {
+    const segs = pt.paras.flat().filter(s => s.length === 4 && s[3] != null);
+    check(pt.phrases.every((ph, i) => segs.filter(s => s[3] === i).length >= ph.text.split(/[^\p{L}]+/u).filter(Boolean).length),
+          `${pt.id}: every word of each glossed phrase is marked`);
+    check((m.storyHtml(pt).match(/data-p="/g) || []).length === segs.length,
+          `${pt.id}: phrase words carry their phrase in the page`);
+  }
+  const phrased = parts.find(pt => pt.phrases);
+  if (phrased) {
+    const [, h, k, ph] = phrased.paras.flat().find(s => s.length === 4 && s[3] != null);
+    const pop = m.wordPopHtml(phrased, h, k, String(ph));
+    check(pop.includes("rw-word") && pop.includes(phrased.phrases[ph].text) && pop.includes(phrased.phrases[ph].gloss.slice(0, 12)),
+          "tapping a word of a phrase shows the whole phrase, its gloss, and the word underneath");
+    check(!pop.includes("<img"), "a phrase tap shows no card picture");
+  }
   m.setBooks(books);
   m.renderLanding();
   check(m.state().html.includes(`go-book-${books[0].id}`) && /\d new parts?</.test(m.state().html),

@@ -682,6 +682,11 @@ at A2–B1 on its own tile, which every profile sees. How to add a part is in
   only where a reader today would misread the passage. They are factual, with
   no moral, and they name a prejudice as a prejudice. The original's names
   are kept.
+- **Plain retelling, idioms cut.** Chapter 1 was revised on the day because
+  the retelling had grown extras (*mruknął*, *psie pieniądze*, *raut*,
+  *Pilnuj pan siebie*) and an odd Mańka scene. An idiom is cut unless it is
+  useful or characteristic. Then it goes in `phrases.txt`, and a tap on any
+  word of it lights up the whole phrase and shows what it means together.
 - **A glossary per book**, growing part by part. It wins over a card's gloss
   because the book uses other senses, and then shows no card picture.
 - Progress is saved under `reading` by part id, exactly as for a story.

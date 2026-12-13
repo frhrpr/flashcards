@@ -42,7 +42,7 @@ Przez cały wieczór obserwował go jakiś starszy pan. W końcu podszedł do Dy
 
 — Nie, nigdy nie byłem w Krakowie.
 
-— Ach, przepraszam, stare oczy… Ale widzę, że pan dobrze zna pana ministra. Czy mógłby pan mnie przedstawić? Co to pana kosztuje?
+— Ach, przepraszam, stare oczy… Ale widzę, że pan dobrze zna pana ministra. Czy mógłby pan mnie przedstawić? Przecież to nic pana nie kosztuje.
 
 Wtedy obok przechodził minister. Uśmiechnął się do Dyzmy i powiedział do kolegów:
 
@@ -54,7 +54,7 @@ Dyzma nie wiedział, co zrobić, więc powiedział:
 
 Kunicki od razu zaczął opowiadać ministrowi o lasach i o drewnie. Minister był coraz bardziej zdziwiony, a potem zły.
 
-— Przepraszam, ale na raucie nie rozmawiam o interesach. Od tego jest ministerstwo.
+— Przepraszam, ale na przyjęciu nie rozmawiam o interesach. Od tego jest ministerstwo.
 
 Podał rękę Dyzmie, a Kunickiemu tylko kiwnął głową i odszedł. Ale Kunicki nie chciał puścić Dyzmy. Siedział obok niego przy kolacji i ciągle mówił. Dyzma był już najedzony, zmęczony i trochę pijany. Marzył o swoim wąskim łóżku na Łuckiej.
 
@@ -74,12 +74,12 @@ Samochód odjechał, a pułkownik, trochę pijany, został na ulicy.
 
 --- pytania ---
 
-Dlaczego na Elektoralnej ludzie szli środkiem ulicy? | *bo na chodnikach nie było już miejsca | bo nie było tam samochodów | bo wszyscy szli na raut
+Dlaczego na Elektoralnej ludzie szli środkiem ulicy? | *bo na chodnikach nie było już miejsca | bo nie było tam samochodów | bo wszyscy szli na przyjęcie
 Jak Dyzma czuł się przed hotelem? | *bał się, ale był bardzo głodny | był zadowolony i spokojny | był zmęczony i chciał wrócić do domu
 Dlaczego Dyzma krzyczał na grubego pana? | *bo przez niego został bez jedzenia | bo nie lubił Terkowskiego | bo był pijany
 [order] Dyzma wiedział, kim jest Terkowski. | prawda | *nieprawda | nie wiemy
 Dlaczego pułkownik i minister polubili Dyzmę? | *bo nie lubili Terkowskiego, a Dyzma na niego nakrzyczał | bo znali go z Krakowa | bo był bogatym człowiekiem ze wsi
-Czego Kunicki chciał od Dyzmy na raucie? | *żeby przedstawił go ministrowi | żeby pojechał z nim do Krakowa | żeby kupił od niego drewno
+Czego Kunicki chciał od Dyzmy na przyjęciu? | *żeby przedstawił go ministrowi | żeby pojechał z nim do Krakowa | żeby kupił od niego drewno
 Dlaczego minister szybko odszedł od Kunickiego? | *bo nie chciał wieczorem mówić o pracy | bo był już zmęczony | bo nie lubił Dyzmy
 Dlaczego minister myśli, że Dyzma ma silny charakter? | *przez jego szczękę | bo przyjaźni się z Kunickim | bo pułkownik mu to powiedział
 
@@ -470,8 +470,6 @@ pięć = pięć
 placu = plac
 pokazywał = pokazywać
 proces = proces
-raucie = raut
-raut = raut
 robotnicy = robotnik
 robotniczych = robotniczy
 rozpiętych = rozpięty
@@ -497,3 +495,7 @@ znał = znać
 środkiem = środek
 świętowali = świętować
 żydzi = Żyd
+przecież = przecież
+nic = nic
+przyjęcie = przyjęcie
+przyjęciu = przyjęcie

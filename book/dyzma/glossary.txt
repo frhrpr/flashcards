@@ -5,9 +5,7 @@ Warszawa | Warsaw
 ach | ah, oh
 adres | address
 aha | aha, I see
-ani | nor; ani… ani…: neither… nor…
 bal | ball (a dance)
-balowy | for a ball; strój balowy: evening dress
 bar | bar, cheap restaurant
 bardziej | more; coraz bardziej: more and more
 bez | without
@@ -24,7 +22,6 @@ chociaż | although; at least
 cholera | damn (a swear word); idź do cholery: go to hell
 chronologia | chronology, the order of dates
 chwila | moment; po chwili: a moment later
-ciasny | cramped, tight
 ciągle | all the time
 coraz | more and more (coraz bardziej)
 czwarty | fourth
@@ -47,15 +44,11 @@ elegancki | elegant
 elegancko | elegantly
 europejski | European
 facet | guy, fellow (informal)
-fordanser | paid dancer: a man a restaurant paid to dance with women guests
-frajter | lance corporal, the lowest rank above private
 frak | tailcoat, a man's black evening suit
 frenologia | phrenology
 futro | fur coat
-gadzina | snake, viper (an insult)
 garnitur | suit
 gdyby | if (something that is not so): gdyby nie Mańka: if it weren't for Mańka
-gimnazjum | secondary school (at the time, the school before university)
 gorąco | hot (było gorąco: it was hot)
 granica | border; za granicę: abroad
 gratulować | to congratulate
@@ -70,16 +63,13 @@ kawałek | piece
 kieliszek | small glass (for vodka, cognac, wine)
 kieszeń | pocket
 kiwnąć | to nod (kiwnąć głową)
-klasa | class; year at school
 koniak | cognac
 koperta | envelope
 kraj | country
 krzyknąć | to shout (once)
 książeczka | booklet
 kupić | to buy
-kąt | corner; wynajmować kąt: to rent a corner of someone's room
 lepiej | better
-leń | lazybones, idler
 lipiec | July
 litera | letter (a, b, c)
 majątek | estate (land and a manor); also fortune
@@ -93,7 +83,6 @@ mnóstwo | lots of, a crowd of
 mocno | strongly; najmocniej przepraszam: I do apologise
 mocny | strong
 moneta | coin
-mruknąć | to mutter
 mundur | uniform
 nadawać się | to be suitable, to be good enough (for something)
 najedzony | full (having eaten enough)
@@ -107,10 +96,7 @@ nałożyć | to put on a plate, to help yourself to food
 niech | let… (niech pan…: would you please…; niech będzie: all right then)
 niedaleko | not far
 no | well…, so…
-notariusz | notary (a lawyer who certifies documents)
-nuda | boredom; z nudów: out of boredom
 obaj | both (two men)
-obchodzić | to concern; co nas to obchodzi: what's it to us
 obok | next to, nearby; obok przechodził: was walking past
 obserwować | to watch, to observe
 oddać | to give back
@@ -131,7 +117,6 @@ pełno | full of, lots of (było pełno ludzi: it was full of people)
 pianista | pianist
 pielucha | nappy, diaper
 pijany | drunk
-pilnować | to watch, to mind; pilnuj pan siebie: mind your own business
 piętnasty | fifteenth; piętnastego: on the fifteenth
 plac | square (in a town)
 poczuć się | to start to feel (poczuł się lepiej: he felt better)
@@ -141,41 +126,32 @@ podnieść | to pick up
 podłoga | floor
 pomyśleć | to think (once, a thought)
 ponieważ | because, since
-popatrzeć | to have a look at
-porządek | order, tidiness
 posprzątać | to clean up
 postanowić | to decide
 poszukać | to look for
-posłaniec | messenger, errand boy
 pozwolić | to allow; pozwól, że ci przedstawię: let me introduce
 premier | prime minister
 proces | trial, lawsuit
 prosto | straight; prosto w twarz: right in the face
-przebierać się | to change (clothes)
 przechodzić | to walk past
 przecież | but…, after all (I told you)
 przeczytać | to read (through)
 przed | in front of; before
 przedstawić | to introduce (one person to another)
 przepraszać | to apologise; przepraszam: sorry
-przerwać | to interrupt
 przestraszony | frightened
 przez | because of (przez pana: because of you); through
-przełknąć | to swallow
 przy | at, by (przy oknie: by the window; przy kolacji: at dinner)
 przyjaźnić się | to be friends (with someone)
 przyjechać | to arrive (by car, tram, train)
 przyjęcie | party, reception
 przyjść | to come (on foot)
 przystojny | handsome
-psi | dog's; psie pieniądze: peanuts, next to nothing
 pułkownik | colonel
 puścić | to let go
 pójść | to go (on foot)
-półka | shelf
 później | later
 płaszcz | coat
-raut | formal reception, evening party
 robotniczy | working-class; robotnicza dzielnica: working-class district
 robotnik | worker (in a factory, on a building site)
 roześmiać się | to burst out laughing
@@ -191,14 +167,11 @@ silny | strong
 siwy | grey (hair)
 siódmy | seventh; siódma: seven o'clock
 skończyć się | to end, to stop
-smażony | fried
 spaść | to fall (down)
-spocony | sweaty
 spojrzeć | to look, to glance
 sprawa | matter, business
 sprawdzić | to check
 sprzedać | to sell
-stanąć | to stand (somewhere), to stop
 starszy | older; starszy pan: elderly gentleman
 strój | clothes, outfit
 stuknąć | to knock, to clink
@@ -206,16 +179,11 @@ styl | style
 swój | one's own; swoi: our own people
 szczupły | slim
 szczęka | jaw
-szepnąć | to whisper
 szeptać | to whisper (to each other)
 szkoda | a pity; szkoda sałatki: shame about the salad
 sąd | court (of law)
-słoń | elephant
-służyć | to serve (in the army)
 słychać | could be heard; było słychać muzykę: you could hear music
 taki | such, like that; takich jak pan: like you
-talent | talent
-tancerz | dancer
 tango | tango
 targ | market
 teatralny | theatre (adj.); plac Teatralny: Theatre Square
@@ -226,13 +194,9 @@ tu | here
 tyle | so many, so much
 tłuszcz | fat, grease
 ubranie | clothes
-ubrać się | to get dressed
 uderzyć | to hit
-umieć | to know how to, can
 umyć się | to wash (yourself)
-urzędnik | clerk, official
 usta | mouth, lips
-utrzymać | to keep
 uważać | to be careful; uważaj pan!: watch out!
 uścisnąć | to shake (a hand)
 uśmiechnąć się | to smile
@@ -242,7 +206,6 @@ wielki | great, big
 wierzyć | to believe (in)
 wieś | village; countryside; na wsi: in the country
 wieża | tower
-wojna | war
 wsiadać | to get into (a car, a tram)
 wskoczyć | to jump in, to jump onto
 wspaniały | splendid, great
@@ -251,7 +214,6 @@ wybuchnąć | to burst out; wybuchnąć śmiechem: to burst out laughing
 wyjechać | to leave, to go away (by car, train)
 wyjąć | to take out
 wyjść | to go out, to leave
-wynajmować | to rent
 wypaść | to fall out
 wypić | to drink (up)
 wyrzucać | to throw out
@@ -262,7 +224,6 @@ wąski | narrow
 właściciel | owner
 włożyć | to put on (clothes); to put in
 za | for (kupić za monetę); behind; za drzwi: out of the door
-zajmować | to take up (space)
 zanim | before
 zapakować | to wrap up, to pack
 zaprosić | to invite
@@ -286,14 +247,19 @@ złapać | to catch, to grab
 złotówka | one złoty (a coin)
 ósmy | eighth; o ósmej: at eight o'clock
 łokieć | elbow
-ślina | saliva; przełknąć ślinę: to swallow hard (from hunger)
 śmiech | laughter
 śmieszny | funny
 świetnie | brilliantly, very well
 świętować | to celebrate (a holiday)
 Żyd | Jew
-żaden | no, none; nie żaden Łysków: not some Łysków
 żeby | so that, in order to
+dotknąć | to touch
+pewnie | probably, I suppose
+spokój | peace, quiet; daj mi spokój: leave me alone
+słabo | badly, poorly
+trudno | oh well, it can't be helped; also: it is hard
+wieczorowy | evening (adj.); strój wieczorowy: evening dress
+zaśmiać się | to laugh (once, briefly)
 # Senses that differ from the card's gloss: an entry here wins over the card,
 # and the tap then shows no card picture (it would show the wrong sense).
 drogi | dear (panie drogi: my dear sir); also expensive

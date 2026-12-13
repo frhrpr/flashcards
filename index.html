@@ -159,6 +159,7 @@ button{font-family:inherit;cursor:pointer;border-radius:4px}
 .rw.nt sup{color:var(--dim);font-size:.7em;margin-left:1px}
 #rd-pop{max-height:60vh;overflow-y:auto}
 .rw-note{font-size:.9rem;line-height:1.55;margin:.6rem 0 0}
+.rw-word{font-size:.85rem;color:var(--dim);margin:.4rem 0 0}
 .bk-intro p{line-height:1.65;margin:.6rem 0}
 /* The words box on an episode page: what this learner may not know. */
 .ew{border:1px solid var(--line);background:var(--card);padding:.7rem .9rem;margin:.2rem 0 .9rem}
@@ -2431,20 +2432,25 @@ function renderReadList(){
 /* Pure, so smoke.mjs can check them. Names have no headword and are left
    untappable: a tap that says "Sven" teaches nothing. */
 function storyHtml(st){
-  /* A book part's segment may carry a third element: the index of a context
-     note (st.notes), shown with the gloss when the word is tapped. */
-  return st.paras.map(p => `<p>${p.map(([t, h, k]) => !h ? esc(t)
-    : k == null ? `<span class="rw" data-h="${esc(h)}">${esc(t)}</span>`
-    : `<span class="rw nt" data-h="${esc(h)}" data-k="${k}">${esc(t)}<sup>*</sup></span>`
+  /* A book part's word segment may go on to [token, headword, note, phrase]:
+     note indexes st.notes (shown with the gloss, the word marked *), phrase
+     indexes st.phrases (an idiom glossed as a whole, every word of it). */
+  return st.paras.map(p => `<p>${p.map(([t, h, k, ph]) => !h ? esc(t)
+    : `<span class="rw${k != null ? " nt" : ""}" data-h="${esc(h)}"` +
+      `${k != null ? ` data-k="${k}"` : ""}${ph != null ? ` data-p="${ph}"` : ""}>` +
+      `${esc(t)}${k != null ? "<sup>*</sup>" : ""}</span>`
   ).join("")}</p>`).join("");
 }
-function wordPopHtml(st, h, k){
+function wordPopHtml(st, h, k, ph){
   const w = st.words[h] || {};
-  const n = w.note ? NOTES[w.note] : null;
+  const phrase = ph != null && st.phrases ? st.phrases[+ph] : null;
+  // In a phrase the card's picture would show the single word, not the idiom.
+  const n = w.note && !phrase ? NOTES[w.note] : null;
   const note = k != null && st.notes ? st.notes[+k] : null;
   return `${n && n.image ? `<img src="${esc(n.image)}" alt="${esc(n.image_alt || "")}">` : ""}
-    <div><div class="rw-head">${esc(h)} ${n ? playBtn(n.audio, `play ${h}`) : ""}</div>
-    <div class="rw-gloss">${esc(w.gloss || "")}</div>
+    <div><div class="rw-head">${esc(phrase ? phrase.text : h)} ${n ? playBtn(n.audio, `play ${h}`) : ""}</div>
+    <div class="rw-gloss">${esc(phrase ? phrase.gloss : w.gloss || "")}</div>
+    ${phrase ? `<p class="rw-word">${esc(h)}: ${esc(w.gloss || "")}</p>` : ""}
     ${note ? `<p class="rw-note">* ${esc(note)}</p>` : ""}</div>
     <button class="rw-x" aria-label="close">✕</button>`;
 }
@@ -2466,18 +2472,23 @@ function renderStory(id){
     <button class="lighter" id="rd-back2">${book ? "← contents" : "← all stories"}</button>
     <div id="rd-pop" hidden></div>`;
   const pop = $("#rd-pop");
-  let lit = null;
-  const close = () => { pop.hidden = true; if (lit) lit.classList.remove("on"); lit = null; };
+  let lit = [];
+  const unlight = () => { lit.forEach(x => x.classList.remove("on")); lit = []; };
+  const close = () => { pop.hidden = true; unlight(); };
   appEl.querySelectorAll(".rw").forEach(w => w.addEventListener("click", () => {
-    const h = w.dataset.h;
-    if (lit) lit.classList.remove("on");
-    lit = w; w.classList.add("on");
-    pop.innerHTML = wordPopHtml(st, h, w.dataset.k);
+    const h = w.dataset.h, ph = w.dataset.p;
+    unlight();
+    // A phrase lights up as a whole, wherever it occurs in the part.
+    lit = ph != null ? [...appEl.querySelectorAll(`.rw[data-p="${ph}"]`)] : [w];
+    lit.forEach(x => x.classList.add("on"));
+    pop.innerHTML = wordPopHtml(st, h, w.dataset.k, ph);
     pop.hidden = false;
     wireAudio();
     pop.querySelector(".rw-x").addEventListener("click", close);
+    // A phrase is counted as itself: the idiom is what was not understood.
+    const key = ph != null && st.phrases ? st.phrases[+ph].text : h;
     const taps = { ...(rdState(id).taps || {}) };
-    taps[h] = (taps[h] || 0) + 1;
+    taps[key] = (taps[key] || 0) + 1;
     setReading(id, { taps });
   }));
   const gate = $("#lq-gate");

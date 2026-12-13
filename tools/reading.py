@@ -103,11 +103,15 @@ def glosses():
     return look
 
 
-def build(story, look, sid=None, title=None, date=None, notes=None):
+def build(story, look, sid=None, title=None, date=None, notes=None, phrases=None):
     """One story as the app wants it. A book part passes its own id, title
-    and date (its file name carries none) and its context notes, a list of
-    (word, text): each note is attached to the first token spelled like its
-    word, as a third element on that segment, an index into "notes"."""
+    and date (its file name carries none), its context notes, a list of
+    (word, text), and the book's phrases, a list of (phrase, gloss).
+
+    A word segment is [token, headword], extended for books to
+    [token, headword, note, phrase]: note indexes "notes" (the note sits on
+    the first token spelled like its word), phrase indexes "phrases" (every
+    word of every occurrence of the phrase), either null when absent."""
     text = story.read_text(encoding="utf-8")
     body, _, block = text.partition("--- lemmas ---")
     lemmas = {}
@@ -162,6 +166,27 @@ def build(story, look, sid=None, title=None, date=None, notes=None):
                          "in the text (names cannot carry a note)")
             hit.append(i)
         out["notes"] = [text for _, text in notes]
+    if phrases:
+        used = []
+        for p in paras:
+            words = [s for s in p if len(s) >= 2]
+            low = [s[0].lower() for s in words]
+            for text, gloss in phrases:
+                want = [w.lower() for w in WORD.findall(text)]
+                for i in range(len(low) - len(want) + 1):
+                    if low[i:i + len(want)] != want:
+                        continue
+                    if text not in [u["text"] for u in used]:
+                        used.append({"text": text, "gloss": gloss})
+                    idx = [u["text"] for u in used].index(text)
+                    for s in words[i:i + len(want)]:
+                        if len(s) == 4 and s[3] is not None:
+                            sys.exit(f"reading: {story.name}: phrases overlap at {s[0]!r}")
+                        while len(s) < 4:
+                            s.append(None)
+                        s[3] = idx
+        if used:
+            out["phrases"] = used
     return out
 
 
@@ -205,6 +230,19 @@ def book_glossary(folder):
     return gl
 
 
+def book_phrases(folder):
+    """[(phrase, gloss)] for the whole book: idioms glossed as one unit."""
+    path = folder / "phrases.txt"
+    if not path.exists():
+        return []
+    out = []
+    for n, parts in _lines(path):
+        if len(parts) != 2:
+            sys.exit(f"reading: {path.relative_to(ROOT)}:{n}: want 'phrase | gloss'")
+        out.append(tuple(parts))
+    return out
+
+
 def book_notes(folder):
     """part stem -> [(word, note text)], in file order."""
     path, notes = folder / "notes.txt", {}
@@ -221,7 +259,7 @@ def build_book(folder, look, approved, everything=False):
     """The book with its approved parts, or every part with everything=True
     (smoke.mjs and the preview use that; read/books.json never does)."""
     meta = json.loads((folder / "book.json").read_text(encoding="utf-8"))
-    gl, notes = book_glossary(folder), book_notes(folder)
+    gl, notes, phrases = book_glossary(folder), book_notes(folder), book_phrases(folder)
 
     def look_book(head):
         return {"gloss": gl[head]} if head in gl else look(head)
@@ -232,22 +270,27 @@ def build_book(folder, look, approved, everything=False):
     stray = set(notes) - set(stems)
     if stray:
         sys.exit(f"reading: {folder.name}/notes.txt names parts that do not exist: {sorted(stray)}")
-    parts, used = [], set()
+    parts, used, used_ph = [], set(), set()
     for i, (pt, stem) in enumerate(zip(meta["parts"], stems), 1):
         sid = f"{folder.name}-{stem}"
         if not everything and sid not in approved:
             print(f"  waiting for approval, not published: {sid}")
             continue
         part = build(folder / pt["file"], look_book, sid=sid, title=pt["title"],
-                     date="9999-12-31", notes=notes.get(stem))
+                     date="9999-12-31", notes=notes.get(stem), phrases=phrases)
         del part["date"]
         part.update({"n": i, "chapter": pt["chapter"]})
         used |= set(part["words"])
+        used_ph |= {x["text"] for x in part.get("phrases", [])}
         parts.append(part)
     if everything:
         unused = sorted(set(gl) - used)
         if unused:
             print(f"  {folder.name}/glossary.txt: not used by any part: {', '.join(unused)}",
+                  file=sys.stderr)
+        unused = [t for t, _ in phrases if t not in used_ph]
+        if unused:
+            print(f"  {folder.name}/phrases.txt: not found in any part: {'; '.join(unused)}",
                   file=sys.stderr)
     return {"id": folder.name, "title": meta["title"], "author": meta["author"],
             "year": meta["year"], "intro": intro, "parts": parts}

@@ -201,8 +201,8 @@
         " "
        ],
        [
-        "spoconej",
-        "spocony"
+        "czerwonej",
+        "czerwony"
        ],
        [
         " "
@@ -344,7 +344,28 @@
         ". "
        ],
        [
-        "Nie",
+        "Tańczy",
+        "tańczyć"
+       ],
+       [
+        " "
+       ],
+       [
+        "słabo",
+        "słabo"
+       ],
+       [
+        " "
+       ],
+       [
+        "i",
+        "i"
+       ],
+       [
+        " "
+       ],
+       [
+        "nie",
         "nie"
        ],
        [
@@ -353,27 +374,6 @@
        [
         "ma",
         "mieć"
-       ],
-       [
-        " "
-       ],
-       [
-        "ani",
-        "ani"
-       ],
-       [
-        " "
-       ],
-       [
-        "talentu",
-        "talent"
-       ],
-       [
-        ", "
-       ],
-       [
-        "ani",
-        "ani"
        ],
        [
         " "
@@ -416,43 +416,43 @@
       ],
       [
        [
-        "Blondynka",
-        "blondynka"
+        "Ale",
+        "ale"
        ],
        [
         " "
        ],
        [
-        "popatrzyła",
-        "popatrzeć"
-       ],
-       [
-        " "
-       ],
-       [
-        "na",
-        "na"
-       ],
-       [
-        " "
-       ],
-       [
-        "mężczyznę",
+        "mężczyzna",
         "mężczyzna"
        ],
        [
-        ": "
+        " "
        ],
        [
-        "na",
-        "na"
+        "nie",
+        "nie"
        ],
        [
         " "
        ],
        [
-        "jego",
-        "on"
+        "był",
+        "być"
+       ],
+       [
+        " "
+       ],
+       [
+        "przystojny",
+        "przystojny"
+       ],
+       [
+        ". "
+       ],
+       [
+        "Miał",
+        "mieć"
        ],
        [
         " "
@@ -565,7 +565,21 @@
         "tańczyć"
        ],
        [
-        "?"
+        "? — "
+       ],
+       [
+        "zapytał",
+        "zapytać"
+       ],
+       [
+        " "
+       ],
+       [
+        "właściciel",
+        "właściciel"
+       ],
+       [
+        "."
        ]
       ],
       [
@@ -649,15 +663,15 @@
         "— "
        ],
        [
-        "Panie",
-        "pan"
+        "Proszę",
+        "proszę"
        ],
        [
         " "
        ],
        [
-        "drogi",
-        "drogi"
+        "pana",
+        "pan"
        ],
        [
         ", "
@@ -693,13 +707,6 @@
        [
         "nie",
         "nie"
-       ],
-       [
-        " "
-       ],
-       [
-        "żaden",
-        "żaden"
        ],
        [
         " "
@@ -886,28 +893,35 @@
         " "
        ],
        [
-        "została",
-        "zostać"
+        "miał",
+        "mieć"
        ],
        [
         " "
        ],
        [
-        "mu",
-        "on"
+        "już",
+        "już"
        ],
        [
         " "
        ],
        [
-        "ostatnia",
-        "ostatni"
+        "tylko",
+        "tylko"
        ],
        [
         " "
        ],
        [
-        "moneta",
+        "jedną",
+        "jeden"
+       ],
+       [
+        " "
+       ],
+       [
+        "monetę",
         "moneta"
        ],
        [
@@ -1285,21 +1299,27 @@
        ],
        [
         "ma",
-        "mieć"
+        "mieć",
+        null,
+        0
        ],
        [
         " "
        ],
        [
         "zaszczyt",
-        "zaszczyt"
+        "zaszczyt",
+        null,
+        0
        ],
        [
         " "
        ],
        [
         "zaprosić",
-        "zaprosić"
+        "zaprosić",
+        null,
+        0
        ],
        [
         " "
@@ -1319,8 +1339,8 @@
         " "
        ],
        [
-        "raut",
-        "raut"
+        "przyjęcie",
+        "przyjęcie"
        ],
        [
         " "
@@ -1389,8 +1409,8 @@
         " "
        ],
        [
-        "balowy",
-        "balowy"
+        "wieczorowy",
+        "wieczorowy"
        ],
        [
         "”."
@@ -1607,18 +1627,18 @@
       ],
       [
        [
-        "— "
+        "„"
        ],
        [
         "Pech",
         "pech"
        ],
        [
-        " — "
+        "” — "
        ],
        [
-        "mruknął",
-        "mruknąć"
+        "pomyślał",
+        "pomyśleć"
        ],
        [
         " "
@@ -1627,10 +1647,10 @@
         "Dyzma"
        ],
        [
-        ", "
+        ". "
        ],
        [
-        "schował",
+        "Schował",
         "schować"
        ],
        [
@@ -1733,18 +1753,45 @@
         "piętro"
        ],
        [
-        ". "
+        ", "
        ],
        [
-        "Wynajmował",
-        "wynajmować"
+        "razem",
+        "razem"
        ],
        [
         " "
        ],
        [
-        "kąt",
-        "kąt"
+        "z",
+        "z"
+       ],
+       [
+        " "
+       ],
+       [
+        "rodziną",
+        "rodzina"
+       ],
+       [
+        " "
+       ],
+       [
+        "Barcików"
+       ],
+       [
+        ". "
+       ],
+       [
+        "Wszyscy",
+        "wszyscy"
+       ],
+       [
+        " "
+       ],
+       [
+        "mieszkali",
+        "mieszkać"
        ],
        [
         " "
@@ -1757,8 +1804,15 @@
         " "
        ],
        [
-        "ciasnym",
-        "ciasny"
+        "jednym",
+        "jeden"
+       ],
+       [
+        " "
+       ],
+       [
+        "małym",
+        "mały"
        ],
        [
         " "
@@ -1768,37 +1822,17 @@
         "pokój"
        ],
        [
-        " "
-       ],
-       [
-        "u",
-        "u"
-       ],
-       [
-        " "
-       ],
-       [
-        "Barcików"
-       ],
-       [
         ": "
        ],
        [
-        "u",
-        "u"
-       ],
-       [
-        " "
-       ],
-       [
-        "pana",
+        "pan",
         "pan"
        ],
        [
         " "
        ],
        [
-        "Walentego"
+        "Walenty"
        ],
        [
         ", "
@@ -1811,14 +1845,28 @@
         " "
        ],
        [
-        "żony",
+        "żona",
         "żona"
        ],
        [
         ", "
        ],
        [
-        "Mańki"
+        "Mańka"
+       ],
+       [
+        ", "
+       ],
+       [
+        "małe",
+        "mały"
+       ],
+       [
+        " "
+       ],
+       [
+        "dziecko",
+        "dziecko"
        ],
        [
         " "
@@ -1831,15 +1879,7 @@
         " "
        ],
        [
-        "małego",
-        "mały"
-       ],
-       [
-        " "
-       ],
-       [
-        "dziecka",
-        "dziecko"
+        "Dyzma"
        ],
        [
         ". "
@@ -2141,13 +2181,6 @@
         " "
        ],
        [
-        "pracy",
-        "praca"
-       ],
-       [
-        " "
-       ],
-       [
         "nie",
         "nie"
        ],
@@ -2157,6 +2190,13 @@
        [
         "ma",
         "mieć"
+       ],
+       [
+        " "
+       ],
+       [
+        "pracy",
+        "praca"
        ],
        [
         ". "
@@ -2215,45 +2255,11 @@
         "tydzień"
        ],
        [
-        ". "
-       ],
-       [
-        "Gdyby",
-        "gdyby"
-       ],
-       [
-        " "
-       ],
-       [
-        "nie",
-        "nie"
-       ],
-       [
-        " "
-       ],
-       [
-        "Mańka"
-       ],
-       [
         ", "
        ],
        [
-        "nie",
-        "nie"
-       ],
-       [
-        " "
-       ],
-       [
-        "mielibyśmy",
-        "mieć"
-       ],
-       [
-        " "
-       ],
-       [
-        "na",
-        "na"
+        "więc",
+        "więc"
        ],
        [
         " "
@@ -2261,6 +2267,19 @@
        [
         "czynsz",
         "czynsz"
+       ],
+       [
+        " "
+       ],
+       [
+        "płaci",
+        "płacić"
+       ],
+       [
+        " "
+       ],
+       [
+        "Mańka"
        ],
        [
         ". "
@@ -2355,8 +2374,8 @@
         " — "
        ],
        [
-        "przerwał",
-        "przerwać"
+        "powiedział",
+        "powiedzieć"
        ],
        [
         " "
@@ -2416,28 +2435,42 @@
         "— "
        ],
        [
-        "Pilnuj",
-        "pilnować"
+        "To",
+        "to"
        ],
        [
         " "
        ],
        [
-        "pan",
+        "nie",
+        "nie"
+       ],
+       [
+        " "
+       ],
+       [
+        "pana",
         "pan"
        ],
        [
         " "
        ],
        [
-        "siebie",
-        "siebie"
+        "sprawa",
+        "sprawa"
        ],
        [
         "! "
        ],
        [
-        "Od",
+        "Pan",
+        "pan"
+       ],
+       [
+        " "
+       ],
+       [
+        "od",
         "od"
        ],
        [
@@ -2458,8 +2491,8 @@
         " "
        ],
        [
-        "pan",
-        "pan"
+        "nic",
+        "nic"
        ],
        [
         " "
@@ -2474,27 +2507,6 @@
        [
         "płaci",
         "płacić"
-       ],
-       [
-        ", "
-       ],
-       [
-        "tylko",
-        "tylko"
-       ],
-       [
-        " "
-       ],
-       [
-        "miejsce",
-        "miejsce"
-       ],
-       [
-        " "
-       ],
-       [
-        "zajmuje",
-        "zajmować"
        ],
        [
         "."
@@ -2571,22 +2583,15 @@
         ". "
        ],
        [
-        "Z",
+        "Ze",
         "z"
        ],
        [
         " "
        ],
        [
-        "gimnazjum",
-        "gimnazjum"
-       ],
-       [
-        " "
-       ],
-       [
-        "wyrzucili",
-        "wyrzucić"
+        "szkoły",
+        "szkoła"
        ],
        [
         " "
@@ -2599,64 +2604,8 @@
         " "
        ],
        [
-        "już",
-        "już"
-       ],
-       [
-        " "
-       ],
-       [
-        "w",
-        "w"
-       ],
-       [
-        " "
-       ],
-       [
-        "czwartej",
-        "czwarty"
-       ],
-       [
-        " "
-       ],
-       [
-        "klasie",
-        "klasa"
-       ],
-       [
-        ". "
-       ],
-       [
-        "Potem",
-        "potem"
-       ],
-       [
-        " "
-       ],
-       [
-        "był",
-        "być"
-       ],
-       [
-        " "
-       ],
-       [
-        "posłańcem",
-        "posłaniec"
-       ],
-       [
-        " "
-       ],
-       [
-        "u",
-        "u"
-       ],
-       [
-        " "
-       ],
-       [
-        "notariusza",
-        "notariusz"
+        "wyrzucili",
+        "wyrzucić"
        ],
        [
         ", "
@@ -2669,28 +2618,21 @@
         " "
        ],
        [
-        "później",
-        "później"
+        "potem",
+        "potem"
        ],
        [
         " "
        ],
        [
-        "urzędnikiem",
-        "urzędnik"
+        "z",
+        "z"
        ],
        [
         " "
        ],
        [
-        "na",
-        "na"
-       ],
-       [
-        " "
-       ],
-       [
-        "poczcie",
+        "poczty",
         "poczta"
        ],
        [
@@ -2707,74 +2649,18 @@
         "Łyskowie"
        ],
        [
-        ". "
-       ],
-       [
-        "Na",
-        "na"
-       ],
-       [
         " "
        ],
        [
-        "wojnie",
-        "wojna"
-       ],
-       [
-        " "
-       ],
-       [
-        "służył",
-        "służyć"
-       ],
-       [
-        " "
-       ],
-       [
-        "trzy",
-        "trzy"
-       ],
-       [
-        " "
-       ],
-       [
-        "lata",
-        "rok"
-       ],
-       [
-        ", "
-       ],
-       [
-        "ale",
-        "ale"
-       ],
-       [
-        " "
-       ],
-       [
-        "został",
-        "zostać"
-       ],
-       [
-        " "
-       ],
-       [
-        "tylko",
-        "tylko"
-       ],
-       [
-        " "
-       ],
-       [
-        "frajtrem",
-        "frajter"
+        "też",
+        "też"
        ],
        [
         ". "
        ],
        [
-        "Potem",
-        "potem"
+        "Później",
+        "później"
        ],
        [
         " "
@@ -2794,13 +2680,6 @@
         " "
        ],
        [
-        "małej",
-        "mały"
-       ],
-       [
-        " "
-       ],
-       [
         "bibliotece",
         "biblioteka"
        ],
@@ -2815,6 +2694,27 @@
         " "
        ],
        [
+        "i",
+        "i"
+       ],
+       [
+        " "
+       ],
+       [
+        "tam",
+        "tam"
+       ],
+       [
+        " "
+       ],
+       [
+        "długo",
+        "długo"
+       ],
+       [
+        " "
+       ],
+       [
         "nie",
         "nie"
        ],
@@ -2822,36 +2722,8 @@
         " "
        ],
        [
-        "umiał",
-        "umieć"
-       ],
-       [
-        " "
-       ],
-       [
-        "utrzymać",
-        "utrzymać"
-       ],
-       [
-        " "
-       ],
-       [
-        "porządku",
-        "porządek"
-       ],
-       [
-        " "
-       ],
-       [
-        "na",
-        "na"
-       ],
-       [
-        " "
-       ],
-       [
-        "półkach",
-        "półka"
+        "został",
+        "zostać"
        ],
        [
         ". "
@@ -2899,25 +2771,18 @@
         " "
        ],
        [
-        "barze",
-        "bar"
-       ],
-       [
-        " „"
-       ],
-       [
-        "Pod",
-        "pod"
+        "małym",
+        "mały"
        ],
        [
         " "
        ],
        [
-        "Słoniem",
-        "słoń"
+        "barze",
+        "bar"
        ],
        [
-        "”, "
+        ", "
        ],
        [
         "ale",
@@ -3034,15 +2899,15 @@
       ],
       [
        [
-        "Została",
-        "zostać"
+        "Miał",
+        "mieć"
        ],
        [
         " "
        ],
        [
-        "mu",
-        "on"
+        "już",
+        "już"
        ],
        [
         " "
@@ -3055,14 +2920,14 @@
         " "
        ],
        [
-        "jedna",
+        "jedną",
         "jeden"
        ],
        [
         " "
        ],
        [
-        "cenna",
+        "cenną",
         "cenny"
        ],
        [
@@ -3153,41 +3018,6 @@
         " "
        ],
        [
-        "zostać",
-        "zostać"
-       ],
-       [
-        " "
-       ],
-       [
-        "fordanserem",
-        "fordanser"
-       ],
-       [
-        ", "
-       ],
-       [
-        "czyli",
-        "czyli"
-       ],
-       [
-        " "
-       ],
-       [
-        "tancerzem",
-        "tancerz"
-       ],
-       [
-        ", "
-       ],
-       [
-        "który",
-        "który"
-       ],
-       [
-        " "
-       ],
-       [
         "w",
         "w"
        ],
@@ -3195,14 +3025,14 @@
         " "
        ],
        [
-        "restauracji",
+        "restauracjach",
         "restauracja"
        ],
        [
         " "
        ],
        [
-        "tańczy",
+        "tańczyć",
         "tańczyć"
        ],
        [
@@ -3364,8 +3194,8 @@
         " "
        ],
        [
-        "oknie",
-        "okno"
+        "lustrze",
+        "lustro"
        ],
        [
         " "
@@ -3406,81 +3236,181 @@
         " "
        ],
        [
+        "zawsze",
+        "zawsze"
+       ],
+       [
+        " "
+       ],
+       [
         "wychodziła",
         "wychodzić"
        ],
        [
-        "."
-       ]
-      ],
-      [
-       [
-        "— "
+        ". "
        ],
        [
-        "Odwróć",
-        "odwrócić się"
+        "Mańka"
        ],
        [
         " "
        ],
        [
-        "się",
-        "się"
-       ],
-       [
-        " "
-       ],
-       [
-        "pan",
-        "pan"
-       ],
-       [
-        ", "
-       ],
-       [
-        "bo",
-        "bo"
-       ],
-       [
-        " "
-       ],
-       [
-        "będę",
-        "być"
-       ],
-       [
-        " "
-       ],
-       [
-        "się",
-        "się"
-       ],
-       [
-        " "
-       ],
-       [
-        "przebierać",
-        "przebierać się"
-       ],
-       [
-        "."
-       ]
-      ],
-      [
-       [
-        "— "
-       ],
-       [
-        "Nie",
+        "nie",
         "nie"
        ],
        [
         " "
        ],
        [
-        "patrzę",
-        "patrzeć"
+        "lubiła",
+        "lubić"
+       ],
+       [
+        " "
+       ],
+       [
+        "Dyzmy"
+       ],
+       [
+        " "
+       ],
+       [
+        "i",
+        "i"
+       ],
+       [
+        " "
+       ],
+       [
+        "ciągle",
+        "ciągle"
+       ],
+       [
+        " "
+       ],
+       [
+        "się",
+        "się"
+       ],
+       [
+        " "
+       ],
+       [
+        "z",
+        "z"
+       ],
+       [
+        " "
+       ],
+       [
+        "niego",
+        "on"
+       ],
+       [
+        " "
+       ],
+       [
+        "śmiała",
+        "śmiać się"
+       ],
+       [
+        "."
+       ]
+      ],
+      [
+       [
+        "— "
+       ],
+       [
+        "No",
+        "no"
+       ],
+       [
+        " "
+       ],
+       [
+        "i",
+        "i"
+       ],
+       [
+        " "
+       ],
+       [
+        "co",
+        "co"
+       ],
+       [
+        ", "
+       ],
+       [
+        "panie",
+        "pan"
+       ],
+       [
+        " "
+       ],
+       [
+        "Dyzma"
+       ],
+       [
+        "? "
+       ],
+       [
+        "Ładna",
+        "ładny"
+       ],
+       [
+        " "
+       ],
+       [
+        "jestem",
+        "być"
+       ],
+       [
+        "?"
+       ]
+      ],
+      [
+       [
+        "— "
+       ],
+       [
+        "Daj",
+        "dać",
+        null,
+        1
+       ],
+       [
+        " "
+       ],
+       [
+        "mi",
+        "ja",
+        null,
+        1
+       ],
+       [
+        " "
+       ],
+       [
+        "spokój",
+        "spokój",
+        null,
+        1
+       ],
+       [
+        " — "
+       ],
+       [
+        "powiedział",
+        "powiedzieć"
+       ],
+       [
+        " "
+       ],
+       [
+        "Dyzma"
        ],
        [
         "."
@@ -3501,8 +3431,8 @@
         " "
        ],
        [
-        "ubrała",
-        "ubrać się"
+        "zaśmiała",
+        "zaśmiać się"
        ],
        [
         " "
@@ -3515,152 +3445,35 @@
         " "
        ],
        [
-        "stanęła",
-        "stanąć"
+        "dotknęła",
+        "dotknąć"
        ],
        [
         " "
        ],
        [
-        "przed",
-        "przed"
-       ],
-       [
-        " "
-       ],
-       [
-        "nim",
-        "on"
-       ],
-       [
-        "."
-       ]
-      ],
-      [
-       [
-        "— "
-       ],
-       [
-        "No",
-        "no"
-       ],
-       [
-        " "
-       ],
-       [
-        "co",
-        "co"
-       ],
-       [
-        ", "
-       ],
-       [
-        "ładna",
-        "ładny"
-       ],
-       [
-        " "
-       ],
-       [
-        "dziewczyna",
-        "dziewczyna"
-       ],
-       [
-        "?"
-       ]
-      ],
-      [
-       [
-        "— "
-       ],
-       [
-        "Idź",
-        "iść"
-       ],
-       [
-        " "
-       ],
-       [
-        "do",
-        "do"
-       ],
-       [
-        " "
-       ],
-       [
-        "cholery",
-        "cholera"
-       ],
-       [
-        "! — "
-       ],
-       [
-        "krzyknął",
-        "krzyknąć"
-       ],
-       [
-        " "
-       ],
-       [
-        "Dyzma"
-       ],
-       [
-        "."
-       ]
-      ],
-      [
-       [
-        "Wzięła",
-        "wziąć"
-       ],
-       [
-        " "
-       ],
-       [
-        "go",
-        "on"
-       ],
-       [
-        " "
-       ],
-       [
-        "dwoma",
-        "dwa"
-       ],
-       [
-        " "
-       ],
-       [
-        "palcami",
+        "palcem",
         "palec"
        ],
        [
         " "
        ],
        [
-        "pod",
-        "pod"
+        "jego",
+        "on"
        ],
        [
         " "
        ],
        [
-        "brodę",
+        "brody",
         "broda"
        ],
        [
-        ", "
+        ". "
        ],
        [
-        "ale",
-        "ale"
-       ],
-       [
-        " "
-       ],
-       [
-        "on",
-        "on"
+        "Dyzma"
        ],
        [
         " "
@@ -3699,50 +3512,29 @@
         "— "
        ],
        [
-        "Ty",
-        "ty"
+        "Co",
+        "co"
        ],
        [
-        " "
-       ],
-       [
-        "gadzino",
-        "gadzina"
-       ],
-       [
-        "! "
-       ],
-       [
-        "Ty",
-        "ty"
-       ],
-       [
-        " "
-       ],
-       [
-        "leniu",
-        "leń"
-       ],
-       [
-        "! "
-       ],
-       [
-        "Jeszcze",
-        "jeszcze"
-       ],
-       [
-        " "
-       ],
-       [
-        "się",
-        "się"
-       ],
-       [
-        " "
+        ", "
        ],
        [
         "bić",
         "bić się"
+       ],
+       [
+        " "
+       ],
+       [
+        "mnie",
+        "ja"
+       ],
+       [
+        " "
+       ],
+       [
+        "pan",
+        "pan"
        ],
        [
         " "
@@ -3755,8 +3547,8 @@
         "?! — "
        ],
        [
-        "krzyczała",
-        "krzyczeć"
+        "krzyknęła",
+        "krzyknąć"
        ],
        [
         " "
@@ -3950,7 +3742,7 @@
         "sobota"
        ],
        [
-        ", "
+        ". "
        ],
        [
         "Żydów",
@@ -4000,10 +3792,10 @@
         "kupować"
        ],
        [
-        ". "
+        " "
        ],
        [
-        "I",
+        "i",
         "i"
        ],
        [
@@ -4017,72 +3809,15 @@
         " "
        ],
        [
-        "psie",
-        "psi"
+        "bardzo",
+        "bardzo"
        ],
        [
         " "
        ],
        [
-        "pieniądze",
-        "pieniądze"
-       ],
-       [
-        "."
-       ]
-      ],
-      [
-       [
-        "Z",
-        "z"
-       ],
-       [
-        " "
-       ],
-       [
-        "kuchni",
-        "kuchnia"
-       ],
-       [
-        " "
-       ],
-       [
-        "pachniało",
-        "pachnieć"
-       ],
-       [
-        " "
-       ],
-       [
-        "smażonym",
-        "smażony"
-       ],
-       [
-        " "
-       ],
-       [
-        "tłuszczem",
-        "tłuszcz"
-       ],
-       [
-        ". "
-       ],
-       [
-        "Dyzma"
-       ],
-       [
-        " "
-       ],
-       [
-        "przełknął",
-        "przełknąć"
-       ],
-       [
-        " "
-       ],
-       [
-        "ślinę",
-        "ślina"
+        "mało",
+        "mało"
        ],
        [
         "."
@@ -4093,22 +3828,42 @@
         "— "
        ],
        [
-        "Niech",
-        "niech"
+        "Trudno",
+        "trudno"
+       ],
+       [
+        " — "
+       ],
+       [
+        "powiedział",
+        "powiedzieć"
        ],
        [
         " "
        ],
        [
-        "będzie",
+        "Dyzma"
+       ],
+       [
+        ". "
+       ],
+       [
+        "Był",
         "być"
        ],
        [
         " "
        ],
        [
-        "psie",
-        "psi"
+        "bardzo",
+        "bardzo"
+       ],
+       [
+        " "
+       ],
+       [
+        "głodny",
+        "głodny"
        ],
        [
         "."
@@ -4270,14 +4025,20 @@
         " "
        ],
        [
-        "balowy",
-        "balowy"
+        "wieczorowy",
+        "wieczorowy"
        ],
        [
         "”. "
        ],
        [
-        "Spojrzał",
+        "Dyzma"
+       ],
+       [
+        " "
+       ],
+       [
+        "spojrzał",
         "spojrzeć"
        ],
        [
@@ -4303,8 +4064,22 @@
         "„"
        ],
        [
-        "Raut",
-        "raut"
+        "Przyjęcie",
+        "przyjęcie"
+       ],
+       [
+        " "
+       ],
+       [
+        "u",
+        "u"
+       ],
+       [
+        " "
+       ],
+       [
+        "premiera",
+        "premier"
        ],
        [
         "… "
@@ -4378,21 +4153,27 @@
        ],
        [
         "którego",
-        "który"
+        "który",
+        null,
+        2
        ],
        [
         " "
        ],
        [
         "dzisiaj",
-        "dzisiaj"
+        "dzisiaj",
+        null,
+        2
        ],
        [
         " "
        ],
        [
         "mamy",
-        "mieć"
+        "mieć",
+        null,
+        2
        ],
        [
         "?"
@@ -4494,13 +4275,6 @@
         " "
        ],
        [
-        "wyrzucą",
-        "wyrzucić"
-       ],
-       [
-        " "
-       ],
-       [
         "mnie",
         "ja"
        ],
@@ -4508,21 +4282,28 @@
         " "
        ],
        [
-        "za",
-        "za"
-       ],
-       [
-        " "
-       ],
-       [
-        "drzwi",
-        "drzwi"
+        "wyrzucą",
+        "wyrzucić"
        ],
        [
         "”. "
        ],
        [
-        "W",
+        "Kiedy",
+        "kiedy"
+       ],
+       [
+        " "
+       ],
+       [
+        "pracował",
+        "pracować"
+       ],
+       [
+        " "
+       ],
+       [
+        "w",
         "w"
        ],
        [
@@ -4533,21 +4314,7 @@
         "biblioteka"
        ],
        [
-        " "
-       ],
-       [
-        "z",
-        "z"
-       ],
-       [
-        " "
-       ],
-       [
-        "nudów",
-        "nuda"
-       ],
-       [
-        " "
+        ", "
        ],
        [
         "czytał",
@@ -4557,21 +4324,21 @@
         " "
        ],
        [
-        "książki",
+        "dużo",
+        "dużo"
+       ],
+       [
+        " "
+       ],
+       [
+        "książek",
         "książka"
        ],
        [
-        " "
+        ". "
        ],
        [
-        "i",
-        "i"
-       ],
-       [
-        " "
-       ],
-       [
-        "wiedział",
+        "Wiedział",
         "wiedzieć"
        ],
        [
@@ -4718,25 +4485,32 @@
         "— "
        ],
        [
-        "A",
-        "a"
+        "Pewnie",
+        "pewnie"
        ],
        [
         " "
        ],
        [
-        "nie",
-        "nie"
+        "idzie",
+        "iść"
        ],
        [
         " "
        ],
        [
-        "mówiłam",
-        "mówić"
+        "na",
+        "na"
        ],
        [
-        "? — "
+        " "
+       ],
+       [
+        "wesele",
+        "wesele"
+       ],
+       [
+        " — "
        ],
        [
         "powiedziała",
@@ -4770,80 +4544,6 @@
         "mąż"
        ],
        [
-        ". — "
-       ],
-       [
-        "Idzie",
-        "iść"
-       ],
-       [
-        " "
-       ],
-       [
-        "na",
-        "na"
-       ],
-       [
-        " "
-       ],
-       [
-        "wesele",
-        "wesele"
-       ],
-       [
-        "."
-       ]
-      ],
-      [
-       [
-        "— "
-       ],
-       [
-        "Co",
-        "co"
-       ],
-       [
-        " "
-       ],
-       [
-        "nas",
-        "my"
-       ],
-       [
-        " "
-       ],
-       [
-        "to",
-        "to"
-       ],
-       [
-        " "
-       ],
-       [
-        "obchodzi",
-        "obchodzić"
-       ],
-       [
-        " — "
-       ],
-       [
-        "mruknął",
-        "mruknąć"
-       ],
-       [
-        " "
-       ],
-       [
-        "pan",
-        "pan"
-       ],
-       [
-        " "
-       ],
-       [
-        "Walenty"
-       ],
-       [
         "."
        ]
       ],
@@ -4873,8 +4573,15 @@
         " — "
        ],
        [
-        "szepnął",
-        "szepnąć"
+        "powiedział",
+        "powiedzieć"
+       ],
+       [
+        " "
+       ],
+       [
+        "cicho",
+        "cicho"
        ],
        [
         " "
@@ -4955,17 +4662,15 @@
       "ale": {
        "gloss": "but"
       },
-      "ani": {
-       "gloss": "nor; ani… ani…: neither… nor…"
-      },
       "bal": {
        "gloss": "ball (a dance)"
       },
-      "balowy": {
-       "gloss": "for a ball; strój balowy: evening dress"
-      },
       "bar": {
        "gloss": "bar, cheap restaurant"
+      },
+      "bardzo": {
+       "gloss": "very",
+       "note": "bardzo"
       },
       "bez": {
        "gloss": "without"
@@ -5010,15 +4715,16 @@
       "chociaż": {
        "gloss": "although; at least"
       },
-      "cholera": {
-       "gloss": "damn (a swear word); idź do cholery: go to hell"
-      },
       "chłopiec": {
        "gloss": "boy",
        "note": "chlopiec"
       },
-      "ciasny": {
-       "gloss": "cramped, tight"
+      "cicho": {
+       "gloss": "quietly",
+       "note": "cicho"
+      },
+      "ciągle": {
+       "gloss": "all the time"
       },
       "co": {
        "gloss": "what"
@@ -5030,6 +4736,10 @@
       "czekać": {
        "gloss": "to wait",
        "note": "czekac"
+      },
+      "czerwony": {
+       "gloss": "red",
+       "note": "czerwony"
       },
       "czwarty": {
        "gloss": "fourth"
@@ -5064,11 +4774,11 @@
        "gloss": "house, home",
        "note": "dom"
       },
+      "dotknąć": {
+       "gloss": "to touch"
+      },
       "dozorca": {
        "gloss": "caretaker of a building"
-      },
-      "drogi": {
-       "gloss": "dear (panie drogi: my dear sir); also expensive"
       },
       "drzwi": {
        "gloss": "door",
@@ -5093,10 +4803,6 @@
        "gloss": "child",
        "note": "dziecko"
       },
-      "dziewczyna": {
-       "gloss": "girl, girlfriend",
-       "note": "dziewczyna"
-      },
       "dzień": {
        "gloss": "day",
        "note": "dzien"
@@ -5108,6 +4814,9 @@
       "dół": {
        "gloss": "bottom; na dole: at the bottom, downstairs"
       },
+      "długo": {
+       "gloss": "for a long time"
+      },
       "elegancki": {
        "gloss": "elegant"
       },
@@ -5117,17 +4826,8 @@
       "europejski": {
        "gloss": "European"
       },
-      "fordanser": {
-       "gloss": "paid dancer: a man a restaurant paid to dance with women guests"
-      },
-      "frajter": {
-       "gloss": "lance corporal, the lowest rank above private"
-      },
       "frak": {
        "gloss": "tailcoat, a man's black evening suit"
-      },
-      "gadzina": {
-       "gloss": "snake, viper (an insult)"
       },
       "garnitur": {
        "gloss": "suit"
@@ -5137,9 +4837,6 @@
       },
       "gdzie": {
        "gloss": "where"
-      },
-      "gimnazjum": {
-       "gloss": "secondary school (at the time, the school before university)"
       },
       "godzina": {
        "gloss": "hour",
@@ -5161,6 +4858,10 @@
       },
       "gruby": {
        "gloss": "fat"
+      },
+      "głodny": {
+       "gloss": "hungry",
+       "note": "glodny"
       },
       "hotel": {
        "gloss": "hotel",
@@ -5214,15 +4915,8 @@
       "kieszeń": {
        "gloss": "pocket"
       },
-      "klasa": {
-       "gloss": "class; year at school"
-      },
       "koperta": {
        "gloss": "envelope"
-      },
-      "krzyczeć": {
-       "gloss": "to shout, scream",
-       "note": "krzyczec"
       },
       "krzyknąć": {
        "gloss": "to shout (once)"
@@ -5237,22 +4931,12 @@
       "który": {
        "gloss": "which"
       },
-      "kuchnia": {
-       "gloss": "kitchen",
-       "note": "kuchnia"
-      },
       "kupić": {
        "gloss": "to buy"
       },
       "kupować": {
        "gloss": "to buy",
        "note": "kupowac"
-      },
-      "kąt": {
-       "gloss": "corner; wynajmować kąt: to rent a corner of someone's room"
-      },
-      "leń": {
-       "gloss": "lazybones, idler"
       },
       "lipiec": {
        "gloss": "July"
@@ -5264,9 +4948,17 @@
       "litera": {
        "gloss": "letter (a, b, c)"
       },
+      "lubić": {
+       "gloss": "to like",
+       "note": "lubic"
+      },
       "ludzie": {
        "gloss": "people",
        "note": "ludzie"
+      },
+      "lustro": {
+       "gloss": "mirror",
+       "note": "lustro"
       },
       "malować się": {
        "gloss": "to put on make-up"
@@ -5277,13 +4969,13 @@
       "marynarka": {
        "gloss": "jacket (of a suit)"
       },
+      "mało": {
+       "gloss": "little, not much, few",
+       "note": "malo"
+      },
       "mały": {
        "gloss": "small",
        "note": "maly"
-      },
-      "miejsce": {
-       "gloss": "place",
-       "note": "miejsce"
       },
       "miesiąc": {
        "gloss": "month",
@@ -5311,15 +5003,9 @@
        "gloss": "maybe",
        "note": "moze"
       },
-      "mruknąć": {
-       "gloss": "to mutter"
-      },
       "muzyka": {
        "gloss": "music",
        "note": "muzyka"
-      },
-      "my": {
-       "gloss": "we"
       },
       "mój": {
        "gloss": "my"
@@ -5376,17 +5062,8 @@
       "no": {
        "gloss": "well…, so…"
       },
-      "notariusz": {
-       "gloss": "notary (a lawyer who certifies documents)"
-      },
-      "nuda": {
-       "gloss": "boredom; z nudów: out of boredom"
-      },
       "o": {
        "gloss": "about; at (o ósmej: at eight); with (pan o siwych włosach: a man with grey hair)"
-      },
-      "obchodzić": {
-       "gloss": "to concern; co nas to obchodzi: what's it to us"
       },
       "od": {
        "gloss": "from"
@@ -5416,10 +5093,6 @@
       "oni": {
        "gloss": "they"
       },
-      "ostatni": {
-       "gloss": "last",
-       "note": "ostatni"
-      },
       "pachnieć": {
        "gloss": "to smell (of something)"
       },
@@ -5441,12 +5114,11 @@
       "para": {
        "gloss": "couple, pair"
       },
-      "patrzeć": {
-       "gloss": "to look",
-       "note": "patrzec"
-      },
       "pech": {
        "gloss": "bad luck"
+      },
+      "pewnie": {
+       "gloss": "probably, I suppose"
       },
       "pełny": {
        "gloss": "full",
@@ -5462,9 +5134,6 @@
        "gloss": "money",
        "note": "pieniadze"
       },
-      "pilnować": {
-       "gloss": "to watch, to mind; pilnuj pan siebie: mind your own business"
-      },
       "piętnasty": {
        "gloss": "fifteenth; piętnastego: on the fifteenth"
       },
@@ -5476,9 +5145,6 @@
        "gloss": "post office",
        "note": "poczta"
       },
-      "pod": {
-       "gloss": "under"
-      },
       "podnieść": {
        "gloss": "to pick up"
       },
@@ -5489,20 +5155,11 @@
       "pomyśleć": {
        "gloss": "to think (once, a thought)"
       },
-      "popatrzeć": {
-       "gloss": "to have a look at"
-      },
-      "porządek": {
-       "gloss": "order, tidiness"
-      },
       "postanowić": {
        "gloss": "to decide"
       },
       "poszukać": {
        "gloss": "to look for"
-      },
-      "posłaniec": {
-       "gloss": "messenger, errand boy"
       },
       "potem": {
        "gloss": "then, afterwards",
@@ -5523,23 +5180,15 @@
       "premier": {
        "gloss": "prime minister"
       },
-      "przebierać się": {
-       "gloss": "to change (clothes)"
+      "proszę": {
+       "gloss": "please, here you are",
+       "note": "prosze"
       },
       "przecież": {
        "gloss": "but…, after all (I told you)"
       },
       "przeczytać": {
        "gloss": "to read (through)"
-      },
-      "przed": {
-       "gloss": "in front of; before"
-      },
-      "przerwać": {
-       "gloss": "to interrupt"
-      },
-      "przełknąć": {
-       "gloss": "to swallow"
       },
       "przy": {
        "gloss": "at, by (przy oknie: by the window; przy kolacji: at dinner)"
@@ -5557,18 +5206,12 @@
       "przystojny": {
        "gloss": "handsome"
       },
-      "psi": {
-       "gloss": "dog's; psie pieniądze: peanuts, next to nothing"
-      },
       "pusty": {
        "gloss": "empty",
        "note": "pusty"
       },
       "pójść": {
        "gloss": "to go (on foot)"
-      },
-      "półka": {
-       "gloss": "shelf"
       },
       "później": {
        "gloss": "later"
@@ -5580,11 +5223,12 @@
       "płaszcz": {
        "gloss": "coat"
       },
-      "raut": {
-       "gloss": "formal reception, evening party"
-      },
       "raz": {
        "gloss": "once, time; jeszcze raz: again; od razu: at once"
+      },
+      "razem": {
+       "gloss": "together",
+       "note": "razem"
       },
       "restauracja": {
        "gloss": "restaurant",
@@ -5593,10 +5237,6 @@
       "rodzina": {
        "gloss": "family",
        "note": "rodzina"
-      },
-      "rok": {
-       "gloss": "year",
-       "note": "rok"
       },
       "roześmiać się": {
        "gloss": "to burst out laughing"
@@ -5638,9 +5278,6 @@
       "skończyć się": {
        "gloss": "to end, to stop"
       },
-      "smażony": {
-       "gloss": "fried"
-      },
       "sobota": {
        "gloss": "Saturday",
        "note": "sobota"
@@ -5648,20 +5285,20 @@
       "spaść": {
        "gloss": "to fall (down)"
       },
-      "spocony": {
-       "gloss": "sweaty"
-      },
       "spojrzeć": {
        "gloss": "to look, to glance"
+      },
+      "spokój": {
+       "gloss": "peace, quiet; daj mi spokój: leave me alone"
+      },
+      "sprawa": {
+       "gloss": "matter, business"
       },
       "sprawdzić": {
        "gloss": "to check"
       },
       "sprzedać": {
        "gloss": "to sell"
-      },
-      "stanąć": {
-       "gloss": "to stand (somewhere), to stop"
       },
       "stary": {
        "gloss": "old",
@@ -5682,24 +5319,20 @@
       "szczęka": {
        "gloss": "jaw"
       },
-      "szepnąć": {
-       "gloss": "to whisper"
+      "szkoła": {
+       "gloss": "school",
+       "note": "szkola"
       },
       "szybko": {
        "gloss": "quickly, fast",
        "note": "szybko"
       },
-      "słoń": {
-       "gloss": "elephant"
+      "słabo": {
+       "gloss": "badly, poorly"
       },
-      "służyć": {
-       "gloss": "to serve (in the army)"
-      },
-      "talent": {
-       "gloss": "talent"
-      },
-      "tancerz": {
-       "gloss": "dancer"
+      "tam": {
+       "gloss": "there",
+       "note": "tam"
       },
       "tango": {
        "gloss": "tango"
@@ -5717,6 +5350,10 @@
       "ten": {
        "gloss": "this"
       },
+      "też": {
+       "gloss": "also, too",
+       "note": "tez"
+      },
       "to": {
        "gloss": "this, it"
       },
@@ -5726,6 +5363,9 @@
       },
       "tramwajowy": {
        "gloss": "tram (adj.); przystanek tramwajowy: tram stop"
+      },
+      "trudno": {
+       "gloss": "oh well, it can't be helped; also: it is hard"
       },
       "trzasnąć": {
        "gloss": "to slam"
@@ -5749,9 +5389,6 @@
        "gloss": "face",
        "note": "twarz"
       },
-      "ty": {
-       "gloss": "you"
-      },
       "tydzień": {
        "gloss": "week",
        "note": "tydzien"
@@ -5769,9 +5406,6 @@
       "ubranie": {
        "gloss": "clothes"
       },
-      "ubrać się": {
-       "gloss": "to get dressed"
-      },
       "uderzyć": {
        "gloss": "to hit"
       },
@@ -5779,20 +5413,11 @@
        "gloss": "street",
        "note": "ulica"
       },
-      "umieć": {
-       "gloss": "to know how to, can"
-      },
       "umyć się": {
        "gloss": "to wash (yourself)"
       },
-      "urzędnik": {
-       "gloss": "clerk, official"
-      },
       "usta": {
        "gloss": "mouth, lips"
-      },
-      "utrzymać": {
-       "gloss": "to keep"
       },
       "uważać": {
        "gloss": "to be careful; uważaj pan!: watch out!"
@@ -5807,6 +5432,9 @@
       "wesele": {
        "gloss": "wedding party"
       },
+      "wieczorowy": {
+       "gloss": "evening (adj.); strój wieczorowy: evening dress"
+      },
       "wieczór": {
        "gloss": "evening",
        "note": "wieczor"
@@ -5820,9 +5448,6 @@
       },
       "więc": {
        "gloss": "so"
-      },
-      "wojna": {
-       "gloss": "war"
       },
       "wracać": {
        "gloss": "to come back",
@@ -5846,9 +5471,6 @@
       },
       "wyjść": {
        "gloss": "to go out, to leave"
-      },
-      "wynajmować": {
-       "gloss": "to rent"
       },
       "wypaść": {
        "gloss": "to fall out"
@@ -5878,9 +5500,6 @@
       "za": {
        "gloss": "for (kupić za monetę); behind; za drzwi: out of the door"
       },
-      "zajmować": {
-       "gloss": "to take up (space)"
-      },
       "zamknąć": {
        "gloss": "to close",
        "note": "zamknac"
@@ -5909,6 +5528,9 @@
       "zawsze": {
        "gloss": "always",
        "note": "zawsze"
+      },
+      "zaśmiać się": {
+       "gloss": "to laugh (once, briefly)"
       },
       "zebrać": {
        "gloss": "to gather up, to pick up"
@@ -5950,17 +5572,15 @@
        "gloss": "pretty, nice",
        "note": "ladny"
       },
-      "ślina": {
-       "gloss": "saliva; przełknąć ślinę: to swallow hard (from hunger)"
+      "śmiać się": {
+       "gloss": "to laugh",
+       "note": "smiac_sie"
       },
       "środek": {
        "gloss": "middle; do środka: inside; środkiem ulicy: down the middle of the street"
       },
       "Żyd": {
        "gloss": "Jew"
-      },
-      "żaden": {
-       "gloss": "no, none; nie żaden Łysków: not some Łysków"
       },
       "że": {
        "gloss": "that"
@@ -5979,10 +5599,10 @@
        "q": "Dlaczego właściciel restauracji nie chciał Dyzmy?",
        "options": [
         "bo blondynka nie chciała z nim tańczyć",
-        "bo Dyzma był za stary",
-        "bo Dyzma nie tańczył dość elegancko"
+        "bo Dyzma nie tańczył dość dobrze",
+        "bo Dyzma był za stary"
        ],
-       "answer": 2
+       "answer": 1
       },
       {
        "q": "Skąd Dyzma miał zaproszenie?",
@@ -5996,11 +5616,11 @@
       {
        "q": "Dlaczego Dyzma nie oddał listu?",
        "options": [
-        "bo tego pana nie było w Polsce",
-        "bo chciał iść na raut",
-        "bo nie znalazł adresu"
+        "bo nie znalazł adresu",
+        "bo chciał iść na przyjęcie",
+        "bo tego pana nie było w Polsce"
        ],
-       "answer": 0
+       "answer": 2
       },
       {
        "q": "Dyzma ma w Łyskowie rodzinę.",
@@ -6014,8 +5634,8 @@
       {
        "q": "Dlaczego Dyzma kupił frak?",
        "options": [
-        "bo chciał pójść na raut",
         "bo chciał iść na wesele",
+        "bo chciał pójść na przyjęcie do premiera",
         "bo chciał zarabiać jako tancerz"
        ],
        "answer": 2
@@ -6023,14 +5643,14 @@
       {
        "q": "Dlaczego Mańka krzyczała na Dyzmę?",
        "options": [
-        "bo patrzył, jak się przebiera",
-        "bo nie płacił za pokój",
-        "bo Dyzma ją uderzył"
+        "bo nie chciał z nią tańczyć",
+        "bo Dyzma ją uderzył",
+        "bo nie płacił za pokój"
        ],
-       "answer": 2
+       "answer": 1
       },
       {
-       "q": "Pani Walentowa myśli, że Dyzma idzie na raut do premiera.",
+       "q": "Pani Walentowa myśli, że Dyzma idzie na przyjęcie do premiera.",
        "options": [
         "prawda",
         "nieprawda",
@@ -6039,18 +5659,32 @@
        "answer": 1
       },
       {
-       "q": "Dlaczego Dyzma myśli, że nikt go nie zauważy na raucie?",
+       "q": "Dlaczego Dyzma myśli, że nikt go nie zauważy na przyjęciu?",
        "options": [
-        "bo na takich przyjęciach goście często się nie znają",
+        "bo ma elegancki frak",
         "bo zna premiera",
-        "bo ma elegancki frak"
+        "bo na takich przyjęciach goście często się nie znają"
        ],
-       "answer": 0
+       "answer": 2
       }
      ],
      "notes": [
       "In Poland at the time, prostitution was legal but controlled. A registered woman had to carry a health booklet, a książeczka, with the dates of her medical checks. Without it she could be arrested. Walentowa is hinting that Mańka pays the family's rent this way: to złapać gościa is to find a client.",
       "Many of the traders at the Kercelak market, especially those buying and selling second-hand clothes, were Jewish. They did not work on Saturday, the Jewish Sabbath. Swoi, \"our own people\", means Christian Poles. Dividing people like this into \"us\" and \"them\" was normal then: Jews had lived in Poland for centuries, but many Poles still saw them as outsiders, and hostility towards them grew during the 1930s."
+     ],
+     "phrases": [
+      {
+       "text": "ma zaszczyt zaprosić",
+       "gloss": "has the honour of inviting (the usual wording of a formal invitation)"
+      },
+      {
+       "text": "daj mi spokój",
+       "gloss": "leave me alone"
+      },
+      {
+       "text": "którego dzisiaj mamy",
+       "gloss": "what's the date today?"
+      }
      ],
      "n": 1,
      "chapter": 1
@@ -7416,28 +7050,36 @@
        ],
        [
         "Uważaj",
-        "uważać"
+        "uważać",
+        null,
+        0
        ],
        [
         " "
        ],
        [
         "pan",
-        "pan"
+        "pan",
+        null,
+        0
        ],
        [
         ", "
        ],
        [
         "do",
-        "do"
+        "do",
+        null,
+        0
        ],
        [
         " "
        ],
        [
         "cholery",
-        "cholera"
+        "cholera",
+        null,
+        0
        ],
        [
         "! "
@@ -9055,14 +8697,18 @@
        ],
        [
         "Najmocniej",
-        "mocno"
+        "mocno",
+        null,
+        1
        ],
        [
         " "
        ],
        [
         "przepraszam",
-        "przepraszać"
+        "przepraszać",
+        null,
+        1
        ],
        [
         "! "
@@ -9326,8 +8972,8 @@
         "? "
        ],
        [
-        "Co",
-        "co"
+        "Przecież",
+        "przecież"
        ],
        [
         " "
@@ -9340,8 +8986,22 @@
         " "
        ],
        [
+        "nic",
+        "nic"
+       ],
+       [
+        " "
+       ],
+       [
         "pana",
         "pan"
+       ],
+       [
+        " "
+       ],
+       [
+        "nie",
+        "nie"
        ],
        [
         " "
@@ -9351,7 +9011,7 @@
         "kosztować"
        ],
        [
-        "?"
+        "."
        ]
       ],
       [
@@ -9742,8 +9402,8 @@
         " "
        ],
        [
-        "raucie",
-        "raut"
+        "przyjęciu",
+        "przyjęcie"
        ],
        [
         " "
@@ -10748,35 +10408,45 @@
        ],
        [
         "Co",
-        "co"
+        "co",
+        null,
+        2
        ],
        [
         " "
        ],
        [
         "ma",
-        "mieć"
+        "mieć",
+        null,
+        2
        ],
        [
         " "
        ],
        [
         "charakter",
-        "charakter"
+        "charakter",
+        null,
+        2
        ],
        [
         " "
        ],
        [
         "do",
-        "do"
+        "do",
+        null,
+        2
        ],
        [
         " "
        ],
        [
         "chronologii",
-        "chronologia"
+        "chronologia",
+        null,
+        2
        ],
        [
         "? — "
@@ -11237,6 +10907,10 @@
       "nałożyć": {
        "gloss": "to put on a plate, to help yourself to food"
       },
+      "nic": {
+       "gloss": "nothing",
+       "note": "nic"
+      },
       "nie": {
        "gloss": "no, not",
        "note": "nie"
@@ -11400,6 +11074,9 @@
       "przechodzić": {
        "gloss": "to walk past"
       },
+      "przecież": {
+       "gloss": "but…, after all (I told you)"
+      },
       "przed": {
        "gloss": "in front of; before"
       },
@@ -11421,6 +11098,9 @@
       "przyjaźnić się": {
        "gloss": "to be friends (with someone)"
       },
+      "przyjęcie": {
+       "gloss": "party, reception"
+      },
       "przyjść": {
        "gloss": "to come (on foot)"
       },
@@ -11432,9 +11112,6 @@
       },
       "płaszcz": {
        "gloss": "coat"
-      },
-      "raut": {
-       "gloss": "formal reception, evening party"
       },
       "raz": {
        "gloss": "once, time; jeszcze raz: again; od razu: at once"
@@ -11810,11 +11487,11 @@
       {
        "q": "Dlaczego na Elektoralnej ludzie szli środkiem ulicy?",
        "options": [
+        "bo nie było tam samochodów",
         "bo na chodnikach nie było już miejsca",
-        "bo wszyscy szli na raut",
-        "bo nie było tam samochodów"
+        "bo wszyscy szli na przyjęcie"
        ],
-       "answer": 0
+       "answer": 1
       },
       {
        "q": "Jak Dyzma czuł się przed hotelem?",
@@ -11853,13 +11530,13 @@
        "answer": 1
       },
       {
-       "q": "Czego Kunicki chciał od Dyzmy na raucie?",
+       "q": "Czego Kunicki chciał od Dyzmy na przyjęciu?",
        "options": [
+        "żeby kupił od niego drewno",
         "żeby przedstawił go ministrowi",
-        "żeby pojechał z nim do Krakowa",
-        "żeby kupił od niego drewno"
+        "żeby pojechał z nim do Krakowa"
        ],
-       "answer": 0
+       "answer": 1
       },
       {
        "q": "Dlaczego minister szybko odszedł od Kunickiego?",
@@ -11882,6 +11559,20 @@
      ],
      "notes": [
       "Phrenology was a 19th-century idea that a person's character can be read from the shape of their skull. By the 1930s scientists had long rejected it, so the minister is judging Dyzma by his jaw on the strength of nonsense. The drunk colonel mishears it as chronologia, the order of dates in time, and wonders what dates have to do with character."
+     ],
+     "phrases": [
+      {
+       "text": "uważaj pan, do cholery",
+       "gloss": "watch it, damn you (deliberately rude: \"pan\" with the verb form for \"ty\")"
+      },
+      {
+       "text": "najmocniej przepraszam",
+       "gloss": "I do apologise, I'm terribly sorry"
+      },
+      {
+       "text": "co ma charakter do chronologii",
+       "gloss": "what has character got to do with chronology? (co ma X do Y: what has X got to do with Y)"
+      }
      ],
      "n": 2,
      "chapter": 1
