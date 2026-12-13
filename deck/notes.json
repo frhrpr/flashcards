@@ -17550,7 +17550,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "commuter cycling to work in the city"
+      "image_query": "commuter cycling to work in the city",
+      "priority": true
     },
     {
       "id": "biegac",
@@ -17586,7 +17587,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "woman jogging in a park in the morning"
+      "image_query": "woman jogging in a park in the morning",
+      "priority": true
     },
     {
       "id": "latac",
@@ -17621,7 +17623,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "seagulls flying over the sea"
+      "image_query": "seagulls flying over the sea",
+      "priority": true
     },
     {
       "id": "plynac",
@@ -17656,7 +17659,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "dog swimming towards a ball in a lake"
+      "image_query": "dog swimming towards a ball in a lake",
+      "priority": true
     },
     {
       "id": "przyjezdzac",
