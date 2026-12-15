@@ -10,7 +10,7 @@ Książki jeszcze leżą w torbach. Ewa myje okna, a Sven niesie stół do kuchn
 
 — Może jest w lodówce? — śmieje się Ewa.
 
-Telefon nie jest w lodówce. Jest w torbie z książkami.
+Telefonu nie ma w lodówce. Jest w torbie z książkami.
 
 Nagle słyszą, że ktoś dzwoni do drzwi. To sąsiad, stary pan z psem. Mieszka tutaj od zawsze i codziennie chodzi z psem do parku.
 
@@ -38,19 +38,19 @@ Wieczorem przychodzą przyjaciele Svena i Ewy. Telewizor jeszcze nie działa, al
 
 Rano Sven znowu szuka telefonu. Ewa otwiera lodówkę i się śmieje.
 
-— Jeszcze pracujesz? — Nie… :: ja / ? / pracować → Nie, już nie pracuję.
-— Już jesteś głodny? — Nie… :: ja / ? / być / głodny → (…)
-— Telewizor już działa? — Tak… :: on / ? / działać → (…)
-— Babcia jeszcze jeździ na rowerze? — Tak… :: ona / ? / jeździć / na rowerze → (…)
-— Jeszcze mieszkacie z mamą? — Nie… :: my / ? / mieszkać / z / mama → (…)
-— Sven już wie? — Nie… :: on / ? / wiedzieć → (…)
-— Pada jeszcze? — Nie… :: deszcz / ? / padać → (…)
-— Już masz bilet? — Tak… :: ja / ? / mieć / bilet → (…)
-— Kuba jeszcze myje okna? — Tak… :: on / ? / myć / okna → (…)
-— Dzieci już śpią? — Nie… :: dzieci / ? / spać → (…)
-— Jeszcze pływasz codziennie? — Tak… :: ja / ? / pływać / codziennie → (…)
-— Ewa jest już w pracy? — Tak… :: ona / ? / być / w pracy → (…)
-— Jeszcze chodzisz na basen? — Nie… :: ja / ? / chodzić / na / basen → (…)
+my / pić / kawa → Pijemy kawę.
+ja / odpowiadać / na / pytanie → (…)
+ty / słyszeć / pies? → (…)
+wy / chcieć / oglądać / film? → (…)
+dzieci / szybko / biegać → (…)
+ja / codziennie / jeździć / na / basen → (…)
+oni / myć / samochód → (…)
+wy / pływać / codziennie? → (…)
+my / chodzić / na / spacer → (…)
+Sven / jutro / jechać / nad / morze → (…)
+ty / oglądać / mecz? → (…)
+Ewa / lubić / herbata → (…)
+ja / pić / woda → (…)
 
 --- pytania ---
 
@@ -179,42 +179,13 @@ dobrze = dobrze
 znowu = znowu
 otwiera = otwierać
 lodówkę = lodówka
-pracujesz = pracować
-pracować = pracować
-pracuję = pracować
-jesteś = być
-głodny = głodny
-być = być
-on = on
-działać = działać
-Babcia = babcia
-jeździ = jeździć
 na = na
-rowerze = rower
-ona = ona
 jeździć = jeździć
-mieszkacie = mieszkać
-mamą = mama
 my = my
-mieszkać = mieszkać
-mama = mama
 wie = wiedzieć
-wiedzieć = wiedzieć
-Pada = padać
-deszcz = deszcz
-padać = padać
-masz = mieć
-bilet = bilet
-mieć = mieć
-Kuba = -
 myć = myć
 Dzieci = dziecko
-śpią = spać
-spać = spać
-pływasz = pływać
 pływać = pływać
-pracy = praca
-chodzisz = chodzić
 basen = basen
 chodzić = chodzić
 pytania = pytanie
@@ -247,3 +218,26 @@ czeka = czekać
 sklepu = sklep
 sąsiad = sąsiad
 idę = iść
+Pijemy = pić
+biegać = biegać
+chcieć = chcieć
+film = film
+herbata = herbata
+jechać = jechać
+jutro = jutro
+kawa = kawa
+lubić = lubić
+mecz = mecz
+morze = morze
+nad = nad
+odpowiadać = odpowiadać
+oni = on
+pić = pić
+pytanie = pytanie
+samochód = samochód
+spacer = spacer
+szybko = szybko
+słyszeć = słyszeć
+ty = ty
+wy = wy
+telefonu = telefon

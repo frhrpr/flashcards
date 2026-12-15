@@ -83,3 +83,11 @@ answers.
 Items 6 and 10 of that exercise needed the locative (*w parku*, *w jeziorze*),
 which has not been taught: a verb right with a wrong ending is the sheet's
 fault. Its story also has *bardzo szczęśliwy*, written before the rule.
+
+## How it went
+
+Taught on 2026-12-13. They read the story but did not reach the grammar: the
+*już/jeszcze* table and exercise are untaught. The homework therefore does not
+practise them; it gets a refresher on the three verb classes instead (see the
+homework file). *Już/jeszcze* is carried over or dropped at the teacher's
+call; the next lesson is planned as the past tense.

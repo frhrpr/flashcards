@@ -1279,6 +1279,11 @@ Deferred on purpose: 4 grades instead of 2, and a stats screen.
   end. Vary them, and read each draft once asking "would a Pole say this?".
   If a phrase is only there because the vocabulary allows it, rewrite it or
   card the word that would make it natural.
+
+  **Something not there is *nie ma* + genitive, never *nie jest w*.** The
+  teacher caught *Telefon nie jest w lodówce* on 2026-12-15: no Pole says it.
+  It is *Telefonu nie ma w lodówce*. The English "is not in" pulls the wrong
+  verb in; any negated "there is / is in" wants *nie ma*.
 - **Lessons are stories.** Each lesson introduces ~10 new words inside a
   short story built from the deck plus those words, because a narrative gives
   each word a hook and the story's lines can become the card sentences later.
