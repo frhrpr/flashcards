@@ -2,6 +2,262 @@
   "schema": 1,
   "episodes": [
     {
+      "id": "12-sniadanie",
+      "title": "Śniadanie",
+      "date": "2026-12-13",
+      "audio": "listen/12-sniadanie.mp3",
+      "seconds": 61,
+      "text": [
+        "W niedzielę rano Ania już nie śpi, ale Marek jeszcze śpi. Ania pije wodę i idzie do parku, bo w niedzielę zawsze biega.",
+        "W parku jest zimno, ale Ania lubi biegać, kiedy jest zimno. Nagle pada deszcz. Ania nie ma parasola, więc szybko biegnie do domu.",
+        "W domu Marek już nie śpi. Jest w kuchni i robi śniadanie: chleb, ser, jajka i herbatę.",
+        "— Jesteś mokra! — mówi Marek.",
+        "— Tak, bo pada — mówi Ania. — A ty już robisz śniadanie?",
+        "— Tak. Jesteś głodna?",
+        "— Bardzo!",
+        "Jedzą w kuchni. Kot jeszcze śpi na krześle. Potem już nie pada, ale Ania już nie chce biegać. Chce pić herbatę i czytać książkę."
+      ],
+      "questions": [
+        {
+          "q": "Co robi Marek, kiedy Ania wstaje?",
+          "options": [
+            "jeszcze śpi",
+            "biega w parku",
+            "robi śniadanie"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Dlaczego Ania idzie do parku?",
+          "options": [
+            "bo pada deszcz",
+            "bo kot jest w parku",
+            "bo lubi biegać"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Dlaczego Ania szybko wraca do domu?",
+          "options": [
+            "bo jest głodna",
+            "bo Marek dzwoni",
+            "bo pada, a ona nie ma parasola"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Co Marek robi w kuchni?",
+          "options": [
+            "herbatę dla kota",
+            "nic, jeszcze śpi",
+            "śniadanie"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Ania jest głodna.",
+          "options": [
+            "prawda",
+            "nieprawda",
+            "nie wiemy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Gdzie śpi kot?",
+          "options": [
+            "na krześle",
+            "na stole",
+            "na łóżku"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co Ania chce robić potem?",
+          "options": [
+            "biegać w parku",
+            "spać",
+            "czytać i pić herbatę"
+          ],
+          "answer": 2
+        }
+      ],
+      "words": {
+        "niedziela": {
+          "gloss": "Sunday",
+          "note": "niedziela"
+        },
+        "rano": {
+          "gloss": "in the morning",
+          "note": "rano"
+        },
+        "już": {
+          "gloss": "already; right away",
+          "note": "juz"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        },
+        "jeszcze": {
+          "gloss": "still, yet",
+          "note": "jeszcze"
+        },
+        "pić": {
+          "gloss": "to drink",
+          "note": "pic"
+        },
+        "woda": {
+          "gloss": "water",
+          "note": "woda"
+        },
+        "iść": {
+          "gloss": "to go (now, on foot)",
+          "note": "isc"
+        },
+        "park": {
+          "gloss": "park",
+          "note": "park"
+        },
+        "zawsze": {
+          "gloss": "always",
+          "note": "zawsze"
+        },
+        "biegać": {
+          "gloss": "to run (regularly, or around)",
+          "note": "biegac"
+        },
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "zimny": {
+          "gloss": "cold",
+          "note": "zimny"
+        },
+        "lubić": {
+          "gloss": "to like",
+          "note": "lubic"
+        },
+        "kiedy": {
+          "gloss": "when",
+          "note": "kiedy"
+        },
+        "nagle": {
+          "gloss": "suddenly",
+          "note": "nagle"
+        },
+        "padać": {
+          "gloss": "to fall",
+          "note": "padac"
+        },
+        "deszcz": {
+          "gloss": "rain",
+          "note": "deszcz"
+        },
+        "mieć": {
+          "gloss": "to have",
+          "note": "miec"
+        },
+        "parasol": {
+          "gloss": "umbrella",
+          "note": "parasol"
+        },
+        "szybko": {
+          "gloss": "quickly, fast",
+          "note": "szybko"
+        },
+        "biec": {
+          "gloss": "to run (now, one trip)",
+          "note": "biec"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "kuchnia": {
+          "gloss": "kitchen",
+          "note": "kuchnia"
+        },
+        "robić": {
+          "gloss": "to do, to make",
+          "note": "robic"
+        },
+        "śniadanie": {
+          "gloss": "breakfast",
+          "note": "sniadanie"
+        },
+        "chleb": {
+          "gloss": "bread",
+          "note": "chleb"
+        },
+        "ser": {
+          "gloss": "cheese",
+          "note": "ser"
+        },
+        "jajko": {
+          "gloss": "egg",
+          "note": "jajko"
+        },
+        "herbata": {
+          "gloss": "tea",
+          "note": "herbata"
+        },
+        "mokry": {
+          "gloss": "wet",
+          "note": "mokry"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "tak": {
+          "gloss": "yes",
+          "note": "tak"
+        },
+        "głodny": {
+          "gloss": "hungry",
+          "note": "glodny"
+        },
+        "bardzo": {
+          "gloss": "very",
+          "note": "bardzo"
+        },
+        "jeść": {
+          "gloss": "to eat",
+          "note": "jesc"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "krzesło": {
+          "gloss": "chair",
+          "note": "krzeslo"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "chcieć": {
+          "gloss": "to want",
+          "note": "chciec"
+        },
+        "czytać": {
+          "gloss": "to read",
+          "note": "czytac"
+        },
+        "książka": {
+          "gloss": "book",
+          "note": "ksiazka"
+        }
+      }
+    },
+    {
       "id": "11-klucz",
       "title": "Klucz",
       "date": "2026-12-10",
