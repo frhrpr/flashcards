@@ -1,88 +1,166 @@
 # What a tap shows for a word with no approved card, one per line: headword | gloss.
 # Plain English for the learner. Grows chapter by chapter; a word keeps its gloss
 # in every later part. tools/reading.py fails on a word with no gloss here.
-Warszawa | Warsaw
 ach | ah, oh
+administrator | manager (of an estate or business)
 adres | address
 aha | aha, I see
+alfons | pimp
+ani | not even; ani…, ani…: neither…, nor…; ani grosza: not a penny; ani słowa: not a word
+bajka | fairy tale; something unreal
 bal | ball (a dance)
+banknot | banknote
 bar | bar, cheap restaurant
 bardziej | more; coraz bardziej: more and more
 bez | without
+bezpiecznie | safe, safely; bezpieczniej: safer
+bezrobotny | unemployed
 biblioteka | library
 bieg | run; w biegu: while it is moving
 bić się | to fight, to hit each other
 blondynka | blonde woman
 bohater | hero
+brama | gateway, the arched entrance into a courtyard
 broda | chin; also beard
+butelka | bottle
+by | would (makes the "would" form: dałby, powiedziałby, ja bym)
+Bóg | God
+całować | to kiss
 cały | whole, all
 cenny | valuable
+cerata | oilcloth (a wipe-clean tablecloth)
+cham | boor, lout (a contemptuous word for peasants and working people)
 charakter | character
 chociaż | although; at least
 cholera | damn (a swear word); idź do cholery: go to hell
 chronologia | chronology, the order of dates
+chudy | thin, skinny
+chusteczka | handkerchief
 chwila | moment; po chwili: a moment later
+cichy | quiet
+cienki | thin
 ciągle | all the time
+ciężko | hard, difficult
 coraz | more and more (coraz bardziej)
+cygaro | cigar
+czarodziej | magician, wizard
+czemu | why (colloquial)
+czesać | to comb
+czterdzieści | forty
+czuć | to feel (czuł, że…: he felt that…)
 czwarty | fourth
 czyli | that is, in other words
 czynsz | rent
 darmo | za darmo: free, for nothing
 dać | to give
+dlatego | that is why
 do widzenia | goodbye
+dodać | to add
 dojść | to reach (on foot), to get to
+dokładnie | carefully, exactly
 dopiero | only (then), not until; dopiero wtedy: only then
+dorożkarz | cab driver (of a horse-drawn cab)
 doskonały | excellent
+dotknąć | to touch
 dozorca | caretaker of a building
 drewno | wood, timber
+duszno | stuffy, airless
+dyrekcja | head office, management; Dyrekcja Lasów Państwowych: the State Forests office
 dyrektor | director, manager (also a polite way to address a boss)
 dzielnica | district, part of a city
 dzisiejszy | today's
 dół | bottom; na dole: at the bottom, downstairs
 długo | for a long time
+e | e tam: oh, come on (it was nothing)
+echo | echo
 elegancki | elegant
 elegancko | elegantly
+energiczny | energetic
 europejski | European
+fabryka | factory
 facet | guy, fellow (informal)
+firanka | net curtain
+forsa | money (slang: dough, cash)
+fotel | armchair
 frak | tailcoat, a man's black evening suit
 frenologia | phrenology
 futro | fur coat
 garnitur | suit
+gasnąć | to go out, to fade (of a light or a star)
 gdyby | if (something that is not so): gdyby nie Mańka: if it weren't for Mańka
 gorąco | hot (było gorąco: it was hot)
 granica | border; za granicę: abroad
 gratulować | to congratulate
+grosz | grosz, a hundredth of a złoty; za grosze: for next to nothing; ani grosza: not a penny
 grubas | fatso, fat man
 gruby | fat
+gwiazda | star
+głupi | stupid
 głupstwo | trifle, nothing important; also something stupid
 głód | hunger
+he | he, he, he: a little laugh
+historia | story; history
+honor | honour
+hotelowy | hotel (adj.)
+im | the (im dłużej…, tym mniej…: the longer…, the less…)
+imponować | to impress
+inaczej | differently
+inteligent | an educated man, one of the intelligentsia
 interes | business, deal; rozmawiać o interesach: to talk business
 jaki | what, what kind of; jaką ma szczękę: what a jaw he has
 jakiś | some, a (someone you don't know)
+jedyny | only, sole
+Jezus | Jesus
+jeśli | if
+kamizelka | waistcoat
+kartka | sheet of paper
 kawałek | piece
+kiedyś | once, at one time
 kieliszek | small glass (for vodka, cognac, wine)
 kieszeń | pocket
+kilka | a few, several
+kilkanaście | a dozen or so (11–19)
+kilo | kilo
+kiszony | pickled; ogórek kiszony: a sour pickle
 kiwnąć | to nod (kiwnąć głową)
+knajpa | pub, cheap bar
 koniak | cognac
 koperta | envelope
+korytarz | corridor
+kotlet | cutlet, chop
+koń | horse
 kraj | country
+krok | step, footstep
 krzyknąć | to shout (once)
 książeczka | booklet
 kupić | to buy
 lepiej | better
+liczyć | to count
 lipiec | July
 litera | letter (a, b, c)
+lokator | lodger
 majątek | estate (land and a manor); also fortune
 malować się | to put on make-up
 mandolina | mandolin
+Maria | Mary; Jezus, Maria!: an exclamation of shock
 marynarka | jacket (of a suit)
 marzyć | to dream (of something you want)
+mebel | piece of furniture; meble: furniture
+miesięcznie | a month, monthly
+milczenie | silence; w milczeniu: in silence
+milczeć | to be silent, to say nothing
+mimo | mimo to: even so
 minister | minister
 ministerstwo | ministry
+miękki | soft
+mniej | less
 mnóstwo | lots of, a crowd of
 mocno | strongly; najmocniej przepraszam: I do apologise
 mocny | strong
 moneta | coin
+morderstwo | murder
+motorowy | motor (adj.); łódź motorowa: motorboat
+mucha | fly
 mundur | uniform
 nadawać się | to be suitable, to be good enough (for something)
 najedzony | full (having eaten enough)
@@ -90,176 +168,328 @@ najwięcej | the most; jak najwięcej: as much as possible
 najwyżej | at most; at worst
 nakrzyczeć | to shout at someone (nakrzyczeć na kogoś)
 napisać | to write
+nastraszyć | to frighten, to threaten
+nauczyć się | to learn
 nawet | even
 nazywać się | to be called
 nałożyć | to put on a plate, to help yourself to food
 niech | let… (niech pan…: would you please…; niech będzie: all right then)
 niedaleko | not far
+niż | than
 no | well…, so…
 obaj | both (two men)
+oblać | to celebrate with a drink (literally: to pour over)
+obojętnie | casually, as if it did not matter
 obok | next to, nearby; obok przechodził: was walking past
+obrazić | to offend
 obserwować | to watch, to observe
+oddawać | to give back, to pay back
 oddać | to give back
 odejść | to walk away
 odjechać | to drive off, to leave (by car, train)
 odjeżdżać | to be driving off, to be leaving
+odliczyć | to count out (money)
+odpoczynek | rest
+odpocząć | to have a rest
+odpowiedzieć | to answer
+odpowiedź | answer
 odwrócić się | to turn round, to turn away
 ogolić się | to shave
 opowiedzieć | to tell (a story, what happened)
+ostrożnie | carefully
+ostry | sharp; harsh, bright (of light)
+oszukać | to cheat, to trick
 oto | here is, this is
 pachnieć | to smell (of something)
+palić się | to burn, to be on (of a light)
+panna | miss, unmarried young woman; panno Maniu: Miss Mania
+papier | paper
 papieros | cigarette
 para | couple, pair
 pasztet | pâté
+pałac | palace; a manor house
+państwo | the state
+państwowy | state (adj.), belonging to the state
 pech | bad luck
+pensja | salary
+pewnie | probably, I suppose
 pewno | na pewno: certainly, surely
 pełno | full of, lots of (było pełno ludzi: it was full of people)
 pianista | pianist
 pielucha | nappy, diaper
 pijany | drunk
 piętnasty | fifteenth; piętnastego: on the fifteenth
+pięćsetka | a 500-złoty note
 plac | square (in a town)
+pobiec | to run (off)
+pochwalić się | to boast, to show off
 poczuć się | to start to feel (poczuł się lepiej: he felt better)
 podać | to hand, to give; podać rękę: to shake hands
 podejść | to come up to, to walk up to
 podnieść | to pick up
+podobać się | to be liked; nie podobam się panu?: don't you like me?
+podpis | signature
+podpisać się | to sign (one's name)
+podróż | journey, trip
+poduszka | pillow
+podziw | admiration
 podłoga | floor
+policja | police
+policzyć | to count
+polowy | field (adj.); łóżko polowe: camp bed
 pomyśleć | to think (once, a thought)
 ponieważ | because, since
+portfel | wallet
+portier | porter, doorman
 posprzątać | to clean up
 postanowić | to decide
+postawić | to put; postawić wódkę: to stand everyone a drink
 poszukać | to look for
+potrafić | to be able to, to manage to
 pozwolić | to allow; pozwól, że ci przedstawię: let me introduce
+położyć | to put, to lay
+południe | noon, midday
+pożyczyć | to lend; to borrow
+prawdziwy | real, true
+prawie | almost
 premier | prime minister
+procent | per cent
 proces | trial, lawsuit
+proponować | to offer, to propose
 prosto | straight; prosto w twarz: right in the face
+proszenie | asking, begging
+prowincja | the provinces (anywhere outside the big city)
 przechodzić | to walk past
 przecież | but…, after all (I told you)
 przeczytać | to read (through)
 przed | in front of; before
 przedstawić | to introduce (one person to another)
+przepijać | to drink away (money)
 przepraszać | to apologise; przepraszam: sorry
 przestraszony | frightened
 przez | because of (przez pana: because of you); through
 przy | at, by (przy oknie: by the window; przy kolacji: at dinner)
 przyjaźnić się | to be friends (with someone)
 przyjechać | to arrive (by car, tram, train)
+przyjąć | to receive, to accept
 przyjęcie | party, reception
 przyjść | to come (on foot)
+przykryć | to cover
+przypomnieć sobie | to remember
 przystojny | handsome
+przysunąć | to move closer
+przytulić się | to cuddle up, to hug
+psiakrew | damn! (a mild curse)
 pułkownik | colonel
 puścić | to let go
 pójść | to go (on foot)
+pół | half; dwa i pół: two and a half
 później | later
 płaszcz | coat
+radzić sobie | to manage, to cope
+ratunek | rescue; jedyny ratunek: the only hope
+robota | work, job (colloquial); mokra robota: see the phrase
 robotniczy | working-class; robotnicza dzielnica: working-class district
 robotnik | worker (in a factory, on a building site)
+rozczarowany | disappointed
 roześmiać się | to burst out laughing
+rozmowa | conversation, talk
 rozpięty | unbuttoned
+rozsądny | sensible, reasonable
+rozłożyć | to unfold, to set up
 rzadki | thin, sparse (hair); rare
 sala | hall, big room
 sam | alone, by oneself; ten sam: the same; w tym samym czasie: at the same time
 sałatka | salad
 schować | to put away, to hide
 sekretarz | secretary
+sen | sleep; dream; jak we śnie: as if in a dream
+seplenić | to lisp
 siebie | oneself; do siebie: to himself
+siedemnaście | seventeen
 silny | strong
 siwy | grey (hair)
 siódmy | seventh; siódma: seven o'clock
+siła | strength
 skończyć się | to end, to stop
+skąd | where from
 spaść | to fall (down)
 spojrzeć | to look, to glance
+spokój | peace, quiet; daj mi spokój: leave me alone
+spragniony | thirsty
 sprawa | matter, business
+sprawdzać | to check
 sprawdzić | to check
+sprytny | clever, cunning
 sprzedać | to sell
+stanąć | to stand (up), to come to a stop
 starszy | older; starszy pan: elderly gentleman
+staruszek | old man
+stać się | to happen
+strach | fear
+stracić | to lose
+strona | side; w stronę domu: towards home
 strój | clothes, outfit
 stuknąć | to knock, to clink
 styl | style
 swój | one's own; swoi: our own people
+szacunek | respect
+szansa | chance
+szczerze | honestly, sincerely
 szczupły | slim
 szczęka | jaw
+szczęście | luck; happiness
+szepnąć | to whisper
 szeptać | to whisper (to each other)
+szeroko | wide
 szkoda | a pity; szkoda sałatki: shame about the salad
+szyja | neck
 sąd | court (of law)
+sąsiadka | neighbour (a woman)
+słabo | badly, poorly
+słoik | jar
 słychać | could be heard; było słychać muzykę: you could hear music
 taki | such, like that; takich jak pan: like you
+taksówkarz | taxi driver
 tango | tango
 targ | market
+tartak | sawmill
 teatralny | theatre (adj.); plac Teatralny: Theatre Square
 teczka | briefcase, bag for papers
+tracić | to lose
 tramwajowy | tram (adj.); przystanek tramwajowy: tram stop
+trudno | oh well, it can't be helped; also: it is hard; trudno o dobrą pracę: good work is hard to find
 trzasnąć | to slam
+trzysta | three hundred
 tu | here
 tyle | so many, so much
 tłuszcz | fat, grease
 ubranie | clothes
+ucichnąć | to go quiet, to die away
+ucieszyć się | to be glad
 uderzyć | to hit
+ukraść | to steal
+umieć | to know how to
 umyć się | to wash (yourself)
+urzędnik | official, clerk
+usiąść | to sit down
 usta | mouth, lips
 uważać | to be careful; uważaj pan!: watch out!
 uścisnąć | to shake (a hand)
+uśmiech | smile
 uśmiechnąć się | to smile
+Warszawa | Warsaw
 wejść | to go in, to enter
 wesele | wedding party
+wesoło | cheerfully
+wesoły | cheerful
+wieczorowy | evening (adj.); strój wieczorowy: evening dress
+wiele | many
 wielki | great, big
 wierzyć | to believe (in)
 wieś | village; countryside; na wsi: in the country
 wieża | tower
+winien | owing; był winien: he owed
+więcej | more
+wpadać | to fall in, to come in
+wrócić | to come back
 wsiadać | to get into (a car, a tram)
 wskoczyć | to jump in, to jump onto
 wspaniały | splendid, great
+wstyd | shame; było mu wstyd: he was ashamed
 wszyscy | everybody
+wszystek | all; wszystkie pieniądze: all the money
 wybuchnąć | to burst out; wybuchnąć śmiechem: to burst out laughing
+wyciągnąć | to hold out, to pull out
+wydać | to spend (money)
+wydać się | to seem
+wygodny | comfortable
 wyjechać | to leave, to go away (by car, train)
 wyjąć | to take out
 wyjść | to go out, to leave
+wymyślony | made up, invented
 wypaść | to fall out
 wypić | to drink (up)
 wyrzucać | to throw out
 wyrzucić | to throw out; wyrzucili go ze szkoły: he was expelled from school
 wysiadać | to get out (of a car, a tram)
+wystarczyć | to be enough
 wziąć | to take
+wódka | vodka
 wąski | narrow
 właściciel | owner
+właśnie | exactly, just
 włożyć | to put on (clothes); to put in
 za | for (kupić za monetę); behind; za drzwi: out of the door
+zabić | to kill
+zabraknąć | to run out
+zaczekać | to wait
+zaimponować | to impress
+zaliczka | advance (money paid before the work)
+zaniepokoić się | to become worried
 zanim | before
 zapakować | to wrap up, to pack
+zaproponować | to offer, to propose
 zaprosić | to invite
 zaproszenie | invitation
+zaprowadzić | to take (someone somewhere), to lead
 zapytać | to ask
+zapłacić | to pay
+zarobić | to earn
+zarzucić | to throw; zarzucić ręce na szyję: to throw one's arms round someone's neck
+zasnąć | to fall asleep
+zaspany | sleepy, half-awake
+zastrzelić się | to shoot oneself
 zaszczyt | honour; ma zaszczyt zaprosić: has the honour of inviting
 zatrudnić | to hire, to give a job
+zatrzeć | to rub; zatrzeć ręce: to rub one's hands (with satisfaction)
+zatrzymać się | to stop
+zatrzymywać się | to stop (again and again)
+zawołać | to call out
 załatwić | to deal with; świetnie pan go załatwił: you sorted him out nicely
+zaśmiać się | to laugh (once, briefly)
+zdrowie | health; wypić czyjeś zdrowie: to drink someone's health
+zdziwienie | surprise
 zdziwiony | surprised
+zdziwić się | to be surprised
 zebrać | to gather up, to pick up
 zegar | clock
+zgadzać się | to agree
+zgoda | agreed! deal!
+zgrabny | shapely, graceful
 zjeść | to eat (up)
+znajomość | acquaintance; znajomości: connections, people one knows
 znajomy | acquaintance, someone you know
 znak | sign, signal
 znany | well-known
 zniszczony | worn out, shabby
+zresztą | anyway
 zrobić | to do, to make
 zrobić się | to become, to get (zrobiło się cicho: it went quiet)
 zrozumieć | to understand (suddenly), to realise
+zsyłać | to send down; Bóg mi pana zsyła: God has sent you to me
+zupełnie | completely
 złapać | to catch, to grab
+złodziej | thief
 złotówka | one złoty (a coin)
+złość | anger; ze złością: angrily
 ósmy | eighth; o ósmej: at eight o'clock
+łapówka | bribe
+łatwo | easily; łatwiej o pracę: it is easier to find work
 łokieć | elbow
+łódź | boat
+ślad | trace; ślady palców: fingerprints
 śmiech | laughter
+śmierdzieć | to stink
 śmieszny | funny
+śpiący | sleepy
 świetnie | brilliantly, very well
 świętować | to celebrate (a holiday)
-Żyd | Jew
+żal | regret, pity; zrobiło mu się jej żal: he felt sorry for her
+żart | joke; dla żartu: as a joke
+żartować | to joke
 żeby | so that, in order to
-dotknąć | to touch
-pewnie | probably, I suppose
-spokój | peace, quiet; daj mi spokój: leave me alone
-słabo | badly, poorly
-trudno | oh well, it can't be helped; also: it is hard
-wieczorowy | evening (adj.); strój wieczorowy: evening dress
-zaśmiać się | to laugh (once, briefly)
+Żyd | Jew
 # Senses that differ from the card's gloss: an entry here wins over the card,
 # and the tap then shows no card picture (it would show the wrong sense).
 drogi | dear (panie drogi: my dear sir); also expensive
@@ -271,3 +501,4 @@ tak | so (tak głodny: so hungry); yes
 koniec | end; w końcu: in the end, finally
 o | about; at (o ósmej: at eight); with (pan o siwych włosach: a man with grey hair)
 jak | how; as; if (jak oddam list: if I give the letter back); jak najwięcej: as much as possible
+miło | nice, pleasant; miło mi: pleased to meet you; było mu miło: he felt pleased

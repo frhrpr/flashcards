@@ -4,7 +4,25 @@
   "year": 1932,
   "source": "https://wolnelektury.pl/katalog/lektura/kariera-nikodema-dyzmy/ (public domain)",
   "parts": [
-    {"file": "01a.story.txt", "title": "Zaproszenie", "chapter": 1},
-    {"file": "01b.story.txt", "title": "Szkoda sałatki", "chapter": 1}
+    {
+      "file": "01a.story.txt",
+      "title": "Zaproszenie",
+      "chapter": 1
+    },
+    {
+      "file": "01b.story.txt",
+      "title": "Szkoda sałatki",
+      "chapter": 1
+    },
+    {
+      "file": "02a.story.txt",
+      "title": "Propozycja",
+      "chapter": 2
+    },
+    {
+      "file": "02b.story.txt",
+      "title": "Mokra robota",
+      "chapter": 2
+    }
   ]
 }
