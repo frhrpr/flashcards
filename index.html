@@ -363,7 +363,26 @@ const WORDS = {
   "basza":      {w:["ba","sz","a"],  g:"pasha",               s:"sz"},
 
   "kosi":       {w:["ko","si",""],   g:"(he) mows",           s:"si"},
-  "koszy":      {w:["ko","sz","y"],  g:"of baskets",          s:"sz"}
+  "koszy":      {w:["ko","sz","y"],  g:"of baskets",          s:"sz"},
+
+  /* Added 2026-12-17, to be recorded in Poland. leć/lecz and cieszę/czeszę
+     replace the three non-minimal pairs taken out on 2026-12-11; the other
+     three give ś/sz, his main confusion, fresh words now that its old pairs
+     have retired. Skipped until audio exists. */
+  "lec-acute":  {w:["le","ć",""],    g:"fly! (imperative)",   s:"ci"},
+  "lecz":       {w:["le","cz",""],   g:"but (formal)",        s:"cz"},
+
+  "ciesze":     {w:["","ci","eszę"], g:"(I) am glad",         s:"ci"},
+  "czesze":     {w:["","cz","eszę"], g:"(I) comb",            s:"cz"},
+
+  "sial":       {w:["","si","ał"],   g:"(he) sowed",          s:"si"},
+  "szal":       {w:["","sz","ał"],   g:"frenzy, craze",       s:"sz"},
+
+  "siew":       {w:["","si","ew"],   g:"sowing",              s:"si"},
+  "szew":       {w:["","sz","ew"],   g:"seam, stitch",        s:"sz"},
+
+  "kaska-acute":{w:["Ka","ś","ka"],  g:"Kaśka (a name)",      s:"si"},
+  "kaszka":     {w:["ka","sz","ka"], g:"porridge, baby cereal", s:"sz"}
 };
 
 /* One row per contrast family. A row of three is three separate pairs at
@@ -389,7 +408,13 @@ const SETS = [
 
   ["miec","miecz"],
   ["bic","bicz"],
-  ["basia","basza"]
+  ["basia","basza"],
+
+  ["lec-acute","lecz"],
+  ["ciesze","czesze"],
+  ["sial","szal"],
+  ["siew","szew"],
+  ["kaska-acute","kaszka"]
 ];
 /* czy/ci, leci/leczy and kosi/koszy were pairs until 2026-12-11 and are
    not minimal pairs: ś/ć before a vowel is spelled si/ci and the vowel is

@@ -944,7 +944,10 @@ plus 12 `kind: "form"` conjugation drills. 206 cards across four types
 Ear training holds **25 minimal pairs** derived from 19 contrast sets, all
 recorded by Alan, Frank and Mikołaj, some with TTS voices too (see
 `ear/takes/README.md`). Three pairs were taken out on 2026-12-11 for not
-being minimal (see the rule under Ear training).
+being minimal (see the rule under Ear training). Five more were added on
+2026-12-17 and wait for audio from the Poland recording session: `leć/lecz`,
+`cieszę/czeszę`, `siał/szał`, `siew/szew`, `Kaśka/kaszka` (30 pairs from 24
+sets once recorded; sheet and cutting lines in `ear/takes/`).
 The c/cz/ć pairs were recorded on 2026-08-24 — this line said otherwise until
 2026-10-25 and sent a reminder about them round for two months.
 

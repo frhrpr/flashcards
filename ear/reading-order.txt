@@ -9,46 +9,61 @@ further down, and that is the whole exercise.
 
     python3 tools/ear_split.py yourfile.wav
 
- 1. piec      piec   (done)
- 2. koś       kos-acute   (done)
- 3. prosię    prosie   (done)
- 4. pasz      pasz   (done)
- 5. kasza     kasza   (done)
- 6. szyk      szyk   (done)
- 7. basza     basza   (done)
- 8. owcza     owcza   (done)
- 9. mocz      mocz   (done)
-10. bicz      bicz   (done)
-11. kasa      kasa   (done)
-12. nić       nic-acute   (done)
-13. pas       pas   (done)
-14. car       car   (done)
-15. wieś      wies-acute   (done)
-16. kosz      kosz   (done)
-17. noś       nos-acute   (done)
-18. bić       bic   (done)
-19. szum      szum   (done)
-20. paś       pas-acute   (done)
-21. płace     place   (done)
-22. Basia     basia   (done)
-23. kos       kos   (done)
-24. moc       moc   (done)
-25. owca      owca   (done)
-26. Kasia     kasia   (done)
-27. wiesz     wiesz   (done)
-28. płacze    placze   (done)
-29. sad       sad   (done)
-30. szok      szok   (done)
-31. nos       nos   (done)
-32. miecz     miecz   (done)
-33. czar      czar   (done)
-34. nic       nic   (done)
-35. piecz     piecz   (done)
-36. syk       syk   (done)
-37. siad      siad   (done)
-38. mieć      miec   (done)
-39. sok       sok   (done)
-40. sum       sum   (done)
-41. proszę    prosze   (done)
+47 of these are already recorded, marked (done) below.
+To record only what is missing, read just the unmarked ones and run:
 
---subset piec,kos-acute,prosie,pasz,kasza,szyk,basza,owcza,mocz,bicz,kasa,nic-acute,pas,car,wies-acute,kosz,nos-acute,bic,szum,pas-acute,place,basia,kos,moc,owca,kasia,wiesz,placze,sad,szok,nos,miecz,czar,nic,piecz,syk,siad,miec,sok,sum,prosze
+    python3 tools/ear_split.py yourfile.wav --subset lec-acute,szal,siew,kaszka,czesze,szew,lecz,sial,ciesze,kaska-acute
+
+ 1. Basia     basia   (done)
+ 2. piecz     piecz   (done)
+ 3. leć       lec-acute
+ 4. prosię    prosie   (done)
+ 5. mieć      miec   (done)
+ 6. szał      szal
+ 7. szyk      szyk   (done)
+ 8. owcza     owcza   (done)
+ 9. wieś      wies-acute   (done)
+10. car       car   (done)
+11. kosz      kosz   (done)
+12. Kasia     kasia   (done)
+13. siew      siew
+14. nić       nic-acute   (done)
+15. bić       bic   (done)
+16. moc       moc   (done)
+17. piec      piec   (done)
+18. nos       nos   (done)
+19. sad       sad   (done)
+20. pasz      pasz   (done)
+21. kaszka    kaszka
+22. szok      szok   (done)
+23. czeszę    czesze
+24. kos       kos   (done)
+25. kasa      kasa   (done)
+26. miecz     miecz   (done)
+27. szew      szew
+28. basza     basza   (done)
+29. czar      czar   (done)
+30. pas       pas   (done)
+31. koś       kos-acute   (done)
+32. nic       nic   (done)
+33. płacze    placze   (done)
+34. szum      szum   (done)
+35. kasza     kasza   (done)
+36. lecz      lecz
+37. bicz      bicz   (done)
+38. siad      siad   (done)
+39. płace     place   (done)
+40. owca      owca   (done)
+41. paś       pas-acute   (done)
+42. siał      sial
+43. noś       nos-acute   (done)
+44. mocz      mocz   (done)
+45. sum       sum   (done)
+46. wiesz     wiesz   (done)
+47. proszę    prosze   (done)
+48. cieszę    ciesze
+49. syk       syk   (done)
+50. Kaśka     kaska-acute
+51. sok       sok   (done)
+
+--subset basia,piecz,lec-acute,prosie,miec,szal,szyk,owcza,wies-acute,car,kosz,kasia,siew,nic-acute,bic,moc,piec,nos,sad,pasz,kaszka,szok,czesze,kos,kasa,miecz,szew,basza,czar,pas,kos-acute,nic,placze,szum,kasza,lecz,bicz,siad,place,owca,pas-acute,sial,nos-acute,mocz,sum,wiesz,prosze,ciesze,syk,kaska-acute,sok

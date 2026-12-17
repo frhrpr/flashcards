@@ -1,0 +1,55 @@
+Reading sheet for the December 2026 recording session in Poland.
+Each part is one recording; each word read 5 times in a row.
+Split each take with its own line below (add --speaker NAME).
+
+Part 1:
+ 1. wiesz     wiesz
+ 2. koś       kos-acute
+ 3. czeszę    czesze
+ 4. lecz      lecz
+ 5. miecz     miecz
+ 6. bicz      bicz
+ 7. Kasia     kasia
+ 8. paś       pas-acute
+ 9. wieś      wies-acute
+10. cieszę    ciesze
+11. kaszka    kaszka
+12. basza     basza
+13. siew      siew
+14. pasz      pasz
+15. siał      sial
+16. mieć      miec
+17. kasza     kasza
+18. bić       bic
+19. proszę    prosze
+20. szew      szew
+21. Basia     basia
+22. kosz      kosz
+23. szał      szal
+24. Kaśka     kaska-acute
+25. prosię    prosie
+26. leć       lec-acute
+
+    python3 tools/ear_split.py TAKE --reps 5 --pad 0.5 --gap 0.5 --subset wiesz,kos-acute,czesze,lecz,miecz,bicz,kasia,pas-acute,wies-acute,ciesze,kaszka,basza,siew,pasz,sial,miec,kasza,bic,prosze,szew,basia,kosz,szal,kaska-acute,prosie,lec-acute
+
+Part 2:
+ 1. szok      szok
+ 2. nos       nos
+ 3. nić       nic-acute
+ 4. sad       sad
+ 5. czar      czar
+ 6. płace     place
+ 7. owcza     owcza
+ 8. szum      szum
+ 9. syk       syk
+10. noś       nos-acute
+11. car       car
+12. nic       nic
+13. owca      owca
+14. sum       sum
+15. płacze    placze
+16. szyk      szyk
+17. sok       sok
+18. siad      siad
+
+    python3 tools/ear_split.py TAKE --reps 5 --pad 0.5 --gap 0.5 --subset szok,nos,nic-acute,sad,czar,place,owcza,szum,syk,nos-acute,car,nic,owca,sum,placze,szyk,sok,siad

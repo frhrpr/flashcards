@@ -95,8 +95,23 @@ pairs. Their clips stay in `ear/raw/` and their `WORDS` entries stay, so every
 the same day, so no take so far was read in the current one.
 
 **Waiting:** `leć/lecz` and `cieszę/czeszę`, to be recorded by Polish
-speakers when the teacher is in Poland (from 2026-12-15). Not yet in
-`WORDS`/`SETS`; add them first, then print the sheet with `ear_split.py`.
+speakers when the teacher is in Poland (from 2026-12-15).
+
+## The Poland session (2026-12-17)
+
+Five pairs were added to `WORDS`/`SETS` on 2026-12-17 and are skipped until
+they have audio: `leć/lecz`, `cieszę/czeszę`, and three new ś/sz pairs,
+`siał/szał`, `siew/szew`, `Kaśka/kaszka`, because ś heard as sz is his main
+confusion and its old pairs have all retired. The reading order was
+regenerated the same day.
+
+The sheet for this session is **not** `reading-order.txt`. It is a priority
+list in two parts, each one recording, each word read five times: part 1 is
+the new words plus the hard and under-recorded ones, part 2 the rest. The
+exact order of each part, and the `--subset` line that cuts it, are in
+`sheet-2026-12-poland.txt`. Use those lines, not the reading order, for any
+take read from that sheet: they were shuffled separately, with pair members
+at least six places apart.
 
 ## The order frank2 and alan1 were read in
 
