@@ -1,0 +1,398 @@
+Kunicki i Dyzma jechali powozem przez pola. Było gorąco i cicho.
+
+— Ładne zboże — powiedział Dyzma.
+
+— Za ładne, niestety — odpowiedział smutno Kunicki.
+
+Dyzma się zaśmiał.
+
+— Mówi pan tak, jakby to był problem.
+
+— Oczywiście, że to problem! To katastrofa dla rolników!
+
+Dyzma chciał powiedzieć, że tego nie rozumie, ale ugryzł się w język.
+
+— W tym roku wszyscy mają za dużo zboża, więc ceny spadają — mówił Kunicki. — Za dwa miesiące będziemy je sprzedawać prawie za darmo.
+
+„Aha! — pomyślał Dyzma. — Najlepiej mówić jak najmniej i o nic nie pytać”. Ale nie chciał wyglądać na głupiego, więc powiedział:
+
+— Ceny pójdą w górę.
+
+— Tylko wtedy, jeśli rząd zacznie kupować zboże!
+
+— A kto panu powiedział, że nie zacznie?
+
+— Co pan mówi?! — krzyknął Kunicki.
+
+Dyzma się przestraszył. Czy powiedział coś głupiego? Ale Kunicki patrzył na niego z podziwem.
+
+— Czy to już pewne?
+
+— Na razie to tylko projekt…
+
+— Panie Nikodemie, to genialny pomysł! Genialny! Przecież siedemdziesiąt procent Polaków to rolnicy. Kiedy rolnik ma pieniądze, to kupiec i robotnik też mają pieniądze. Rząd musi kupić to zboże!
+
+— Ale rząd nie ma pieniędzy — powiedział ostrożnie Dyzma.
+
+— To żaden problem! Państwo może zapłacić obligacjami. Rolnik dostanie teraz papier, a pieniądze za sześć lat. Przez sześć lat ceny na pewno pójdą w górę. Wtedy rząd sprzeda zboże za granicę i jeszcze na tym zarobi! Musi pan o tym porozmawiać z ministrem Jaszuńskim!
+
+— Już dużo o tym rozmawialiśmy — powiedział Dyzma. A pomyślał: „Mądry ten stary! Sam mógłby zostać ministrem”.
+
+Potem wjechali do lasu. Robotnicy ładowali drewno na mały pociąg. Kiedy zobaczyli Kunickiego, zdjęli czapki, ale było widać, że go nie lubią.
+
+— To jest pan Dyzma, nasz nowy administrator — powiedział Kunicki do kierownika.
+
+Pokazał Dyzmie las, tartaki, fabrykę mebli i nową fabrykę papieru. Przez cały czas mówił o cenach, o przepisach i o drewnie. Dyzma miał bardzo poważną minę, więc Kunicki myślał, że uważnie słucha. Ale Dyzma prawie nic nie rozumiał. Był przerażony. Poznawał nowych ludzi, a wszyscy mówili o rzeczach, o których on nigdy nie słyszał. Najchętniej uciekłby od razu.
+
+Wrócili do pałacu dopiero o trzeciej.
+
+— Widzi pan, moje Koborowo to duży interes — powiedział Kunicki. — Można tu jeszcze dużo zrobić, ale to już pana kłopot, kochany panie Nikodemie!
+
+Po obiedzie Kunicki otworzył szafy i wyjął mnóstwo rachunków, listów i dokumentów.
+
+— Widzę, że jest pan zmęczony po podróży. Niech pan teraz odpocznie, a wieczorem pan to przeczyta. Dobrze?
+
+— Dobrze, z przyjemnością — powiedział Dyzma.
+
+W swoim pokoju położył się na kanapie, ale nie mógł zasnąć. Co robić? Powiedzieć staremu prawdę? A może spróbować się czegoś nauczyć? Wtedy mógłby tu zostać dwa albo trzy miesiące. Ale nie dłużej, bo przecież Kunicki czekał na drewno z lasów państwowych, a Dyzma nie mógł mu pomóc.
+
+„Taki sprytny, a sam siebie oszukał” — pomyślał o Kunickim.
+
+Dyzma leżał tak dwie godziny i palił papierosy. Potem wstał, spojrzał na dokumenty na biurku i zaklął. Otworzył drzwi i wyszedł do parku.
+
+--- pytania ---
+
+Dlaczego Kunicki nie cieszy się z ładnego zboża? | *bo będzie musiał je tanio sprzedać | bo nie ma robotników do pracy | bo rząd chce mu je zabrać
+Dlaczego Dyzma nie powiedział, że nie rozumie? | *bo administrator powinien wiedzieć takie rzeczy | bo nie słuchał Kunickiego | bo Kunicki był zły
+[order] Dyzma rozmawiał z ministrem o zbożu. | prawda | *nieprawda | nie wiemy
+Kto naprawdę wymyślił, jak rząd może zapłacić za zboże? | *Kunicki | Dyzma | minister Jaszuński
+Co robotnicy myślą o Kunickim? | *nie są jego przyjaciółmi, ale muszą być grzeczni | cieszą się, że przyjechał | nie wiedzą, kim on jest
+Dlaczego Kunicki nie zauważył, że Dyzma nic nie rozumie? | *bo Dyzma wyglądał bardzo poważnie | bo Dyzma dużo pytał | bo Dyzma wszystko pisał na kartce
+Dlaczego Dyzma nie mógł zasnąć? | *bo nie wiedział, co ma dalej robić | bo zjadł za duży obiad | bo Kunicki ciągle do niego mówił
+Dlaczego Dyzma nie może długo zostać w Koborowie? | *bo Kunicki w końcu zobaczy, że Dyzma nic nie załatwi | bo musi wrócić do Mańki | bo boi się robotników
+
+--- lemmas ---
+kunicki = -
+i = i
+dyzma = -
+jechali = jechać
+powozem = powóz
+przez = przez
+pola = pole
+było = być
+gorąco = gorąco
+cicho = cicho
+ładne = ładny
+zboże = zboże
+powiedział = powiedzieć
+za = za
+niestety = niestety
+odpowiedział = odpowiedzieć
+smutno = smutno
+się = się
+zaśmiał = zaśmiać się
+mówi = mówić
+pan = pan
+tak = tak
+jakby = jakby
+to = to
+był = być
+problem = problem
+oczywiście = oczywiście
+że = że
+katastrofa = katastrofa
+dla = dla
+rolników = rolnik
+chciał = chcieć
+powiedzieć = powiedzieć
+tego = ten
+nie = nie
+rozumie = rozumieć
+ale = ale
+ugryzł = ugryźć
+w = w
+język = język
+tym = to
+roku = rok
+wszyscy = wszyscy
+mają = mieć
+dużo = dużo
+zboża = zboże
+więc = więc
+ceny = cena
+spadają = spadać
+mówił = mówić
+dwa = dwa
+miesiące = miesiąc
+będziemy = być
+je = oni
+sprzedawać = sprzedawać
+prawie = prawie
+darmo = darmo
+aha = aha
+pomyślał = pomyśleć
+najlepiej = najlepiej
+mówić = mówić
+jak = jak
+najmniej = mniej
+o = o
+nic = nic
+pytać = pytać
+wyglądać = wyglądać
+na = na
+głupiego = głupi
+pójdą = pójść
+górę = góra
+tylko = tylko
+wtedy = wtedy
+jeśli = jeśli
+rząd = rząd
+zacznie = zacząć
+kupować = kupować
+a = a
+kto = kto
+panu = pan
+co = co
+krzyknął = krzyknąć
+przestraszył = przestraszyć się
+czy = czy
+coś = coś
+patrzył = patrzeć
+niego = on
+z = z
+podziwem = podziw
+już = już
+pewne = pewny
+razie = raz
+projekt = projekt
+panie = pan
+nikodemie = -
+genialny = genialny
+pomysł = pomysł
+przecież = przecież
+siedemdziesiąt = siedemdziesiąt
+procent = procent
+polaków = Polak
+rolnicy = rolnik
+kiedy = kiedy
+rolnik = rolnik
+ma = mieć
+pieniądze = pieniądze
+kupiec = kupiec
+robotnik = robotnik
+też = też
+musi = musieć
+kupić = kupić
+pieniędzy = pieniądze
+ostrożnie = ostrożnie
+żaden = żaden
+państwo = państwo
+może = może
+zapłacić = zapłacić
+obligacjami = obligacja
+dostanie = dostać
+teraz = teraz
+papier = papier
+sześć = sześć
+lat = rok
+pewno = pewno
+sprzeda = sprzedać
+granicę = granica
+jeszcze = jeszcze
+zarobi = zarobić
+porozmawiać = porozmawiać
+ministrem = minister
+jaszuńskim = -
+rozmawialiśmy = rozmawiać
+mądry = mądry
+ten = ten
+stary = stary
+sam = sam
+mógłby = móc
+zostać = zostać
+potem = potem
+wjechali = wjechać
+do = do
+lasu = las
+robotnicy = robotnik
+ładowali = ładować
+drewno = drewno
+mały = mały
+pociąg = pociąg
+zobaczyli = zobaczyć
+kunickiego = -
+zdjęli = zdjąć
+czapki = czapka
+widać = widać
+go = on
+lubią = lubić
+jest = być
+nasz = nasz
+nowy = nowy
+administrator = administrator
+kierownika = kierownik
+pokazał = pokazać
+dyzmie = -
+las = las
+tartaki = tartak
+fabrykę = fabryka
+mebli = mebel
+nową = nowy
+papieru = papier
+cały = cały
+czas = czas
+cenach = cena
+przepisach = przepis
+drewnie = drewno
+miał = mieć
+bardzo = bardzo
+poważną = poważny
+minę = mina
+myślał = myśleć
+uważnie = uważnie
+słucha = słuchać
+rozumiał = rozumieć
+przerażony = przerażony
+poznawał = poznawać
+nowych = nowy
+ludzi = ludzie
+mówili = mówić
+rzeczach = rzecz
+których = który
+on = on
+nigdy = nigdy
+słyszał = słyszeć
+najchętniej = chętnie
+uciekłby = uciec
+od = od
+razu = raz
+wrócili = wrócić
+pałacu = pałac
+dopiero = dopiero
+trzeciej = trzeci
+widzi = widzieć
+moje = mój
+koborowo = -
+duży = duży
+interes = interes
+można = można
+tu = tu
+zrobić = zrobić
+pana = pan
+kłopot = kłopot
+kochany = kochany
+po = po
+obiedzie = obiad
+otworzył = otworzyć
+szafy = szafa
+wyjął = wyjąć
+mnóstwo = mnóstwo
+rachunków = rachunek
+listów = list
+dokumentów = dokument
+widzę = widzieć
+zmęczony = zmęczony
+podróży = podróż
+niech = niech
+odpocznie = odpocząć
+wieczorem = wieczór
+przeczyta = przeczytać
+dobrze = dobrze
+przyjemnością = przyjemność
+swoim = swój
+pokoju = pokój
+położył = położyć
+kanapie = kanapa
+mógł = móc
+zasnąć = zasnąć
+robić = robić
+staremu = stary
+prawdę = prawda
+spróbować = spróbować
+czegoś = coś
+nauczyć = nauczyć się
+albo = albo
+trzy = trzy
+dłużej = długo
+bo = bo
+czekał = czekać
+lasów = las
+państwowych = państwowy
+mu = on
+pomóc = pomóc
+taki = taki
+sprytny = sprytny
+siebie = siebie
+oszukał = oszukać
+kunickim = -
+leżał = leżeć
+dwie = dwa
+godziny = godzina
+palił = palić
+papierosy = papieros
+wstał = wstać
+spojrzał = spojrzeć
+dokumenty = dokument
+biurku = biurko
+zaklął = zakląć
+drzwi = drzwi
+wyszedł = wyjść
+parku = park
+pytania = pytanie
+dlaczego = dlaczego
+cieszy = cieszyć się
+ładnego = ładny
+będzie = być
+musiał = musieć
+tanio = tanio
+sprzedać = sprzedać
+robotników = robotnik
+pracy = praca
+chce = chcieć
+zabrać = zabrać
+powinien = powinien
+wiedzieć = wiedzieć
+takie = taki
+rzeczy = rzecz
+słuchał = słuchać
+zły = zły
+rozmawiał = rozmawiać
+zbożu = zboże
+prawda = prawda
+nieprawda = nieprawda
+wiemy = wiedzieć
+naprawdę = naprawdę
+wymyślił = wymyślić
+minister = minister
+jaszuński = -
+myślą = myśleć
+są = być
+jego = on
+przyjaciółmi = przyjaciel
+muszą = musieć
+być = być
+grzeczni = grzeczny
+cieszą = cieszyć się
+przyjechał = przyjechać
+wiedzą = wiedzieć
+kim = kto
+zauważył = zauważyć
+wyglądał = wyglądać
+poważnie = poważnie
+pytał = pytać
+wszystko = wszystko
+pisał = pisać
+kartce = kartka
+wiedział = wiedzieć
+dalej = dalej
+zjadł = zjeść
+obiad = obiad
+ciągle = ciągle
+długo = długo
+koborowie = -
+końcu = koniec
+zobaczy = zobaczyć
+załatwi = załatwić
+wrócić = wrócić
+mańki = -
+boi = bać się

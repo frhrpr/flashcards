@@ -22,3 +22,6 @@ dyzma-02a
 dyzma-02b
 nowe-mieszkanie
 raz-w-miesiacu
+dyzma-03a
+dyzma-03b
+dyzma-03c

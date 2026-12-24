@@ -672,16 +672,25 @@ at A2–B1 on its own tile, which every profile sees. How to add a part is in
   storycheck's new-word errors are expected here. It still maps every token,
   and that mapping is the tap gloss. No audio. Book words do not become cards
   (not yet, anyway).
-- **Parts of about 600–800 words**, two per original chapter, eight questions
-  each. The teacher sets the release pace. A part goes live only once its id
+- **Parts of about 500–700 words**, two or three per original chapter (split
+  by scene), eight questions each. Chapter 3 went to three shorter parts after
+  the 720-word part 4 took half as many look-ups again as the others. The teacher sets the release pace. A part goes live only once its id
   is in `read/approved.txt`.
 - **Nothing unpleasant is cut.** Mańka's trade, Walenty's remark about Jews:
   part of the value is seeing how people thought then. Context goes in a
   one-off English **introduction** and in **notes** (`notes.txt`, a dotted
-  word with *, read on a tap). There are at most two or three notes per part,
-  only where a reader today would misread the passage. They are factual, with
-  no moral, and they name a prejudice as a prejudice. The original's names
-  are kept.
+  word with *, read on a tap). They are factual, with no moral, and they name
+  a prejudice as a prejudice. The original's names are kept.
+- **Be liberal with the notes** (standing rule, 2026-12-24; it replaced "two
+  or three per part at most"). History, culture, daily life, places, prices,
+  manners: anything that is fun or interesting to know. A note costs nothing,
+  because a reader who does not care does not tap it. Check the facts.
+- **Write for someone learning modern Polish** (standing rule, 2026-12-24).
+  Read every draft from that side, and replace a dated word with what people
+  say today: *raut* → *przyjęcie*, *posada* → *praca*. A thing that no longer
+  exists (*dorożka*, *monokl*) keeps its name and gets a note. So does a dated
+  form kept for character (*siadaj pan*), and the gloss says it is dated or
+  rude, so that nobody learns it as normal.
 - **Plain retelling, idioms cut.** Chapter 1 was revised on the day because
   the retelling had grown extras (*mruknął*, *psie pieniądze*, *raut*,
   *Pilnuj pan siebie*) and an odd Mańka scene. An idiom is cut unless it is

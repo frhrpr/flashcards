@@ -15,7 +15,7 @@ book/<id>/phrases.txt   phrase | gloss: idioms glossed as a whole, book-wide
 
 ## Adding a part
 
-1. Retell the next piece of the original into `NNx.story.txt`: about 600–800
+1. Retell the next piece of the original into `NNx.story.txt`: about 500–700
    words, past tense, natural Polish, eight questions written to the Story
    questions rules in CLAUDE.md. Keep the original's names, and keep what is
    unpleasant in it. The teacher asked for that: the point is partly to see
@@ -34,9 +34,13 @@ book/<id>/phrases.txt   phrase | gloss: idioms glossed as a whole, book-wide
    `python3 tools/reading.py --books-all > /dev/null` names any it lacks. A
    glossary entry wins over a card's gloss, so add one also where the card's
    sense is wrong for the book (`drogi` is "dear" in *Panie drogi*).
-4. Notes, if the part needs any: at most two or three, where a reader today
-   would misread the passage without context. Keep them factual, with no
-   moral at the end, and name a prejudice as a prejudice.
+   **Modern Polish.** Read the draft as someone learning today's language.
+   Replace dated words with current ones (*raut* → *przyjęcie*). Keep an old
+   word only for a thing that has no modern name, or for character, and say
+   so in its gloss or a note.
+4. Notes: be liberal. History, culture, daily life, places, prices, manners:
+   whatever is interesting. Readers can ignore them. Keep them factual, check
+   the facts, no moral at the end, and name a prejudice as a prejudice.
 5. `node tools/smoke.mjs` builds every part, approved or not.
 6. Show the teacher the text, questions, glosses and any new notes. Only
    when they say yes, add the part id to `read/approved.txt`, run

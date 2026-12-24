@@ -23,6 +23,21 @@
       "file": "02b.story.txt",
       "title": "Mokra robota",
       "chapter": 2
+    },
+    {
+      "file": "03a.story.txt",
+      "title": "Koborowo",
+      "chapter": 3
+    },
+    {
+      "file": "03b.story.txt",
+      "title": "Za dużo zboża",
+      "chapter": 3
+    },
+    {
+      "file": "03c.story.txt",
+      "title": "Hrabia",
+      "chapter": 3
     }
   ]
 }

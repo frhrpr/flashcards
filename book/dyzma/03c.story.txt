@@ -1,0 +1,446 @@
+Park był ogromny. Dyzma długo szedł, a potem usiadł na ławce pod starym drzewem. Ciągle myślał o tym samym: co robić?
+
+Nagle usłyszał za sobą szybkie kroki. Obok ławki szedł młody, bardzo elegancki mężczyzna z monoklem w oku. Był wysoki i chudy. Miał długą szyję i małą, bladą twarz, jak chore dziecko. Za nim biegł malutki pies. Kiedy pies zobaczył Dyzmę, zaczął szczekać.
+
+Mężczyzna stanął przed ławką i pokazał na Dyzmę bardzo długim palcem.
+
+— Kto pan jest?
+
+Dyzma wstał.
+
+— Jestem nowym administratorem. Nazywam się Nikodem Dyzma.
+
+— Hrabia Ponimirski. Siadaj pan! Cicho, Brutus! Nazwałem psa Brutus, bo to nie ma sensu. A dlaczego imię psa ma mieć sens?
+
+Dyzma usiadł. Trochę bał się tego hrabiego, ale był też ciekawy.
+
+— Słyszałem o panu — mówił hrabia. — Podobno jest pan kimś ważnym. Dlatego muszę panu powiedzieć prawdę o moim szwagrze. To złodziej!
+
+— O kim pan hrabia mówi?
+
+— O tym chamie, o Kuniku!
+
+— O panu Kunickim?
+
+— Jaki Kunicki?! — krzyknął hrabia. — Kunicki to dobre szlacheckie nazwisko, a on je ukradł! On nazywa się po prostu Kunik. Jego matka była praczką, a ojca nikt nie zna. A moja siostra, hrabianka Ponimirska, jest dzisiaj panią Kunik!
+
+— To znaczy, że pan Kunicki jest mężem pana siostry?
+
+Hrabia wstał. Jego blada twarz zrobiła się czerwona.
+
+— Milcz pan! Przy mnie nie wolno mówić „Kunicki”! Kunik! Ku-nik! Proszę powtórzyć!
+
+— Kunik — powiedział przestraszony Dyzma.
+
+Hrabia od razu się uspokoił, usiadł i nawet się uśmiechnął.
+
+— Mój pies też tego nie wiedział. Lubił mojego szwagra, ale szwagier go kopnął. Bydlę! Kunik to bydlę i pies to bydlę. Zresztą ja też jestem bydlę. — Nagle hrabia wybuchnął śmiechem. — I pan też!
+
+„To wariat” — pomyślał Dyzma.
+
+— Myśli pan, że jestem wariatem? — Hrabia złapał go za rękę. — Kunik panu tak powiedział? A może moja siostra? Co mówiła Nina?
+
+— Nikt mi nic nie mówił!
+
+— A wie pan, że nie wolno mi wchodzić do pałacu? Że muszę jeść sam? Nie mogę nawet wyjść z parku, bo Kunik kazał służącym bić mnie kijami!
+
+— Ale dlaczego?
+
+— Bo to ja powinienem być tutaj panem! Koborowo zawsze należało do mojej rodziny!
+
+— Więc pan Kunic… pan Kunik dostał Koborowo, kiedy ożenił się z pana siostrą?
+
+Hrabia zakrył twarz rękami i nic nie powiedział. Po chwili Dyzma zobaczył, że hrabia płacze. Pies też zaczął płakać. Hrabia wyjął z kieszeni chusteczkę i wytarł oczy.
+
+— Przepraszam. Mam słabe nerwy. Czy pan mówi po angielsku?
+
+— Nie.
+
+— To świetnie! Lubię pana i nie chcę, żeby było panu przykro. Kiedy będę chciał pana obrazić, zrobię to po angielsku. Dobrze?
+
+— Dobrze — zgodził się Dyzma.
+
+— Kunik oszukał moją rodzinę i zabrał nam Koborowo. Ale kiedyś pójdę do sądu i on będzie siedział w więzieniu! Która godzina?
+
+— Wpół do ósmej.
+
+— Już? Muszę iść, bo nie dostanę kolacji. Niech pan tu przyjdzie jutro o tej samej godzinie. I niech pan nikomu nie mówi, że pan ze mną rozmawiał. Słowo honoru?
+
+— Słowo honoru.
+
+— Wierzę panu, chociaż Dyzma to nazwisko chama, a chamy nie mają honoru. Żegnam!
+
+Hrabia odszedł szybkim krokiem, a mały pies pobiegł za nim.
+
+— Wariat — powiedział głośno Dyzma. — Na pewno wariat. Ale może mówił prawdę? U wielkich panów zawsze są jakieś brudne sprawy… Zresztą to nie moja sprawa!
+
+Zapalił papierosa. Z daleka usłyszał gong. Kolacja! Dyzma wstał z ławki i poszedł w stronę pałacu.
+
+--- pytania ---
+
+Kim jest hrabia dla Niny? | *jej bratem | jej ojcem | jej pierwszym mężem
+Dlaczego hrabia krzyczał na Dyzmę? | *bo nie chce słyszeć nazwiska, którego używa jego szwagier | bo Dyzma siedział na jego ławce | bo Dyzma kopnął psa
+Co hrabia mówi o rodzinie Kunickiego? | *że była biedna i prosta | że jest stara i szlachecka | że zawsze mieszkała w Koborowie
+Dlaczego hrabia płakał? | *bo jego rodzina straciła dom i majątek | bo służący go bili | bo jego pies był chory
+Kiedy hrabia będzie mówił do Dyzmy po angielsku? | *kiedy będzie chciał powiedzieć coś niemiłego | kiedy przyjdzie Kunicki | kiedy będzie mówił o Ninie
+Dlaczego hrabia nagle skończył rozmowę? | *bo mógł zostać bez jedzenia | bo zobaczył służących z kijami | bo Dyzma go obraził
+[order] Hrabia myśli, że Dyzma jest z dobrej rodziny. | prawda | *nieprawda | nie wiemy
+Co Dyzma myśli o słowach hrabiego? | *że wariat też może mówić prawdę | że wszystko to nieprawda | że musi szybko powiedzieć o nich Kunickiemu
+
+--- lemmas ---
+park = park
+był = być
+ogromny = ogromny
+dyzma = -
+długo = długo
+szedł = iść
+a = a
+potem = potem
+usiadł = usiąść
+na = na
+ławce = ławka
+pod = pod
+starym = stary
+drzewem = drzewo
+ciągle = ciągle
+myślał = myśleć
+o = o
+tym = to
+samym = ten sam
+co = co
+robić = robić
+nagle = nagle
+usłyszał = usłyszeć
+za = za
+sobą = siebie
+szybkie = szybki
+kroki = krok
+obok = obok
+ławki = ławka
+młody = młody
+bardzo = bardzo
+elegancki = elegancki
+mężczyzna = mężczyzna
+z = z
+monoklem = monokl
+w = w
+oku = oko
+wysoki = wysoki
+i = i
+chudy = chudy
+miał = mieć
+długą = długi
+szyję = szyja
+małą = mały
+bladą = blady
+twarz = twarz
+jak = jak
+chore = chory
+dziecko = dziecko
+nim = on
+biegł = biec
+malutki = malutki
+pies = pies
+kiedy = kiedy
+zobaczył = zobaczyć
+dyzmę = -
+zaczął = zacząć
+szczekać = szczekać
+stanął = stanąć
+przed = przed
+ławką = ławka
+pokazał = pokazać
+długim = długi
+palcem = palec
+kto = kto
+pan = pan
+jest = być
+wstał = wstać
+jestem = być
+nowym = nowy
+administratorem = administrator
+nazywam = nazywać się
+się = się
+nikodem = -
+hrabia = hrabia
+ponimirski = -
+siadaj = siadać
+cicho = cicho
+brutus = -
+nazwałem = nazwać
+psa = pies
+bo = bo
+to = to
+nie = nie
+ma = mieć
+sensu = sens
+dlaczego = dlaczego
+imię = imię
+mieć = mieć
+sens = sens
+trochę = trochę
+bał = bać się
+tego = ten
+hrabiego = hrabia
+ale = ale
+też = też
+ciekawy = ciekawy
+słyszałem = słyszeć
+panu = pan
+mówił = mówić
+podobno = podobno
+kimś = ktoś
+ważnym = ważny
+dlatego = dlatego
+muszę = musieć
+powiedzieć = powiedzieć
+prawdę = prawda
+moim = mój
+szwagrze = szwagier
+złodziej = złodziej
+kim = kto
+mówi = mówić
+chamie = cham
+kuniku = -
+kunickim = -
+jaki = jaki
+kunicki = -
+krzyknął = krzyknąć
+dobre = dobry
+szlacheckie = szlachecki
+nazwisko = nazwisko
+on = on
+je = oni
+ukradł = ukraść
+nazywa = nazywać się
+po = po
+prostu = prosty
+kunik = -
+jego = on
+matka = matka
+była = być
+praczką = praczka
+ojca = ojciec
+nikt = nikt
+zna = znać
+moja = mój
+siostra = siostra
+hrabianka = hrabianka
+ponimirska = -
+dzisiaj = dzisiaj
+panią = pani
+znaczy = znaczyć
+że = że
+mężem = mąż
+pana = pan
+siostry = siostra
+blada = blady
+zrobiła = zrobić się
+czerwona = czerwony
+milcz = milczeć
+przy = przy
+mnie = ja
+wolno = wolno
+mówić = mówić
+ku = -
+nik = -
+proszę = proszę
+powtórzyć = powtórzyć
+powiedział = powiedzieć
+przestraszony = przestraszony
+od = od
+razu = raz
+uspokoił = uspokoić się
+nawet = nawet
+uśmiechnął = uśmiechnąć się
+mój = mój
+wiedział = wiedzieć
+lubił = lubić
+mojego = mój
+szwagra = szwagier
+szwagier = szwagier
+go = on
+kopnął = kopnąć
+bydlę = bydlę
+zresztą = zresztą
+ja = ja
+wybuchnął = wybuchnąć
+śmiechem = śmiech
+wariat = wariat
+pomyślał = pomyśleć
+myśli = myśleć
+wariatem = wariat
+złapał = złapać
+rękę = ręka
+tak = tak
+może = może
+mówiła = mówić
+nina = -
+mi = ja
+nic = nic
+wie = wiedzieć
+wchodzić = wchodzić
+do = do
+pałacu = pałac
+jeść = jeść
+sam = sam
+mogę = móc
+wyjść = wyjść
+parku = park
+kazał = kazać
+służącym = służący
+bić = bić
+kijami = kij
+powinienem = powinien
+być = być
+tutaj = tutaj
+panem = pan
+koborowo = -
+zawsze = zawsze
+należało = należeć
+mojej = mój
+rodziny = rodzina
+więc = więc
+kunic = -
+dostał = dostać
+ożenił = ożenić się
+siostrą = siostra
+zakrył = zakryć
+rękami = ręka
+chwili = chwila
+płacze = płakać
+płakać = płakać
+wyjął = wyjąć
+kieszeni = kieszeń
+chusteczkę = chusteczka
+wytarł = wytrzeć
+oczy = oko
+przepraszam = przepraszać
+mam = mieć
+słabe = słaby
+nerwy = nerw
+czy = czy
+angielsku = angielski
+świetnie = świetnie
+lubię = lubić
+chcę = chcieć
+żeby = żeby
+było = być
+przykro = przykro
+będę = być
+chciał = chcieć
+obrazić = obrazić
+zrobię = zrobić
+dobrze = dobrze
+zgodził = zgodzić się
+oszukał = oszukać
+moją = mój
+rodzinę = rodzina
+zabrał = zabrać
+nam = my
+kiedyś = kiedyś
+pójdę = pójść
+sądu = sąd
+będzie = być
+siedział = siedzieć
+więzieniu = więzienie
+która = który
+godzina = godzina
+wpół = wpół
+ósmej = ósmy
+już = już
+iść = iść
+dostanę = dostać
+kolacji = kolacja
+niech = niech
+tu = tu
+przyjdzie = przyjść
+jutro = jutro
+tej = ten
+samej = ten sam
+godzinie = godzina
+nikomu = nikt
+ze = z
+mną = ja
+rozmawiał = rozmawiać
+słowo = słowo
+honoru = honor
+wierzę = wierzyć
+chociaż = chociaż
+chama = cham
+chamy = cham
+mają = mieć
+żegnam = żegnać
+odszedł = odejść
+szybkim = szybki
+krokiem = krok
+mały = mały
+pobiegł = pobiec
+głośno = głośno
+pewno = pewno
+u = u
+wielkich = wielki
+panów = pan
+są = być
+jakieś = jakiś
+brudne = brudny
+sprawy = sprawa
+sprawa = sprawa
+zapalił = zapalić
+papierosa = papieros
+daleka = daleko
+gong = gong
+kolacja = kolacja
+poszedł = pójść
+stronę = strona
+pytania = pytanie
+dla = dla
+niny = -
+jej = ona
+bratem = brat
+ojcem = ojciec
+pierwszym = pierwszy
+krzyczał = krzyczeć
+chce = chcieć
+słyszeć = słyszeć
+nazwiska = nazwisko
+którego = który
+używa = używać
+rodzinie = rodzina
+kunickiego = -
+biedna = biedny
+prosta = prosty
+stara = stary
+szlachecka = szlachecki
+mieszkała = mieszkać
+koborowie = -
+płakał = płakać
+rodzina = rodzina
+straciła = stracić
+dom = dom
+majątek = majątek
+służący = służący
+bili = bić
+chory = chory
+dyzmy = -
+coś = coś
+niemiłego = niemiły
+ninie = -
+skończył = skończyć
+rozmowę = rozmowa
+mógł = móc
+zostać = zostać
+bez = bez
+jedzenia = jedzenie
+służących = służący
+obraził = obrazić
+dobrej = dobry
+prawda = prawda
+nieprawda = nieprawda
+wiemy = wiedzieć
+słowach = słowo
+wszystko = wszystko
+musi = musieć
+szybko = szybko
+nich = oni
+kunickiemu = -

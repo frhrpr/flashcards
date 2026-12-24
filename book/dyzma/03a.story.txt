@@ -1,0 +1,440 @@
+Następnego dnia Dyzma cały ranek robił zakupy. Wiedział, że musi dobrze wyglądać. Kupił koszule, krawaty, dwa garnitury, bardzo żółte buty i piękne skórzane walizki. Wydał dużo pieniędzy, ale był z siebie zadowolony.
+
+Pociąg odjeżdżał wieczorem. Mańka chciała pojechać z Dyzmą na dworzec, ale kiedy zobaczyła jego nowe ubranie i walizki, nie miała odwagi o to zapytać. Wybiegła za nim tylko na schody i mocno go pocałowała.
+
+— Wrócisz? — zawołała, kiedy dorożka ruszyła.
+
+— Wrócę! — odpowiedział Dyzma i pomachał kapeluszem.
+
+Pierwszy raz w życiu jechał drugą klasą. Siedzenia były miękkie, a konduktor był bardzo grzeczny. Po kilku stacjach Dyzma został w przedziale sam i mógł spokojnie pomyśleć. Rozumiał już, dlaczego Kunicki dał mu pracę. Stary myślał, że Dyzma jest ważnym człowiekiem i przyjacielem ministra Jaszuńskiego. Nie może się dowiedzieć, że to nieprawda!
+
+„Dwa i pół tysiąca miesięcznie, a mieszkanie i jedzenie za darmo! — liczył Dyzma. — Żeby tylko zostać tam trzy miesiące… A może pół roku? Trzeba mówić jak najmniej, a o sobie ani słowa”.
+
+Rano pociąg dojechał do stacji Koborowo. Na Dyzmę czekał już służący.
+
+— Samochód stoi przed stacją, panie administratorze — powiedział i wziął walizki.
+
+Jechali obok fabryk, a potem długą aleją. Na końcu alei stał wielki pałac. Z pałacu wybiegł Kunicki w długim szlafroku w kolorowe kwiaty. W pierwszej chwili Dyzma myślał, że to kobieta.
+
+Kunicki uścisnął go i od razu zaczął mówić, jeszcze szybciej niż w Warszawie. Dał Dyzmie dwa piękne pokoje na parterze i zaprosił go na śniadanie.
+
+Ale najpierw Dyzma poszedł do łazienki. Nigdy w życiu nie kąpał się w wannie. Bardzo mu się to podobało, ale po kąpieli woda była prawie czarna. Kiedy wrócił do pokoju, jego ubranie i buty były już wyczyszczone.
+
+„Psiakrew! Tutaj człowiek nic nie musi robić sam!” — pomyślał z podziwem.
+
+Przed śniadaniem Kunicki pokazał mu pałac. Wszędzie były miękkie dywany, wielkie lustra i drogie obrazy. Dyzma nigdy nie widział takiego bogactwa.
+
+— Sam to wszystko urządziłem! — mówił Kunicki.
+
+Potem do jadalni weszły dwie młode kobiety. Dyzma się zdziwił. Wiedział, że Kunicki ma żonę i córkę, ale obie wyglądały jak jego córki. Żona, Nina, miała najwyżej dwadzieścia sześć lat. Była piękną blondynką o dużych niebieskich oczach. Córka, Kasia, była trochę młodsza. Miała krótkie włosy i nosiła krawat, jak mężczyzna.
+
+— Bardzo mi miło — powiedziała Nina. — Dużo o panu słyszałam.
+
+Przy stole Kunicki ciągle mówił, a Dyzma patrzył, jak jedzą inni, i robił to samo. W końcu Kunicki przestał mówić, bo pił kawę.
+
+— I jak się panu podoba nasz dom? — zapytała Nina.
+
+— Bardzo bogaty — odpowiedział Dyzma.
+
+Nina zrobiła się czerwona.
+
+— To gust mojego męża — powiedziała.
+
+— He, he, he! — zaśmiał się Kunicki. — Po ślubie właśnie o to była nasza pierwsza kłótnia! Ja tyle pracowałem, żeby moja żona miała piękny dom, a ona…
+
+— Przestań, proszę — powiedziała Nina.
+
+— Tato, po co o tym mówisz? — zapytała Kasia. — Przecież widzisz, że Ninie jest przykro.
+
+Nina wstała.
+
+— Nie będziemy panom przeszkadzać — powiedziała zimno i obie panie wyszły.
+
+Tak skończyło się śniadanie. Dyzma jadł bardzo mało, żeby wyglądać elegancko, i teraz był głodny.
+
+— Moja żona jest jeszcze młoda — powiedział Kunicki, kiedy zostali sami. — Ma w głowie same marzenia. A córka zawsze jej pomaga. Baby zawsze trzymają się razem! No, jedziemy. Pokażę panu moje Koborowo.
+
+--- pytania ---
+
+Dlaczego Mańka nie pojechała z Dyzmą na dworzec? | *bo Dyzma był teraz dla niej zbyt elegancki | bo Dyzma jej na to nie pozwolił | bo musiała iść do pracy
+Czego Dyzma bał się w pociągu? | *że Kunicki odkryje, kim on naprawdę jest | że wydał za dużo pieniędzy | że nikt nie będzie na niego czekał
+Kogo Dyzma zobaczył przed pałacem? | *Kunickiego w szlafroku | kobietę w długiej sukience | dwie młode kobiety
+Dlaczego woda w wannie była prawie czarna? | *bo Dyzma był bardzo brudny | bo Dyzma mył w niej buty | bo wanna była stara
+Co zdziwiło Dyzmę, kiedy zobaczył obie panie? | *że żona Kunickiego jest taka młoda | że Kunicki ma dwie córki | że Nina zna ministra
+Dlaczego Dyzma patrzył, jak jedzą inni? | *bo nie wiedział, jak trzeba jeść przy eleganckim stole | bo nie dostał śniadania | bo podobała mu się Nina
+[order] Ninie podoba się pałac. | prawda | *nieprawda | nie wiemy
+Dlaczego Dyzma po śniadaniu był głodny? | *bo nie chciał pokazać, ile może zjeść | bo jedzenie mu nie smakowało | bo Kunicki zjadł prawie wszystko
+
+--- lemmas ---
+następnego = następny
+dnia = dzień
+dyzma = -
+cały = cały
+ranek = ranek
+robił = robić
+zakupy = zakupy
+wiedział = wiedzieć
+że = że
+musi = musieć
+dobrze = dobrze
+wyglądać = wyglądać
+kupił = kupić
+koszule = koszula
+krawaty = krawat
+dwa = dwa
+garnitury = garnitur
+bardzo = bardzo
+żółte = żółty
+buty = but
+i = i
+piękne = piękny
+skórzane = skórzany
+walizki = walizka
+wydał = wydać
+dużo = dużo
+pieniędzy = pieniądze
+ale = ale
+był = być
+z = z
+siebie = siebie
+zadowolony = zadowolony
+pociąg = pociąg
+odjeżdżał = odjeżdżać
+wieczorem = wieczór
+mańka = -
+chciała = chcieć
+pojechać = pojechać
+dyzmą = -
+na = na
+dworzec = dworzec
+kiedy = kiedy
+zobaczyła = zobaczyć
+jego = on
+nowe = nowy
+ubranie = ubranie
+nie = nie
+miała = mieć
+odwagi = odwaga
+o = o
+to = to
+zapytać = zapytać
+wybiegła = wybiec
+za = za
+nim = on
+tylko = tylko
+schody = schody
+mocno = mocno
+go = on
+pocałowała = pocałować
+wrócisz = wrócić
+zawołała = zawołać
+dorożka = dorożka
+ruszyła = ruszyć
+wrócę = wrócić
+odpowiedział = odpowiedzieć
+pomachał = pomachać
+kapeluszem = kapelusz
+pierwszy = pierwszy
+raz = raz
+w = w
+życiu = życie
+jechał = jechać
+drugą = drugi
+klasą = klasa
+siedzenia = siedzenie
+były = być
+miękkie = miękki
+a = a
+konduktor = konduktor
+grzeczny = grzeczny
+po = po
+kilku = kilka
+stacjach = stacja
+został = zostać
+przedziale = przedział
+sam = sam
+mógł = móc
+spokojnie = spokojnie
+pomyśleć = pomyśleć
+rozumiał = rozumieć
+już = już
+dlaczego = dlaczego
+kunicki = -
+dał = dać
+mu = on
+pracę = praca
+stary = stary
+myślał = myśleć
+jest = być
+ważnym = ważny
+człowiekiem = człowiek
+przyjacielem = przyjaciel
+ministra = minister
+jaszuńskiego = -
+może = może
+się = się
+dowiedzieć = dowiedzieć się
+nieprawda = nieprawda
+pół = pół
+tysiąca = tysiąc
+miesięcznie = miesięcznie
+mieszkanie = mieszkanie
+jedzenie = jedzenie
+darmo = darmo
+liczył = liczyć
+żeby = żeby
+zostać = zostać
+tam = tam
+trzy = trzy
+miesiące = miesiąc
+roku = rok
+trzeba = trzeba
+mówić = mówić
+jak = jak
+najmniej = mniej
+sobie = siebie
+ani = ani
+słowa = słowo
+rano = rano
+dojechał = dojechać
+do = do
+stacji = stacja
+koborowo = -
+dyzmę = -
+czekał = czekać
+służący = służący
+samochód = samochód
+stoi = stać
+przed = przed
+stacją = stacja
+panie = pan
+administratorze = administrator
+powiedział = powiedzieć
+wziął = wziąć
+jechali = jechać
+obok = obok
+fabryk = fabryka
+potem = potem
+długą = długi
+aleją = aleja
+końcu = koniec
+alei = aleja
+stał = stać
+wielki = wielki
+pałac = pałac
+pałacu = pałac
+wybiegł = wybiec
+długim = długi
+szlafroku = szlafrok
+kolorowe = kolorowy
+kwiaty = kwiat
+pierwszej = pierwszy
+chwili = chwila
+kobieta = kobieta
+uścisnął = uścisnąć
+od = od
+razu = raz
+zaczął = zacząć
+jeszcze = jeszcze
+szybciej = szybko
+niż = niż
+warszawie = Warszawa
+dyzmie = -
+pokoje = pokój
+parterze = parter
+zaprosił = zaprosić
+śniadanie = śniadanie
+najpierw = najpierw
+poszedł = pójść
+łazienki = łazienka
+nigdy = nigdy
+kąpał = kąpać się
+wannie = wanna
+podobało = podobać się
+kąpieli = kąpiel
+woda = woda
+była = być
+prawie = prawie
+czarna = czarny
+wrócił = wrócić
+pokoju = pokój
+wyczyszczone = wyczyszczony
+psiakrew = psiakrew
+tutaj = tutaj
+człowiek = człowiek
+nic = nic
+robić = robić
+pomyślał = pomyśleć
+podziwem = podziw
+śniadaniem = śniadanie
+pokazał = pokazać
+wszędzie = wszędzie
+dywany = dywan
+wielkie = wielki
+lustra = lustro
+obrazy = obraz
+drogie = drogi
+widział = widzieć
+takiego = taki
+bogactwa = bogactwo
+wszystko = wszystko
+urządziłem = urządzić
+mówił = mówić
+jadalni = jadalnia
+weszły = wejść
+dwie = dwa
+młode = młody
+kobiety = kobieta
+zdziwił = zdziwić się
+ma = mieć
+żonę = żona
+córkę = córka
+obie = obie
+wyglądały = wyglądać
+córki = córka
+żona = żona
+nina = -
+najwyżej = najwyżej
+dwadzieścia = dwadzieścia
+sześć = sześć
+lat = rok
+piękną = piękny
+blondynką = blondynka
+dużych = duży
+niebieskich = niebieski
+oczach = oko
+córka = córka
+kasia = -
+trochę = trochę
+młodsza = młody
+krótkie = krótki
+włosy = włosy
+nosiła = nosić
+krawat = krawat
+mężczyzna = mężczyzna
+mi = ja
+miło = miło
+powiedziała = powiedzieć
+panu = pan
+słyszałam = słyszeć
+przy = przy
+stole = stół
+ciągle = ciągle
+patrzył = patrzeć
+jedzą = jeść
+inni = inny
+samo = ten sam
+przestał = przestać
+bo = bo
+pił = pić
+kawę = kawa
+podoba = podobać się
+nasz = nasz
+dom = dom
+zapytała = zapytać
+bogaty = bogaty
+zrobiła = zrobić się
+czerwona = czerwony
+gust = gust
+mojego = mój
+męża = mąż
+he = he
+zaśmiał = zaśmiać się
+ślubie = ślub
+właśnie = właśnie
+nasza = nasz
+pierwsza = pierwszy
+kłótnia = kłótnia
+ja = ja
+tyle = tyle
+pracowałem = pracować
+moja = mój
+piękny = piękny
+ona = ona
+przestań = przestać
+proszę = proszę
+tato = tata
+co = co
+tym = to
+mówisz = mówić
+przecież = przecież
+widzisz = widzieć
+ninie = -
+przykro = przykro
+wstała = wstać
+będziemy = być
+panom = pan
+przeszkadzać = przeszkadzać
+zimno = zimno
+wyszły = wyjść
+tak = tak
+skończyło = skończyć się
+jadł = jeść
+mało = mało
+elegancko = elegancko
+teraz = teraz
+głodny = głodny
+młoda = młody
+zostali = zostać
+sami = sam
+głowie = głowa
+same = sam
+marzenia = marzenie
+zawsze = zawsze
+jej = ona
+pomaga = pomagać
+baby = baba
+trzymają = trzymać się
+razem = razem
+no = no
+jedziemy = jechać
+pokażę = pokazać
+moje = mój
+pytania = pytanie
+pojechała = pojechać
+dla = dla
+niej = ona
+zbyt = zbyt
+elegancki = elegancki
+pozwolił = pozwolić
+musiała = musieć
+iść = iść
+pracy = praca
+czego = co
+bał = bać się
+pociągu = pociąg
+odkryje = odkryć
+kim = kto
+on = on
+naprawdę = naprawdę
+nikt = nikt
+będzie = być
+niego = on
+kogo = kto
+zobaczył = zobaczyć
+pałacem = pałac
+kunickiego = -
+kobietę = kobieta
+długiej = długi
+sukience = sukienka
+brudny = brudny
+mył = myć
+wanna = wanna
+stara = stary
+zdziwiło = zdziwić
+taka = taki
+zna = znać
+jeść = jeść
+eleganckim = elegancki
+dostał = dostać
+śniadania = śniadanie
+podobała = podobać się
+prawda = prawda
+wiemy = wiedzieć
+śniadaniu = śniadanie
+chciał = chcieć
+pokazać = pokazać
+ile = ile
+zjeść = zjeść
+smakowało = smakować
+zjadł = zjeść
