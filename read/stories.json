@@ -2280,7 +2280,8 @@
      "note": "robic"
     },
     "sam": {
-     "gloss": "alone"
+     "gloss": "alone, on one's own",
+     "note": "sam"
     },
     "siedzieć": {
      "gloss": "to be sitting",
@@ -2362,7 +2363,8 @@
      "gloss": "in"
     },
     "wczoraj": {
-     "gloss": "yesterday"
+     "gloss": "yesterday",
+     "note": "wczoraj"
     },
     "wiadomość": {
      "gloss": "message",
@@ -2494,6 +2496,2382 @@
       "w domu z Kubą"
      ],
      "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "gdzie-byles",
+   "title": "Gdzie byłeś?",
+   "date": "2026-12-28",
+   "paras": [
+    [
+     [
+      "W",
+      "w"
+     ],
+     [
+      " "
+     ],
+     [
+      "niedzielę",
+      "niedziela"
+     ],
+     [
+      " "
+     ],
+     [
+      "rano",
+      "rano"
+     ],
+     [
+      " "
+     ],
+     [
+      "Sven"
+     ],
+     [
+      " "
+     ],
+     [
+      "siedzi",
+      "siedzieć"
+     ],
+     [
+      " "
+     ],
+     [
+      "w",
+      "w"
+     ],
+     [
+      " "
+     ],
+     [
+      "kuchni",
+      "kuchnia"
+     ],
+     [
+      ". "
+     ],
+     [
+      "Jego",
+      "jego"
+     ],
+     [
+      " "
+     ],
+     [
+      "kawa",
+      "kawa"
+     ],
+     [
+      " "
+     ],
+     [
+      "jest",
+      "być"
+     ],
+     [
+      " "
+     ],
+     [
+      "już",
+      "już"
+     ],
+     [
+      " "
+     ],
+     [
+      "zimna",
+      "zimny"
+     ],
+     [
+      ", "
+     ],
+     [
+      "ale",
+      "ale"
+     ],
+     [
+      " "
+     ],
+     [
+      "on",
+      "on"
+     ],
+     [
+      " "
+     ],
+     [
+      "jej",
+      "ona"
+     ],
+     [
+      " "
+     ],
+     [
+      "nie",
+      "nie"
+     ],
+     [
+      " "
+     ],
+     [
+      "pije",
+      "pić"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Dlaczego",
+      "dlaczego"
+     ],
+     [
+      " "
+     ],
+     [
+      "jesteś",
+      "być"
+     ],
+     [
+      " "
+     ],
+     [
+      "zły",
+      "zły"
+     ],
+     [
+      "? — "
+     ],
+     [
+      "pyta",
+      "pytać"
+     ],
+     [
+      " "
+     ],
+     [
+      "Ewa"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Bo",
+      "bo"
+     ],
+     [
+      " "
+     ],
+     [
+      "wczoraj",
+      "wczoraj"
+     ],
+     [
+      " "
+     ],
+     [
+      "czekałem",
+      "czekać"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "Kubę"
+     ],
+     [
+      " "
+     ],
+     [
+      "w",
+      "w"
+     ],
+     [
+      " "
+     ],
+     [
+      "kawiarni",
+      "kawiarnia"
+     ],
+     [
+      " — "
+     ],
+     [
+      "odpowiada",
+      "odpowiadać"
+     ],
+     [
+      " "
+     ],
+     [
+      "Sven"
+     ],
+     [
+      ". — "
+     ],
+     [
+      "Czekałem",
+      "czekać"
+     ],
+     [
+      " "
+     ],
+     [
+      "bardzo",
+      "bardzo"
+     ],
+     [
+      " "
+     ],
+     [
+      "długo",
+      "długo"
+     ],
+     [
+      ", "
+     ],
+     [
+      "ale",
+      "ale"
+     ],
+     [
+      " "
+     ],
+     [
+      "Kuby"
+     ],
+     [
+      " "
+     ],
+     [
+      "nie",
+      "nie"
+     ],
+     [
+      " "
+     ],
+     [
+      "było",
+      "być"
+     ],
+     [
+      ". "
+     ],
+     [
+      "Siedziałem",
+      "siedzieć"
+     ],
+     [
+      " "
+     ],
+     [
+      "sam",
+      "sam"
+     ],
+     [
+      ". "
+     ],
+     [
+      "Kelner",
+      "kelner"
+     ],
+     [
+      " "
+     ],
+     [
+      "dwa",
+      "dwa"
+     ],
+     [
+      " "
+     ],
+     [
+      "razy",
+      "raz"
+     ],
+     [
+      " "
+     ],
+     [
+      "pytał",
+      "pytać"
+     ],
+     [
+      ", "
+     ],
+     [
+      "czy",
+      "czy"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "kogoś",
+      "ktoś"
+     ],
+     [
+      " "
+     ],
+     [
+      "czekam",
+      "czekać"
+     ],
+     [
+      "!"
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Dzwoniłeś",
+      "dzwonić"
+     ],
+     [
+      " "
+     ],
+     [
+      "do",
+      "do"
+     ],
+     [
+      " "
+     ],
+     [
+      "niego",
+      "on"
+     ],
+     [
+      "?"
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Dziesięć",
+      "dziesięć"
+     ],
+     [
+      " "
+     ],
+     [
+      "razy",
+      "raz"
+     ],
+     [
+      "! "
+     ],
+     [
+      "Ale",
+      "ale"
+     ],
+     [
+      " "
+     ],
+     [
+      "Kuba"
+     ],
+     [
+      " "
+     ],
+     [
+      "nie",
+      "nie"
+     ],
+     [
+      " "
+     ],
+     [
+      "odbierał",
+      "odbierać"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "Nagle",
+      "nagle"
+     ],
+     [
+      " "
+     ],
+     [
+      "ktoś",
+      "ktoś"
+     ],
+     [
+      " "
+     ],
+     [
+      "dzwoni",
+      "dzwonić"
+     ],
+     [
+      " "
+     ],
+     [
+      "do",
+      "do"
+     ],
+     [
+      " "
+     ],
+     [
+      "drzwi",
+      "drzwi"
+     ],
+     [
+      ". "
+     ],
+     [
+      "To",
+      "to"
+     ],
+     [
+      " "
+     ],
+     [
+      "Kuba"
+     ],
+     [
+      ". "
+     ],
+     [
+      "On",
+      "on"
+     ],
+     [
+      " "
+     ],
+     [
+      "też",
+      "też"
+     ],
+     [
+      " "
+     ],
+     [
+      "jest",
+      "być"
+     ],
+     [
+      " "
+     ],
+     [
+      "zły",
+      "zły"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Sven"
+     ],
+     [
+      "! "
+     ],
+     [
+      "Gdzie",
+      "gdzie"
+     ],
+     [
+      " "
+     ],
+     [
+      "wczoraj",
+      "wczoraj"
+     ],
+     [
+      " "
+     ],
+     [
+      "byłeś",
+      "być"
+     ],
+     [
+      "? — "
+     ],
+     [
+      "pyta",
+      "pytać"
+     ],
+     [
+      ". — "
+     ],
+     [
+      "Czekałem",
+      "czekać"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "ciebie",
+      "ty"
+     ],
+     [
+      " "
+     ],
+     [
+      "cały",
+      "cały"
+     ],
+     [
+      " "
+     ],
+     [
+      "wieczór",
+      "wieczór"
+     ],
+     [
+      "!"
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Nie",
+      "nie"
+     ],
+     [
+      ", "
+     ],
+     [
+      "to",
+      "to"
+     ],
+     [
+      " "
+     ],
+     [
+      "ja",
+      "ja"
+     ],
+     [
+      " "
+     ],
+     [
+      "czekałem",
+      "czekać"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "ciebie",
+      "ty"
+     ],
+     [
+      "! — "
+     ],
+     [
+      "krzyczy",
+      "krzyczeć"
+     ],
+     [
+      " "
+     ],
+     [
+      "Sven"
+     ],
+     [
+      ". — "
+     ],
+     [
+      "Dlaczego",
+      "dlaczego"
+     ],
+     [
+      " "
+     ],
+     [
+      "nie",
+      "nie"
+     ],
+     [
+      " "
+     ],
+     [
+      "odbierałeś",
+      "odbierać"
+     ],
+     [
+      " "
+     ],
+     [
+      "telefonu",
+      "telefon"
+     ],
+     [
+      "?"
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Bo",
+      "bo"
+     ],
+     [
+      " "
+     ],
+     [
+      "jest",
+      "być"
+     ],
+     [
+      " "
+     ],
+     [
+      "zepsuty",
+      "zepsuty"
+     ],
+     [
+      ". "
+     ],
+     [
+      "Od",
+      "od"
+     ],
+     [
+      " "
+     ],
+     [
+      "piątku",
+      "piątek"
+     ],
+     [
+      " "
+     ],
+     [
+      "nie",
+      "nie"
+     ],
+     [
+      " "
+     ],
+     [
+      "działa",
+      "działać"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "Ewa"
+     ],
+     [
+      " "
+     ],
+     [
+      "daje",
+      "dawać"
+     ],
+     [
+      " "
+     ],
+     [
+      "Kubie"
+     ],
+     [
+      " "
+     ],
+     [
+      "kawę",
+      "kawa"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Kuba"
+     ],
+     [
+      ", "
+     ],
+     [
+      "a",
+      "a"
+     ],
+     [
+      " "
+     ],
+     [
+      "gdzie",
+      "gdzie"
+     ],
+     [
+      " "
+     ],
+     [
+      "czekałeś",
+      "czekać"
+     ],
+     [
+      "? — "
+     ],
+     [
+      "pyta",
+      "pytać"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "W",
+      "w"
+     ],
+     [
+      " "
+     ],
+     [
+      "kawiarni",
+      "kawiarnia"
+     ],
+     [
+      " „"
+     ],
+     [
+      "Pod",
+      "pod"
+     ],
+     [
+      " "
+     ],
+     [
+      "Kotem",
+      "kot"
+     ],
+     [
+      "”, "
+     ],
+     [
+      "blisko",
+      "blisko"
+     ],
+     [
+      " "
+     ],
+     [
+      "parku",
+      "park"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "To",
+      "to"
+     ],
+     [
+      " "
+     ],
+     [
+      "dziwne",
+      "dziwny"
+     ],
+     [
+      " — "
+     ],
+     [
+      "mówi",
+      "mówić"
+     ],
+     [
+      " "
+     ],
+     [
+      "Sven"
+     ],
+     [
+      ". — "
+     ],
+     [
+      "Ja",
+      "ja"
+     ],
+     [
+      " "
+     ],
+     [
+      "też",
+      "też"
+     ],
+     [
+      " "
+     ],
+     [
+      "tam",
+      "tam"
+     ],
+     [
+      " "
+     ],
+     [
+      "byłem",
+      "być"
+     ],
+     [
+      ", "
+     ],
+     [
+      "ale",
+      "ale"
+     ],
+     [
+      " "
+     ],
+     [
+      "cię",
+      "ty"
+     ],
+     [
+      " "
+     ],
+     [
+      "nie",
+      "nie"
+     ],
+     [
+      " "
+     ],
+     [
+      "widziałem",
+      "widzieć"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "A",
+      "a"
+     ],
+     [
+      " "
+     ],
+     [
+      "słyszałeś",
+      "słyszeć"
+     ],
+     [
+      " "
+     ],
+     [
+      "muzykę",
+      "muzyka"
+     ],
+     [
+      "? — "
+     ],
+     [
+      "pyta",
+      "pytać"
+     ],
+     [
+      " "
+     ],
+     [
+      "Kuba"
+     ],
+     [
+      ". — "
+     ],
+     [
+      "Kobieta",
+      "kobieta"
+     ],
+     [
+      " "
+     ],
+     [
+      "grała",
+      "grać"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "gitarze",
+      "gitara"
+     ],
+     [
+      " "
+     ],
+     [
+      "i",
+      "i"
+     ],
+     [
+      " "
+     ],
+     [
+      "śpiewała",
+      "śpiewać"
+     ],
+     [
+      " "
+     ],
+     [
+      "po",
+      "po"
+     ],
+     [
+      " "
+     ],
+     [
+      "polsku",
+      "po polsku"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Tak",
+      "tak"
+     ],
+     [
+      ", "
+     ],
+     [
+      "słyszałem",
+      "słyszeć"
+     ],
+     [
+      "! "
+     ],
+     [
+      "Bardzo",
+      "bardzo"
+     ],
+     [
+      " "
+     ],
+     [
+      "dobrze",
+      "dobrze"
+     ],
+     [
+      " "
+     ],
+     [
+      "śpiewała",
+      "śpiewać"
+     ],
+     [
+      ". "
+     ],
+     [
+      "I",
+      "i"
+     ],
+     [
+      " "
+     ],
+     [
+      "miała",
+      "mieć"
+     ],
+     [
+      " "
+     ],
+     [
+      "ładną",
+      "ładny"
+     ],
+     [
+      " "
+     ],
+     [
+      "czerwoną",
+      "czerwony"
+     ],
+     [
+      " "
+     ],
+     [
+      "sukienkę",
+      "sukienka"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Sukienkę",
+      "sukienka"
+     ],
+     [
+      "? "
+     ],
+     [
+      "Nie",
+      "nie"
+     ],
+     [
+      " "
+     ],
+     [
+      "wiem",
+      "wiedzieć"
+     ],
+     [
+      ", "
+     ],
+     [
+      "ja",
+      "ja"
+     ],
+     [
+      " "
+     ],
+     [
+      "tylko",
+      "tylko"
+     ],
+     [
+      " "
+     ],
+     [
+      "słyszałem",
+      "słyszeć"
+     ],
+     [
+      " "
+     ],
+     [
+      "muzykę",
+      "muzyka"
+     ],
+     [
+      ". "
+     ],
+     [
+      "Siedziałem",
+      "siedzieć"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "piętrze",
+      "piętro"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "Sven"
+     ],
+     [
+      " "
+     ],
+     [
+      "patrzy",
+      "patrzeć"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "Kubę"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "piętrze",
+      "piętro"
+     ],
+     [
+      "? "
+     ],
+     [
+      "Tam",
+      "tam"
+     ],
+     [
+      " "
+     ],
+     [
+      "jest",
+      "być"
+     ],
+     [
+      " "
+     ],
+     [
+      "piętro",
+      "piętro"
+     ],
+     [
+      "?"
+     ]
+    ],
+    [
+     [
+      "Ewa"
+     ],
+     [
+      " "
+     ],
+     [
+      "się",
+      "się"
+     ],
+     [
+      " "
+     ],
+     [
+      "śmieje",
+      "śmiać się"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Teraz",
+      "teraz"
+     ],
+     [
+      " "
+     ],
+     [
+      "już",
+      "już"
+     ],
+     [
+      " "
+     ],
+     [
+      "wszystko",
+      "wszystko"
+     ],
+     [
+      " "
+     ],
+     [
+      "rozumiem",
+      "rozumieć"
+     ],
+     [
+      " — "
+     ],
+     [
+      "mówi",
+      "mówić"
+     ],
+     [
+      ". — "
+     ],
+     [
+      "Sven"
+     ],
+     [
+      " "
+     ],
+     [
+      "czekał",
+      "czekać"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "ciebie",
+      "ty"
+     ],
+     [
+      ", "
+     ],
+     [
+      "a",
+      "a"
+     ],
+     [
+      " "
+     ],
+     [
+      "ty",
+      "ty"
+     ],
+     [
+      " "
+     ],
+     [
+      "czekałeś",
+      "czekać"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "niego",
+      "on"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "piętrze",
+      "piętro"
+     ],
+     [
+      "!"
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "A",
+      "a"
+     ],
+     [
+      " "
+     ],
+     [
+      "ja",
+      "ja"
+     ],
+     [
+      " "
+     ],
+     [
+      "miałem",
+      "mieć"
+     ],
+     [
+      " "
+     ],
+     [
+      "dla",
+      "dla"
+     ],
+     [
+      " "
+     ],
+     [
+      "ciebie",
+      "ty"
+     ],
+     [
+      " "
+     ],
+     [
+      "ciasto",
+      "ciasto"
+     ],
+     [
+      ", "
+     ],
+     [
+      "Sven"
+     ],
+     [
+      " — "
+     ],
+     [
+      "mówi",
+      "mówić"
+     ],
+     [
+      " "
+     ],
+     [
+      "Kuba"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Tak",
+      "tak"
+     ],
+     [
+      "? "
+     ],
+     [
+      "I",
+      "i"
+     ],
+     [
+      " "
+     ],
+     [
+      "gdzie",
+      "gdzie"
+     ],
+     [
+      " "
+     ],
+     [
+      "jest",
+      "być"
+     ],
+     [
+      " "
+     ],
+     [
+      "to",
+      "to"
+     ],
+     [
+      " "
+     ],
+     [
+      "ciasto",
+      "ciasto"
+     ],
+     [
+      "?"
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "No",
+      "no"
+     ],
+     [
+      "… "
+     ],
+     [
+      "Czekałem",
+      "czekać"
+     ],
+     [
+      " "
+     ],
+     [
+      "bardzo",
+      "bardzo"
+     ],
+     [
+      " "
+     ],
+     [
+      "długo",
+      "długo"
+     ],
+     [
+      ". "
+     ],
+     [
+      "I",
+      "i"
+     ],
+     [
+      " "
+     ],
+     [
+      "byłem",
+      "być"
+     ],
+     [
+      " "
+     ],
+     [
+      "głodny",
+      "głodny"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "Teraz",
+      "teraz"
+     ],
+     [
+      " "
+     ],
+     [
+      "Sven"
+     ],
+     [
+      " "
+     ],
+     [
+      "też",
+      "też"
+     ],
+     [
+      " "
+     ],
+     [
+      "się",
+      "się"
+     ],
+     [
+      " "
+     ],
+     [
+      "śmieje",
+      "śmiać się"
+     ],
+     [
+      ". "
+     ],
+     [
+      "Już",
+      "już"
+     ],
+     [
+      " "
+     ],
+     [
+      "nie",
+      "nie"
+     ],
+     [
+      " "
+     ],
+     [
+      "jest",
+      "być"
+     ],
+     [
+      " "
+     ],
+     [
+      "zły",
+      "zły"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "A",
+      "a"
+     ],
+     [
+      " "
+     ],
+     [
+      "ty",
+      "ty"
+     ],
+     [
+      ", "
+     ],
+     [
+      "Ewa"
+     ],
+     [
+      "? — "
+     ],
+     [
+      "pyta",
+      "pytać"
+     ],
+     [
+      " "
+     ],
+     [
+      "Kuba"
+     ],
+     [
+      ". — "
+     ],
+     [
+      "Co",
+      "co"
+     ],
+     [
+      " "
+     ],
+     [
+      "robiłaś",
+      "robić"
+     ],
+     [
+      " "
+     ],
+     [
+      "wczoraj",
+      "wczoraj"
+     ],
+     [
+      "?"
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Ja",
+      "ja"
+     ],
+     [
+      "? "
+     ],
+     [
+      "Byłam",
+      "być"
+     ],
+     [
+      " "
+     ],
+     [
+      "w",
+      "w"
+     ],
+     [
+      " "
+     ],
+     [
+      "domu",
+      "dom"
+     ],
+     [
+      ". "
+     ],
+     [
+      "Piłam",
+      "pić"
+     ],
+     [
+      " "
+     ],
+     [
+      "herbatę",
+      "herbata"
+     ],
+     [
+      ", "
+     ],
+     [
+      "oglądałam",
+      "oglądać"
+     ],
+     [
+      " "
+     ],
+     [
+      "film",
+      "film"
+     ],
+     [
+      " "
+     ],
+     [
+      "i",
+      "i"
+     ],
+     [
+      " "
+     ],
+     [
+      "na",
+      "na"
+     ],
+     [
+      " "
+     ],
+     [
+      "nikogo",
+      "nikt"
+     ],
+     [
+      " "
+     ],
+     [
+      "nie",
+      "nie"
+     ],
+     [
+      " "
+     ],
+     [
+      "czekałam",
+      "czekać"
+     ],
+     [
+      ". "
+     ],
+     [
+      "To",
+      "to"
+     ],
+     [
+      " "
+     ],
+     [
+      "był",
+      "być"
+     ],
+     [
+      " "
+     ],
+     [
+      "bardzo",
+      "bardzo"
+     ],
+     [
+      " "
+     ],
+     [
+      "dobry",
+      "dobry"
+     ],
+     [
+      " "
+     ],
+     [
+      "wieczór",
+      "wieczór"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Kuba"
+     ],
+     [
+      ", "
+     ],
+     [
+      "w",
+      "w"
+     ],
+     [
+      " "
+     ],
+     [
+      "sobotę",
+      "sobota"
+     ],
+     [
+      " "
+     ],
+     [
+      "znowu",
+      "znowu"
+     ],
+     [
+      " "
+     ],
+     [
+      "kawa",
+      "kawa"
+     ],
+     [
+      "? — "
+     ],
+     [
+      "pyta",
+      "pytać"
+     ],
+     [
+      " "
+     ],
+     [
+      "Sven"
+     ],
+     [
+      "."
+     ]
+    ],
+    [
+     [
+      "— "
+     ],
+     [
+      "Tak",
+      "tak"
+     ],
+     [
+      ", "
+     ],
+     [
+      "ale",
+      "ale"
+     ],
+     [
+      " "
+     ],
+     [
+      "tutaj",
+      "tutaj"
+     ],
+     [
+      "! — "
+     ],
+     [
+      "mówi",
+      "mówić"
+     ],
+     [
+      " "
+     ],
+     [
+      "Ewa"
+     ],
+     [
+      ". — "
+     ],
+     [
+      "U",
+      "u"
+     ],
+     [
+      " "
+     ],
+     [
+      "nas",
+      "my"
+     ],
+     [
+      " "
+     ],
+     [
+      "nie",
+      "nie"
+     ],
+     [
+      " "
+     ],
+     [
+      "ma",
+      "mieć"
+     ],
+     [
+      " "
+     ],
+     [
+      "piętra",
+      "piętro"
+     ],
+     [
+      "."
+     ]
+    ]
+   ],
+   "words": {
+    "a": {
+     "gloss": "and, while"
+    },
+    "ale": {
+     "gloss": "but"
+    },
+    "bardzo": {
+     "gloss": "very",
+     "note": "bardzo"
+    },
+    "blisko": {
+     "gloss": "near, close by",
+     "note": "blisko"
+    },
+    "bo": {
+     "gloss": "because"
+    },
+    "być": {
+     "gloss": "to be",
+     "note": "byc"
+    },
+    "cały": {
+     "gloss": "whole, all (of something)",
+     "note": "caly"
+    },
+    "ciasto": {
+     "gloss": "cake",
+     "note": "ciasto"
+    },
+    "co": {
+     "gloss": "what"
+    },
+    "czekać": {
+     "gloss": "to wait",
+     "note": "czekac"
+    },
+    "czerwony": {
+     "gloss": "red",
+     "note": "czerwony"
+    },
+    "czy": {
+     "gloss": "whether; or (question word)"
+    },
+    "dawać": {
+     "gloss": "to give",
+     "note": "dawac"
+    },
+    "dla": {
+     "gloss": "for"
+    },
+    "dlaczego": {
+     "gloss": "why",
+     "note": "dlaczego"
+    },
+    "do": {
+     "gloss": "to"
+    },
+    "dobry": {
+     "gloss": "good",
+     "note": "dobry"
+    },
+    "dobrze": {
+     "gloss": "well; okay",
+     "note": "dobrze"
+    },
+    "dom": {
+     "gloss": "house, home",
+     "note": "dom"
+    },
+    "drzwi": {
+     "gloss": "door",
+     "note": "drzwi"
+    },
+    "dwa": {
+     "gloss": "two",
+     "note": "dwa"
+    },
+    "działać": {
+     "gloss": "to work, function (of a machine)",
+     "note": "dzialac"
+    },
+    "dziesięć": {
+     "gloss": "ten",
+     "note": "dziesiec"
+    },
+    "dziwny": {
+     "gloss": "strange",
+     "note": "dziwny"
+    },
+    "dzwonić": {
+     "gloss": "to call, to ring",
+     "note": "dzwonic"
+    },
+    "długo": {
+     "gloss": "for a long time",
+     "note": "dlugo"
+    },
+    "film": {
+     "gloss": "film",
+     "note": "film"
+    },
+    "gdzie": {
+     "gloss": "where"
+    },
+    "gitara": {
+     "gloss": "guitar",
+     "note": "gitara"
+    },
+    "grać": {
+     "gloss": "to play",
+     "note": "grac"
+    },
+    "głodny": {
+     "gloss": "hungry",
+     "note": "glodny"
+    },
+    "herbata": {
+     "gloss": "tea",
+     "note": "herbata"
+    },
+    "i": {
+     "gloss": "and"
+    },
+    "ja": {
+     "gloss": "I"
+    },
+    "jego": {
+     "gloss": "his"
+    },
+    "już": {
+     "gloss": "already; right away",
+     "note": "juz"
+    },
+    "kawa": {
+     "gloss": "coffee",
+     "note": "kawa"
+    },
+    "kawiarnia": {
+     "gloss": "café",
+     "note": "kawiarnia"
+    },
+    "kelner": {
+     "gloss": "waiter",
+     "note": "kelner"
+    },
+    "kobieta": {
+     "gloss": "woman",
+     "note": "kobieta"
+    },
+    "kot": {
+     "gloss": "cat",
+     "note": "kot"
+    },
+    "krzyczeć": {
+     "gloss": "to shout, scream",
+     "note": "krzyczec"
+    },
+    "ktoś": {
+     "gloss": "someone",
+     "note": "ktos"
+    },
+    "kuchnia": {
+     "gloss": "kitchen",
+     "note": "kuchnia"
+    },
+    "mieć": {
+     "gloss": "to have",
+     "note": "miec"
+    },
+    "muzyka": {
+     "gloss": "music",
+     "note": "muzyka"
+    },
+    "my": {
+     "gloss": "we"
+    },
+    "mówić": {
+     "gloss": "to speak",
+     "note": "mowic"
+    },
+    "na": {
+     "gloss": "on, onto"
+    },
+    "nagle": {
+     "gloss": "suddenly",
+     "note": "nagle"
+    },
+    "nie": {
+     "gloss": "no, not",
+     "note": "nie"
+    },
+    "niedziela": {
+     "gloss": "Sunday",
+     "note": "niedziela"
+    },
+    "nikt": {
+     "gloss": "nobody",
+     "note": "nikt"
+    },
+    "no": {
+     "gloss": "well (no dobrze: all right then)"
+    },
+    "od": {
+     "gloss": "from"
+    },
+    "odbierać": {
+     "gloss": "to answer (the phone), to pick up",
+     "note": "odbierac"
+    },
+    "odpowiadać": {
+     "gloss": "to answer",
+     "note": "odpowiadac"
+    },
+    "oglądać": {
+     "gloss": "to watch, look at",
+     "note": "ogladac"
+    },
+    "on": {
+     "gloss": "he"
+    },
+    "ona": {
+     "gloss": "she"
+    },
+    "park": {
+     "gloss": "park",
+     "note": "park"
+    },
+    "patrzeć": {
+     "gloss": "to look",
+     "note": "patrzec"
+    },
+    "piątek": {
+     "gloss": "Friday",
+     "note": "piatek"
+    },
+    "pić": {
+     "gloss": "to drink",
+     "note": "pic"
+    },
+    "piętro": {
+     "gloss": "floor (of a building)",
+     "note": "pietro"
+    },
+    "po": {
+     "gloss": "after; po polsku: in Polish"
+    },
+    "po polsku": {
+     "gloss": "in Polish",
+     "note": "po_polsku"
+    },
+    "pod": {
+     "gloss": "under"
+    },
+    "pytać": {
+     "gloss": "to ask",
+     "note": "pytac"
+    },
+    "rano": {
+     "gloss": "in the morning",
+     "note": "rano"
+    },
+    "raz": {
+     "gloss": "once, one time",
+     "note": "raz"
+    },
+    "robić": {
+     "gloss": "to do, to make",
+     "note": "robic"
+    },
+    "rozumieć": {
+     "gloss": "to understand",
+     "note": "rozumiec"
+    },
+    "sam": {
+     "gloss": "alone, on one's own",
+     "note": "sam"
+    },
+    "siedzieć": {
+     "gloss": "to be sitting",
+     "note": "siedziec"
+    },
+    "się": {
+     "gloss": "oneself (with some verbs)"
+    },
+    "sobota": {
+     "gloss": "Saturday",
+     "note": "sobota"
+    },
+    "sukienka": {
+     "gloss": "dress",
+     "note": "sukienka"
+    },
+    "słyszeć": {
+     "gloss": "to hear",
+     "note": "slyszec"
+    },
+    "tak": {
+     "gloss": "yes",
+     "note": "tak"
+    },
+    "tam": {
+     "gloss": "there",
+     "note": "tam"
+    },
+    "telefon": {
+     "gloss": "telephone",
+     "note": "telefon"
+    },
+    "teraz": {
+     "gloss": "now",
+     "note": "teraz"
+    },
+    "też": {
+     "gloss": "also, too",
+     "note": "tez"
+    },
+    "to": {
+     "gloss": "this, it"
+    },
+    "tutaj": {
+     "gloss": "here",
+     "note": "tutaj"
+    },
+    "ty": {
+     "gloss": "you"
+    },
+    "tylko": {
+     "gloss": "only",
+     "note": "tylko"
+    },
+    "u": {
+     "gloss": "at (someone's place): u nas, at our place"
+    },
+    "w": {
+     "gloss": "in"
+    },
+    "wczoraj": {
+     "gloss": "yesterday",
+     "note": "wczoraj"
+    },
+    "widzieć": {
+     "gloss": "to see",
+     "note": "widziec"
+    },
+    "wieczór": {
+     "gloss": "evening",
+     "note": "wieczor"
+    },
+    "wiedzieć": {
+     "gloss": "to know (a fact)",
+     "note": "wiedziec"
+    },
+    "wszystko": {
+     "gloss": "everything",
+     "note": "wszystko"
+    },
+    "zepsuty": {
+     "gloss": "broken, out of order",
+     "note": "zepsuty"
+    },
+    "zimny": {
+     "gloss": "cold",
+     "note": "zimny"
+    },
+    "znowu": {
+     "gloss": "again",
+     "note": "znowu"
+    },
+    "zły": {
+     "gloss": "bad",
+     "note": "zly"
+    },
+    "ładny": {
+     "gloss": "pretty, nice",
+     "note": "ladny"
+    },
+    "śmiać się": {
+     "gloss": "to laugh",
+     "note": "smiac_sie"
+    },
+    "śpiewać": {
+     "gloss": "to sing",
+     "note": "spiewac"
+    }
+   },
+   "questions": [
+    {
+     "q": "Dlaczego Sven rano jest zły?",
+     "options": [
+      "bo wczoraj pił kawę sam",
+      "bo w nocy nie spał",
+      "bo jego kawa jest zimna"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Dlaczego w sobotę Kuba nie słyszał telefonu?",
+     "options": [
+      "bo muzyka była głośna",
+      "bo telefon nie działał",
+      "bo był w domu"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "W sobotę wieczorem Kuba był w domu.",
+     "options": [
+      "prawda",
+      "nieprawda",
+      "nie wiemy"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Dlaczego Kuba nie wie, jak wyglądała kobieta z gitarą?",
+     "options": [
+      "bo w kawiarni było ciemno",
+      "bo siedział w innym miejscu",
+      "bo oglądał film"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Dlaczego Ewa się śmieje?",
+     "options": [
+      "bo Kuba jest głodny",
+      "bo kobieta miała dziwną sukienkę",
+      "bo wie, dlaczego Sven nie widział Kuby"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Dlaczego Sven nie dostaje ciasta?",
+     "options": [
+      "bo Kuba nie mógł już czekać",
+      "bo Sven nie lubi ciasta",
+      "bo Ewa jest głodna"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Dlaczego dla Ewy to był dobry wieczór?",
+     "options": [
+      "bo czekała na Svena",
+      "bo słuchała muzyki w kawiarni",
+      "bo była sama i miała wolny czas"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Dlaczego w sobotę przyjaciele piją kawę w domu?",
+     "options": [
+      "bo tam łatwo znaleźć kolegę",
+      "bo kawiarnia jest zamknięta",
+      "bo kawa w kawiarni jest droga"
+     ],
+     "answer": 0
     }
    ]
   },

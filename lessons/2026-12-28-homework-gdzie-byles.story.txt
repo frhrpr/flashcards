@@ -1,0 +1,292 @@
+W niedzielę rano Sven siedzi w kuchni. Jego kawa jest już zimna, ale on jej nie pije.
+
+— Dlaczego jesteś zły? — pyta Ewa.
+
+— Bo wczoraj czekałem na Kubę w kawiarni — odpowiada Sven. — Czekałem bardzo długo, ale Kuby nie było. Siedziałem sam. Kelner dwa razy pytał, czy na kogoś czekam!
+
+— Dzwoniłeś do niego?
+
+— Dziesięć razy! Ale Kuba nie odbierał.
+
+Nagle ktoś dzwoni do drzwi. To Kuba. On też jest zły.
+
+— Sven! Gdzie wczoraj byłeś? — pyta. — Czekałem na ciebie cały wieczór!
+
+— Nie, to ja czekałem na ciebie! — krzyczy Sven. — Dlaczego nie odbierałeś telefonu?
+
+— Bo jest zepsuty. Od piątku nie działa.
+
+Ewa daje Kubie kawę.
+
+— Kuba, a gdzie czekałeś? — pyta.
+
+— W kawiarni „Pod Kotem”, blisko parku.
+
+— To dziwne — mówi Sven. — Ja też tam byłem, ale cię nie widziałem.
+
+— A słyszałeś muzykę? — pyta Kuba. — Kobieta grała na gitarze i śpiewała po polsku.
+
+— Tak, słyszałem! Bardzo dobrze śpiewała. I miała ładną czerwoną sukienkę.
+
+— Sukienkę? Nie wiem, ja tylko słyszałem muzykę. Siedziałem na piętrze.
+
+Sven patrzy na Kubę.
+
+— Na piętrze? Tam jest piętro?
+
+Ewa się śmieje.
+
+— Teraz już wszystko rozumiem — mówi. — Sven czekał na ciebie, a ty czekałeś na niego na piętrze!
+
+— A ja miałem dla ciebie ciasto, Sven — mówi Kuba.
+
+— Tak? I gdzie jest to ciasto?
+
+— No… Czekałem bardzo długo. I byłem głodny.
+
+Teraz Sven też się śmieje. Już nie jest zły.
+
+— A ty, Ewa? — pyta Kuba. — Co robiłaś wczoraj?
+
+— Ja? Byłam w domu. Piłam herbatę, oglądałam film i na nikogo nie czekałam. To był bardzo dobry wieczór.
+
+— Kuba, w sobotę znowu kawa? — pyta Sven.
+
+— Tak, ale tutaj! — mówi Ewa. — U nas nie ma piętra.
+
+ja (Ewa) / czytać / gazeta → Czytałam gazetę.
+ja (Sven) / kupować / chleb → (…)
+babcia / być / zmęczona → (…)
+ty (Ewa) / słyszeć / pies? → (…)
+Kuba / chcieć / pić / kawa → (…)
+ja (Ewa) / mieć / kot → (…)
+ty (Sven) / myć / ręce? → (…)
+lodówka / nie / działać → (…)
+ja (Sven) / odpowiadać / na / pytanie → (…)
+ty (Ewa) / oglądać / mecz? → (…)
+tramwaj / jechać / szybko → (…)
+ja (Ewa) / wczoraj / dzwonić → (…)
+ty (Kuba) / grać / w / piłka? → (…)
+
+--- pytania ---
+
+Dlaczego Sven rano jest zły? | *bo wczoraj pił kawę sam | bo jego kawa jest zimna | bo w nocy nie spał
+Dlaczego w sobotę Kuba nie słyszał telefonu? | *bo telefon nie działał | bo muzyka była głośna | bo był w domu
+[order] W sobotę wieczorem Kuba był w domu. | prawda | *nieprawda | nie wiemy
+Dlaczego Kuba nie wie, jak wyglądała kobieta z gitarą? | *bo siedział w innym miejscu | bo w kawiarni było ciemno | bo oglądał film
+Dlaczego Ewa się śmieje? | *bo wie, dlaczego Sven nie widział Kuby | bo Kuba jest głodny | bo kobieta miała dziwną sukienkę
+Dlaczego Sven nie dostaje ciasta? | *bo Kuba nie mógł już czekać | bo Sven nie lubi ciasta | bo Ewa jest głodna
+Dlaczego dla Ewy to był dobry wieczór? | *bo była sama i miała wolny czas | bo słuchała muzyki w kawiarni | bo czekała na Svena
+Dlaczego w sobotę przyjaciele piją kawę w domu? | *bo tam łatwo znaleźć kolegę | bo kawiarnia jest zamknięta | bo kawa w kawiarni jest droga
+
+--- lemmas ---
+W = w
+niedzielę = niedziela
+rano = rano
+Sven = -
+siedzi = siedzieć
+kuchni = kuchnia
+Jego = jego
+kawa = kawa
+jest = być
+już = już
+zimna = zimny
+ale = ale
+on = on
+jej = ona
+nie = nie
+pije = pić
+Dlaczego = dlaczego
+jesteś = być
+zły = zły
+pyta = pytać
+Ewa = -
+Bo = bo
+wczoraj = wczoraj
+czekałem = czekać
+na = na
+Kubę = -
+kawiarni = kawiarnia
+odpowiada = odpowiadać
+bardzo = bardzo
+długo = długo
+Kuby = -
+było = być
+Siedziałem = siedzieć
+sam = sam
+Kelner = kelner
+dwa = dwa
+razy = raz
+pytał = pytać
+czy = czy
+kogoś = ktoś
+czekam = czekać
+Dzwoniłeś = dzwonić
+do = do
+niego = on
+Dziesięć = dziesięć
+Kuba = -
+odbierał = odbierać
+Nagle = nagle
+ktoś = ktoś
+dzwoni = dzwonić
+drzwi = drzwi
+To = to
+też = też
+Gdzie = gdzie
+byłeś = być
+ciebie = ty
+cały = cały
+wieczór = wieczór
+ja = ja
+krzyczy = krzyczeć
+odbierałeś = odbierać
+telefonu = telefon
+zepsuty = zepsuty
+Od = od
+piątku = piątek
+działa = działać
+daje = dawać
+Kubie = -
+kawę = kawa
+a = a
+czekałeś = czekać
+Pod = pod
+Kotem = kot
+blisko = blisko
+parku = park
+dziwne = dziwny
+mówi = mówić
+tam = tam
+byłem = być
+cię = ty
+widziałem = widzieć
+słyszałeś = słyszeć
+muzykę = muzyka
+Kobieta = kobieta
+grała = grać
+gitarze = gitara
+i = i
+śpiewała = śpiewać
+po = po
+polsku = po polsku
+Tak = tak
+słyszałem = słyszeć
+dobrze = dobrze
+miała = mieć
+ładną = ładny
+czerwoną = czerwony
+sukienkę = sukienka
+wiem = wiedzieć
+tylko = tylko
+piętrze = piętro
+patrzy = patrzeć
+piętro = piętro
+się = się
+śmieje = śmiać się
+Teraz = teraz
+wszystko = wszystko
+rozumiem = rozumieć
+czekał = czekać
+ty = ty
+miałem = mieć
+dla = dla
+ciasto = ciasto
+No = no
+głodny = głodny
+Co = co
+robiłaś = robić
+Byłam = być
+domu = dom
+Piłam = pić
+herbatę = herbata
+oglądałam = oglądać
+film = film
+nikogo = nikt
+czekałam = czekać
+był = być
+dobry = dobry
+sobotę = sobota
+znowu = znowu
+tutaj = tutaj
+U = u
+nas = my
+ma = mieć
+piętra = piętro
+czytać = czytać
+gazeta = gazeta
+Czytałam = czytać
+gazetę = gazeta
+kupować = kupować
+chleb = chleb
+babcia = babcia
+być = być
+zmęczona = zmęczony
+słyszeć = słyszeć
+pies = pies
+chcieć = chcieć
+pić = pić
+mieć = mieć
+kot = kot
+myć = myć
+ręce = ręka
+lodówka = lodówka
+działać = działać
+odpowiadać = odpowiadać
+pytanie = pytanie
+oglądać = oglądać
+mecz = mecz
+tramwaj = tramwaj
+jechać = jechać
+szybko = szybko
+dzwonić = dzwonić
+grać = grać
+piłka = piłka
+pytania = pytanie
+pił = pić
+nocy = noc
+spał = spać
+mógł = móc
+z = z
+słyszał = słyszeć
+telefon = telefon
+działał = działać
+muzyka = muzyka
+była = być
+głośna = głośno
+wieczorem = wieczór
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+wie = wiedzieć
+jak = jak
+wyglądała = wyglądać
+gitarą = gitara
+siedział = siedzieć
+innym = inny
+miejscu = miejsce
+ciemno = ciemno
+oglądał = oglądać
+widział = widzieć
+dziwną = dziwny
+dostaje = dostać
+ciasta = ciasto
+czekać = czekać
+lubi = lubić
+głodna = głodny
+sama = sam
+wolny = wolny
+czas = czas
+słuchała = słuchać
+muzyki = muzyka
+czekała = czekać
+Svena = -
+Ewy = -
+przyjaciele = przyjaciel
+piją = pić
+łatwo = łatwy
+znaleźć = znaleźć
+kolegę = kolega
+kawiarnia = kawiarnia
+zamknięta = zamknięty
+droga = drogi

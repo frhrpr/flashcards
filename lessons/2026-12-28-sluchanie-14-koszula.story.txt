@@ -1,0 +1,131 @@
+W środę Marek ma ważne spotkanie w pracy. Rano szuka białej koszuli, ale nie może jej znaleźć.
+
+Ania jest w łazience i myje zęby. Mówi, że biała koszula jest brudna. Niebieska jest czysta, ale leży na krześle i śpi na niej kot.
+
+Marek bierze niebieską koszulę. Kot jest zły i wychodzi z pokoju. Marek pije tylko kawę, bo nie ma czasu na śniadanie. Potem szybko biegnie na przystanek.
+
+W pracy szef patrzy na Marka i się śmieje. Na niebieskiej koszuli jest dużo białych włosów!
+
+„Masz kota?” — pyta szef.
+
+„Tak” — odpowiada Marek. — „Przepraszam.”
+
+Szef mówi, że to nie problem, bo on też ma kota. Na jego spodniach też są białe włosy. Szef opowiada o kocie dwadzieścia minut, a Marek słucha i się śmieje.
+
+--- pytania ---
+
+Dlaczego Marek szuka koszuli? | *bo ma dzisiaj spotkanie | bo jest zimno | bo kot jest mokry
+Gdzie jest rano Ania? | *w łazience | w kuchni | w pracy
+Dlaczego Marek nie bierze białej koszuli? | *bo nie jest czysta | bo śpi na niej kot | bo jest mokra
+[order] Kot jest zadowolony, kiedy Marek bierze koszulę. | prawda | *nieprawda | nie wiemy
+Co Marek je rano? | *nic | chleb | jajko
+Dlaczego szef się śmieje? | *bo widzi włosy kota | bo Marek jest głodny | bo Marek nie ma koszuli
+O kim opowiada szef? | *o kocie | o żonie | o Ani
+
+--- lemmas ---
+W = w
+środę = środa
+Marek = -
+ma = mieć
+ważne = ważny
+spotkanie = spotkanie
+pracy = praca
+Rano = rano
+szuka = szukać
+białej = biały
+koszuli = koszula
+ale = ale
+nie = nie
+może = móc
+jej = ona
+znaleźć = znaleźć
+Ania = -
+jest = być
+łazience = łazienka
+i = i
+myje = myć
+zęby = ząb
+Mówi = mówić
+że = że
+biała = biały
+koszula = koszula
+brudna = brudny
+Niebieska = niebieski
+czysta = czysty
+leży = leżeć
+na = na
+krześle = krzesło
+śpi = spać
+niej = ona
+kot = kot
+bierze = brać
+niebieską = niebieski
+koszulę = koszula
+zły = zły
+wychodzi = wychodzić
+z = z
+pokoju = pokój
+pije = pić
+tylko = tylko
+kawę = kawa
+bo = bo
+czasu = czas
+śniadanie = śniadanie
+Potem = potem
+szybko = szybko
+biegnie = biec
+przystanek = przystanek
+szef = szef
+patrzy = patrzeć
+Marka = -
+się = się
+śmieje = śmiać się
+niebieskiej = niebieski
+dużo = dużo
+białych = biały
+włosów = włosy
+Masz = mieć
+kota = kot
+pyta = pytać
+Tak = tak
+odpowiada = odpowiadać
+Przepraszam = przepraszam
+to = to
+problem = problem
+on = on
+też = też
+jego = jego
+spodniach = spodnie
+są = być
+białe = biały
+włosy = włosy
+opowiada = opowiadać
+o = o
+kocie = kot
+dwadzieścia = dwadzieścia
+minut = minuta
+a = a
+słucha = słuchać
+pytania = pytanie
+Dlaczego = dlaczego
+dzisiaj = dzisiaj
+zimno = zimny
+mokry = mokry
+Gdzie = gdzie
+kuchni = kuchnia
+mokra = mokry
+zadowolony = zadowolony
+kiedy = kiedy
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+Co = co
+je = jeść
+nic = nic
+chleb = chleb
+jajko = jajko
+widzi = widzieć
+głodny = głodny
+kim = kto
+żonie = żona
+Ani = -

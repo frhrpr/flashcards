@@ -73,3 +73,10 @@ None of the answers' verb forms appears in the story or the questions.
 
 `tools/storycheck.py --user evert`: everything met except the five words
 above. `listen.questions()`: no copied answers.
+
+## How it went
+
+Story and questions only; there was no time for the past-tense table or the
+exercise. The grammar went into the homework instead, *Gdzie byłeś?*
+(`2026-12-28-homework-gdzie-byles.md`), with most of the same sentences
+to build.

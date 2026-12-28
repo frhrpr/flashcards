@@ -700,6 +700,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/caly.mp3": {
+    "author": "Rogra",
+    "commons_file": "Pl-cały.ogg",
+    "fingerprint": "3ba0fb7d21009d8d",
+    "gain_db": -2.3,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-ca%C5%82y.ogg",
+    "seconds": 0.5,
+    "source": "commons",
+    "text": "cały"
+  },
+  "media/audio/caly__sentence.mp3": {
+    "fingerprint": "5659766624f30c1c",
+    "gain_db": 4.2,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.54,
+    "source": "tts",
+    "text": "Leżę cały dzień na kanapie.",
+    "voice": "onwK4e9ZLuTAKqWW03F9",
+    "voice_name": "Daniel"
+  },
   "media/audio/cebula.mp3": {
     "author": "Frizabela",
     "commons_file": "Pl-cebula.ogg",
@@ -1627,6 +1648,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/dlugo.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-długo.ogg",
+    "fingerprint": "9c02cd94388f05b0",
+    "gain_db": -2.8,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-d%C5%82ugo.ogg",
+    "seconds": 1.25,
+    "source": "commons",
+    "text": "długo"
+  },
+  "media/audio/dlugo__sentence.mp3": {
+    "fingerprint": "ed708c131f97eeff",
+    "gain_db": 0.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.38,
+    "source": "tts",
+    "text": "Czekam już bardzo długo.",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
+  },
   "media/audio/dobry.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-dobry.ogg",
@@ -2552,6 +2594,28 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/halas.mp3": {
+    "fingerprint": "d30cd12333cbab8e",
+    "gain_db": -0.4,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.81,
+    "source": "tts",
+    "text": "hałas",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/halas__sentence.mp3": {
+    "fingerprint": "f192c5102cb1e6ed",
+    "gain_db": 3.8,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.54,
+    "source": "tts",
+    "text": "W nocy słyszę hałas.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
+  },
   "media/audio/herbata.mp3": {
     "author": "Frizabela",
     "commons_file": "Pl-herbata.ogg",
@@ -2572,6 +2636,27 @@
     "text": "Wieczorem piję herbatę.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/historia.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-historia.ogg",
+    "fingerprint": "a59a84a8bc865bb8",
+    "gain_db": 3.0,
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-historia.ogg",
+    "seconds": 0.97,
+    "source": "commons",
+    "text": "historia"
+  },
+  "media/audio/historia__sentence.mp3": {
+    "fingerprint": "7eda36871a0e6101",
+    "gain_db": -0.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.72,
+    "source": "tts",
+    "text": "Ta historia jest bardzo smutna.",
+    "voice": "SAz9YHcvj6GT2YYXdXww",
+    "voice_name": "River"
   },
   "media/audio/hotel.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -5403,6 +5488,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/nawet.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-nawet.ogg",
+    "fingerprint": "6b9336201943005f",
+    "gain_db": -0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-nawet.ogg",
+    "seconds": 1.15,
+    "source": "commons",
+    "text": "nawet"
+  },
+  "media/audio/nawet__sentence.mp3": {
+    "fingerprint": "72491c82fdcacdca",
+    "gain_db": -1.3,
+    "model": "eleven_multilingual_v2",
+    "seconds": 2.4,
+    "source": "tts",
+    "text": "Jest tak zimno, że nawet pies ma szalik.",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "voice_name": "Sarah"
+  },
   "media/audio/nic.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-nic.ogg",
@@ -5844,6 +5950,27 @@
     "text": "— Pomożesz mi? — Oczywiście!",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/odbierac.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-odbierać.ogg",
+    "fingerprint": "5f04e28a9933e40f",
+    "gain_db": 0.1,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-odbiera%C4%87.ogg",
+    "seconds": 1.75,
+    "source": "commons",
+    "text": "odbierać"
+  },
+  "media/audio/odbierac__sentence.mp3": {
+    "fingerprint": "311894144effb471",
+    "gain_db": 2.7,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.72,
+    "source": "tts",
+    "text": "Dlaczego nie odbierasz telefonu?",
+    "voice": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George"
   },
   "media/audio/odpoczywac.mp3": {
     "author": "user Equadus (inactive global account)",
@@ -8206,6 +8333,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/sam.mp3": {
+    "author": "Derbeth",
+    "commons_file": "Pl-sam.ogg",
+    "fingerprint": "e50db3f0a92b996d",
+    "gain_db": 2.5,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-sam.ogg",
+    "seconds": 0.63,
+    "source": "commons",
+    "text": "sam"
+  },
+  "media/audio/sam__sentence.mp3": {
+    "fingerprint": "aa962f94b6d9c295",
+    "gain_db": 5.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.15,
+    "source": "tts",
+    "text": "Dziadek mieszka sam.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
+  },
   "media/audio/samochod.mp3": {
     "author": "Derbeth",
     "commons_file": "Pl-samochód.ogg",
@@ -10277,6 +10425,27 @@
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
   },
+  "media/audio/wczoraj.mp3": {
+    "author": "Marcowy zając",
+    "commons_file": "Pl-wczoraj.ogg",
+    "fingerprint": "d8920943a245ef80",
+    "gain_db": 1.5,
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-wczoraj.ogg",
+    "seconds": 0.81,
+    "source": "commons",
+    "text": "wczoraj"
+  },
+  "media/audio/wczoraj__sentence.mp3": {
+    "fingerprint": "07499c40c45df7b7",
+    "gain_db": 3.0,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.91,
+    "source": "tts",
+    "text": "Wczoraj była u nas impreza.",
+    "voice": "Xb7hH8MSUJpSbSDYk0k2",
+    "voice_name": "Alice"
+  },
   "media/audio/weekend.mp3": {
     "fingerprint": "cad0589c2b98107d",
     "gain_db": -0.6,
@@ -10614,6 +10783,27 @@
     "text": "Rano wstaję i piję kawę.",
     "voice": "ErXwobaYiN019PkySvjV",
     "voice_name": "Antoni"
+  },
+  "media/audio/wszyscy.mp3": {
+    "author": "user Equadus (inactive global account)",
+    "commons_file": "Pl-wszyscy.ogg",
+    "fingerprint": "8bd6e1dc08d402c6",
+    "gain_db": 0.5,
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-wszyscy.ogg",
+    "seconds": 0.94,
+    "source": "commons",
+    "text": "wszyscy"
+  },
+  "media/audio/wszyscy__sentence.mp3": {
+    "fingerprint": "29a445a30a40b86c",
+    "gain_db": 2.7,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.41,
+    "source": "tts",
+    "text": "Wszyscy patrzą w telefon.",
+    "voice": "XrExE9yKIg1WjnnlVkGX",
+    "voice_name": "Matilda"
   },
   "media/audio/wszystko.mp3": {
     "author": "Derbeth",
@@ -11083,6 +11273,28 @@
     "text": "Dziadek jest stary, ale zdrowy.",
     "voice": "JBFqnCBsd6RMkjVDRZzb",
     "voice_name": "George"
+  },
+  "media/audio/zepsuty.mp3": {
+    "fingerprint": "25108e09a9a5bde4",
+    "gain_db": 0.6,
+    "language_code": "pl",
+    "model": "eleven_turbo_v2_5",
+    "seconds": 0.78,
+    "source": "tts",
+    "text": "zepsuty",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "voice_name": "Antoni",
+    "why": "no Commons recording for this word"
+  },
+  "media/audio/zepsuty__sentence.mp3": {
+    "fingerprint": "53b7bc2ed60ac7ee",
+    "gain_db": 1.5,
+    "model": "eleven_multilingual_v2",
+    "seconds": 1.44,
+    "source": "tts",
+    "text": "Mój samochód jest zepsuty.",
+    "voice": "pFZP5JQG7iQjIQuC4Bku",
+    "voice_name": "Lily"
   },
   "media/audio/zgubic.mp3": {
     "fingerprint": "51c9ed90e6d8027d",
@@ -12029,6 +12241,19 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/caly.webp": {
+    "author": "Adrian Swancar",
+    "bytes": 35536,
+    "fingerprint": "c21bda0f440b3090",
+    "licence": "Unsplash License",
+    "modified": "symbol added in the corner",
+    "original_size": "800x800",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/woman-in-pink-jacket-lying-on-gray-couch-imAfCYq7KH0",
+    "title": "woman in pink jacket lying on gray couch"
+  },
   "media/img/cebula.webp": {
     "bytes": 41622,
     "check": {
@@ -12726,6 +12951,18 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/dlugo.webp": {
+    "author": "StockSnap",
+    "bytes": 68384,
+    "fingerprint": "82b5a9c3bfa1ea18",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x854",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/people-woman-stripes-sweatshirt-2590564/",
+    "title": "laundromat, laundry, washing-machine, dryer, woman, blonde, striped-sweater, casual, indoor, bored, tired, waiting, portrait, self-service, household, appliance, everyday, lifestyle, cleaning, domestic"
+  },
   "media/img/dobry.webp": {
     "bytes": 41954,
     "check": {
@@ -13374,6 +13611,18 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/halas.webp": {
+    "author": "Samuel Regan-Asante",
+    "bytes": 62216,
+    "fingerprint": "ef8aced35829e40d",
+    "licence": "Unsplash License",
+    "original_size": "1600x2400",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/a-woman-laying-in-bed-with-her-hands-on-a-pillow-jsley_wlVOA",
+    "title": "a woman laying in bed with her hands on a pillow"
+  },
   "media/img/herbata.webp": {
     "bytes": 30852,
     "check": {
@@ -13389,6 +13638,16 @@
     "prompt": "A tall glass of amber tea in a metal holder on a table, a slice of lemon beside it, evening lamplight. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/historia.webp": {
+    "author": "drawn for this deck",
+    "bytes": 25386,
+    "fingerprint": "c158e00d95c7c45b",
+    "licence": "n/a",
+    "original_size": "800x800",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "drawn"
   },
   "media/img/hotel.webp": {
     "bytes": 110000,
@@ -15505,6 +15764,18 @@
     "source_url": "https://unsplash.com/photos/a-person-writing-on-a-whiteboard-cPyO3GEYjZ4",
     "title": "a person writing on a whiteboard"
   },
+  "media/img/nawet.webp": {
+    "author": "Jan Suchánek",
+    "bytes": 31670,
+    "fingerprint": "35d6aa6f1aaf1fa4",
+    "licence": "Unsplash License",
+    "original_size": "1600x1200",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/dog-in-a-coat-on-a-snowy-path-P9IwBl9z_8g",
+    "title": "Dog in a coat on a snowy path"
+  },
   "media/img/nic.webp": {
     "author": "supplied by user",
     "bytes": 37334,
@@ -15837,6 +16108,18 @@
     "prompt": "A man on a staircase struggling with a big cardboard box, while his neighbour smiles, nods and reaches out to take the other end. No text or lettering. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/odbierac.webp": {
+    "author": "Anthony Tran",
+    "bytes": 74738,
+    "fingerprint": "69c53fe13ed2891a",
+    "licence": "Unsplash License",
+    "original_size": "1600x1066",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/woman-sitting-near-the-osfa-4rWjKzxilGI",
+    "title": "woman sitting near the osfa"
   },
   "media/img/odpoczywac.webp": {
     "author": "Dušan Tizić",
@@ -17592,6 +17875,18 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/sam.webp": {
+    "author": "josealbafotos",
+    "bytes": 125950,
+    "fingerprint": "ca675f79e9298e6f",
+    "licence": "Pixabay Content License",
+    "original_size": "1280x854",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "pixabay",
+    "source_url": "https://pixabay.com/photos/man-solitude-tree-leaning-resting-1156543/",
+    "title": "man, senior, solitude, tree, field, outdoor, alone, back-view, sitting, resting, contemplation, peaceful, countryside, nature, dry, rural, shade, quiet, reflection, autumn"
+  },
   "media/img/samochod.webp": {
     "bytes": 53596,
     "check": {
@@ -19090,6 +19385,19 @@
     "size": "800x800",
     "source": "generated"
   },
+  "media/img/wczoraj.webp": {
+    "author": "Oleg",
+    "bytes": 65244,
+    "fingerprint": "4b2b7cf071750e48",
+    "licence": "Unsplash License",
+    "modified": "symbol added in the corner",
+    "original_size": "800x800",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/empty-plates-on-wooden-table-p5pvyLKcH24",
+    "title": "Empty plates and glasses on a wooden table after a meal"
+  },
   "media/img/weekend.webp": {
     "author": "allison christine",
     "bytes": 137698,
@@ -19338,6 +19646,18 @@
     "prompt": "A person sitting up and swinging their legs out of bed in the morning, an alarm clock on the bedside table showing 7:00. No words, only the numbers. Square image.",
     "size": "800x800",
     "source": "generated"
+  },
+  "media/img/wszyscy.webp": {
+    "author": "John Lockwood",
+    "bytes": 83898,
+    "fingerprint": "dde5c2f32f584075",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/people-using-smartphones-while-sitting-inside-train-y2pvFL57Qnk",
+    "title": "people using smartphones while sitting inside train"
   },
   "media/img/wszystko.webp": {
     "bytes": 47696,
@@ -19664,6 +19984,18 @@
     "source": "pixabay",
     "source_url": "https://pixabay.com/photos/china-old-man-dance-couple-men-4478084/",
     "title": "china, old man, dance, couple, men, china, china, china, old man, old man, old man, dance, dance, dance, dance, dance"
+  },
+  "media/img/zepsuty.webp": {
+    "author": "Damian Kamp",
+    "bytes": 53630,
+    "fingerprint": "fb6b456382bddb4e",
+    "licence": "Unsplash License",
+    "original_size": "1600x1067",
+    "process_version": 1,
+    "size": "800x800",
+    "source": "unsplash",
+    "source_url": "https://unsplash.com/photos/rusty-orange-pickup-truck-with-hood-open-in-a-field-RcLUZiHBw9w",
+    "title": "Rusty orange pickup truck with hood open in a field"
   },
   "media/img/zgubic.webp": {
     "author": "supplied by user",

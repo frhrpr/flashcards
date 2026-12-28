@@ -16380,7 +16380,8 @@
         "listening"
       ],
       "reviewed": true,
-      "image_query": "apartment block with many floors"
+      "image_query": "apartment block with many floors",
+      "priority": true
     },
     {
       "id": "balkon",
@@ -18404,6 +18405,363 @@
       "reviewed": true,
       "image_query": "smiling man satisfied at his office desk",
       "priority": true
+    },
+    {
+      "id": "wczoraj",
+      "word": "wczoraj",
+      "gloss": "yesterday",
+      "pos": "adverb",
+      "ipa": "ˈft͡ʂɔraj",
+      "note": null,
+      "image": "media/img/wczoraj.webp",
+      "image_alt": "a table after a party, with a calendar going back one day",
+      "image_basis": "sentence",
+      "audio": "media/audio/wczoraj.mp3",
+      "sentence": {
+        "pl": "Wczoraj była u nas impreza.",
+        "en": "There was a party at our place yesterday.",
+        "gap": "___ była u nas impreza.",
+        "answer": "Wczoraj",
+        "answer_lemma": "wczoraj",
+        "audio": "media/audio/wczoraj__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "wczoraj",
+          "być",
+          "u",
+          "my",
+          "impreza"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "messy table after party",
+      "priority": true
+    },
+    {
+      "id": "sam",
+      "word": "sam",
+      "gloss": "alone, on one's own",
+      "pos": "adjective",
+      "ipa": "sam",
+      "note": "with nobody else (Dutch: alleen)",
+      "back_note": "a woman says sama",
+      "image": "media/img/sam.webp",
+      "image_alt": "an old man sitting alone under a tree",
+      "image_basis": "sentence",
+      "audio": "media/audio/sam.mp3",
+      "sentence": {
+        "pl": "Dziadek mieszka sam.",
+        "en": "Grandfather lives alone.",
+        "gap": "Dziadek mieszka ___.",
+        "answer": "sam",
+        "answer_lemma": "sam",
+        "audio": "media/audio/sam__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "dziadek",
+          "mieszkać",
+          "sam"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "old man alone at home window",
+      "priority": true
+    },
+    {
+      "id": "caly",
+      "word": "cały",
+      "gloss": "whole, all (of something)",
+      "pos": "adjective",
+      "ipa": "ˈt͡sawɨ",
+      "note": "all of one thing (Dutch: heel, hele)",
+      "image": "media/img/caly.webp",
+      "image_alt": "a person asleep on a sofa, with a bar from sun to moon",
+      "image_basis": "sentence",
+      "audio": "media/audio/caly.mp3",
+      "sentence": {
+        "pl": "Leżę cały dzień na kanapie.",
+        "en": "I lie on the sofa all day.",
+        "gap": "Leżę ___ dzień na kanapie.",
+        "answer": "cały",
+        "answer_lemma": "cały",
+        "audio": "media/audio/caly__sentence.mp3",
+        "voice": "Daniel",
+        "lemmas": [
+          "leżeć",
+          "cały",
+          "dzień",
+          "na",
+          "kanapa"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "person lying lazy on sofa",
+      "priority": true
+    },
+    {
+      "id": "dlugo",
+      "word": "długo",
+      "gloss": "for a long time",
+      "pos": "adverb",
+      "ipa": "ˈdwuɡɔ",
+      "note": "about time (Dutch: lang)",
+      "back_note": "a road or a queue is długi",
+      "image": "media/img/dlugo.webp",
+      "image_alt": "a bored woman waiting at a laundrette",
+      "image_basis": "sentence",
+      "audio": "media/audio/dlugo.mp3",
+      "sentence": {
+        "pl": "Czekam już bardzo długo.",
+        "en": "I have been waiting for a very long time.",
+        "gap": "Czekam już bardzo ___.",
+        "answer": "długo",
+        "answer_lemma": "długo",
+        "audio": "media/audio/dlugo__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "czekać",
+          "już",
+          "bardzo",
+          "długo"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "woman waiting looking at watch street",
+      "priority": true
+    },
+    {
+      "id": "historia",
+      "word": "historia",
+      "gloss": "story; history",
+      "pos": "noun",
+      "ipa": "xisˈtɔrja",
+      "note": null,
+      "image": "media/img/historia.webp",
+      "image_alt": "three pictures: a snowman, a melting snowman, a puddle with a hat",
+      "image_basis": "sentence",
+      "audio": "media/audio/historia.mp3",
+      "sentence": {
+        "pl": "Ta historia jest bardzo smutna.",
+        "en": "This story is very sad.",
+        "gap": "Ta ___ jest bardzo smutna.",
+        "answer": "historia",
+        "answer_lemma": "historia",
+        "audio": "media/audio/historia__sentence.mp3",
+        "voice": "River",
+        "lemmas": [
+          "ten",
+          "historia",
+          "być",
+          "bardzo",
+          "smutny"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "woman crying reading book"
+    },
+    {
+      "id": "odbierac",
+      "word": "odbierać",
+      "gloss": "to answer (the phone), to pick up",
+      "pos": "verb",
+      "ipa": "ɔdˈbʲjɛrat͡ɕ",
+      "note": "Dutch: opnemen",
+      "back_note": "answering a question is odpowiadać",
+      "parts": "od- (from) + brać (to take)",
+      "image": "media/img/odbierac.webp",
+      "image_alt": "a woman staring at a telephone",
+      "image_basis": "sentence",
+      "audio": "media/audio/odbierac.mp3",
+      "sentence": {
+        "pl": "Dlaczego nie odbierasz telefonu?",
+        "en": "Why aren't you answering the phone?",
+        "gap": "Dlaczego nie ___ telefonu?",
+        "answer": "odbierasz",
+        "answer_lemma": "odbierać",
+        "audio": "media/audio/odbierac__sentence.mp3",
+        "voice": "George",
+        "lemmas": [
+          "dlaczego",
+          "nie",
+          "odbierać",
+          "telefon"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "person ignoring ringing phone",
+      "priority": true
+    },
+    {
+      "id": "zepsuty",
+      "word": "zepsuty",
+      "gloss": "broken, out of order",
+      "pos": "adjective",
+      "ipa": "zɛˈpsutɨ",
+      "note": "it does not work any more (Dutch: kapot)",
+      "image": "media/img/zepsuty.webp",
+      "image_alt": "an old truck with its bonnet open",
+      "image_basis": "sentence",
+      "audio": "media/audio/zepsuty.mp3",
+      "sentence": {
+        "pl": "Mój samochód jest zepsuty.",
+        "en": "My car has broken down.",
+        "gap": "Mój samochód jest ___.",
+        "answer": "zepsuty",
+        "answer_lemma": "zepsuty",
+        "audio": "media/audio/zepsuty__sentence.mp3",
+        "voice": "Lily",
+        "lemmas": [
+          "mój",
+          "samochód",
+          "być",
+          "zepsuty"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "broken down car open hood road",
+      "priority": true
+    },
+    {
+      "id": "halas",
+      "word": "hałas",
+      "gloss": "noise",
+      "pos": "noun",
+      "ipa": "ˈxawas",
+      "note": "loud and unwanted (Dutch: lawaai)",
+      "image": "media/img/halas.webp",
+      "image_alt": "a person in bed with a pillow over their head",
+      "image_basis": "sentence",
+      "audio": "media/audio/halas.mp3",
+      "sentence": {
+        "pl": "W nocy słyszę hałas.",
+        "en": "I hear a noise at night.",
+        "gap": "W nocy słyszę ___.",
+        "answer": "hałas",
+        "answer_lemma": "hałas",
+        "audio": "media/audio/halas__sentence.mp3",
+        "voice": "Alice",
+        "lemmas": [
+          "w",
+          "noc",
+          "słyszeć",
+          "hałas"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "woman in bed covering ears with pillow"
+    },
+    {
+      "id": "nawet",
+      "word": "nawet",
+      "gloss": "even",
+      "pos": "adverb",
+      "ipa": "ˈnavɛt",
+      "note": "as in \"even I know that\" (Dutch: zelfs)",
+      "image": "media/img/nawet.webp",
+      "image_alt": "a dog in a scarf in the snow",
+      "image_basis": "sentence",
+      "audio": "media/audio/nawet.mp3",
+      "sentence": {
+        "pl": "Jest tak zimno, że nawet pies ma szalik.",
+        "en": "It's so cold that even the dog has a scarf.",
+        "gap": "Jest tak zimno, że ___ pies ma szalik.",
+        "answer": "nawet",
+        "answer_lemma": "nawet",
+        "audio": "media/audio/nawet__sentence.mp3",
+        "voice": "Sarah",
+        "lemmas": [
+          "być",
+          "tak",
+          "zimny",
+          "że",
+          "nawet",
+          "pies",
+          "mieć",
+          "szalik"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "dog wearing scarf snow"
+    },
+    {
+      "id": "wszyscy",
+      "word": "wszyscy",
+      "gloss": "everybody",
+      "pos": "pronoun",
+      "ipa": "ˈfʂɨst͡sɨ",
+      "note": "all the people (Dutch: iedereen)",
+      "back_note": "all the things is wszystko",
+      "image": "media/img/wszyscy.webp",
+      "image_alt": "a row of people all looking at their phones",
+      "image_basis": "sentence",
+      "audio": "media/audio/wszyscy.mp3",
+      "sentence": {
+        "pl": "Wszyscy patrzą w telefon.",
+        "en": "Everybody is looking at their phone.",
+        "gap": "___ patrzą w telefon.",
+        "answer": "Wszyscy",
+        "answer_lemma": "wszyscy",
+        "audio": "media/audio/wszyscy__sentence.mp3",
+        "voice": "Matilda",
+        "lemmas": [
+          "wszyscy",
+          "patrzeć",
+          "w",
+          "telefon"
+        ]
+      },
+      "cards": [
+        "recognition",
+        "production",
+        "listening"
+      ],
+      "reviewed": true,
+      "image_query": "group of friends all looking at phones"
     }
   ]
 }

@@ -2,6 +2,301 @@
   "schema": 1,
   "episodes": [
     {
+      "id": "14-koszula",
+      "title": "Koszula",
+      "date": "2026-12-28",
+      "audio": "listen/14-koszula.mp3",
+      "seconds": 69,
+      "text": [
+        "W środę Marek ma ważne spotkanie w pracy. Rano szuka białej koszuli, ale nie może jej znaleźć.",
+        "Ania jest w łazience i myje zęby. Mówi, że biała koszula jest brudna. Niebieska jest czysta, ale leży na krześle i śpi na niej kot.",
+        "Marek bierze niebieską koszulę. Kot jest zły i wychodzi z pokoju. Marek pije tylko kawę, bo nie ma czasu na śniadanie. Potem szybko biegnie na przystanek.",
+        "W pracy szef patrzy na Marka i się śmieje. Na niebieskiej koszuli jest dużo białych włosów!",
+        "„Masz kota?” — pyta szef.",
+        "„Tak” — odpowiada Marek. — „Przepraszam.”",
+        "Szef mówi, że to nie problem, bo on też ma kota. Na jego spodniach też są białe włosy. Szef opowiada o kocie dwadzieścia minut, a Marek słucha i się śmieje."
+      ],
+      "questions": [
+        {
+          "q": "Dlaczego Marek szuka koszuli?",
+          "options": [
+            "bo jest zimno",
+            "bo ma dzisiaj spotkanie",
+            "bo kot jest mokry"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Gdzie jest rano Ania?",
+          "options": [
+            "w kuchni",
+            "w pracy",
+            "w łazience"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Dlaczego Marek nie bierze białej koszuli?",
+          "options": [
+            "bo nie jest czysta",
+            "bo jest mokra",
+            "bo śpi na niej kot"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kot jest zadowolony, kiedy Marek bierze koszulę.",
+          "options": [
+            "prawda",
+            "nieprawda",
+            "nie wiemy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co Marek je rano?",
+          "options": [
+            "nic",
+            "jajko",
+            "chleb"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Dlaczego szef się śmieje?",
+          "options": [
+            "bo widzi włosy kota",
+            "bo Marek jest głodny",
+            "bo Marek nie ma koszuli"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "O kim opowiada szef?",
+          "options": [
+            "o Ani",
+            "o kocie",
+            "o żonie"
+          ],
+          "answer": 1
+        }
+      ],
+      "words": {
+        "środa": {
+          "gloss": "Wednesday",
+          "note": "sroda"
+        },
+        "mieć": {
+          "gloss": "to have",
+          "note": "miec"
+        },
+        "ważny": {
+          "gloss": "important",
+          "note": "wazny"
+        },
+        "spotkanie": {
+          "gloss": "meeting",
+          "note": "spotkanie"
+        },
+        "praca": {
+          "gloss": "work, job",
+          "note": "praca"
+        },
+        "rano": {
+          "gloss": "in the morning",
+          "note": "rano"
+        },
+        "szukać": {
+          "gloss": "to look for",
+          "note": "szukac"
+        },
+        "biały": {
+          "gloss": "white",
+          "note": "bialy"
+        },
+        "koszula": {
+          "gloss": "shirt",
+          "note": "koszula"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "móc": {
+          "gloss": "can, to be able to",
+          "note": "moc"
+        },
+        "znaleźć": {
+          "gloss": "to find",
+          "note": "znalezc"
+        },
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "łazienka": {
+          "gloss": "bathroom",
+          "note": "lazienka"
+        },
+        "myć": {
+          "gloss": "to wash",
+          "note": "myc"
+        },
+        "ząb": {
+          "gloss": "tooth",
+          "note": "zab"
+        },
+        "mówić": {
+          "gloss": "to speak",
+          "note": "mowic"
+        },
+        "brudny": {
+          "gloss": "dirty",
+          "note": "brudny"
+        },
+        "niebieski": {
+          "gloss": "blue",
+          "note": "niebieski"
+        },
+        "czysty": {
+          "gloss": "clean",
+          "note": "czysty"
+        },
+        "leżeć": {
+          "gloss": "to be lying (down)",
+          "note": "lezec"
+        },
+        "krzesło": {
+          "gloss": "chair",
+          "note": "krzeslo"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "brać": {
+          "gloss": "to take",
+          "note": "brac"
+        },
+        "zły": {
+          "gloss": "bad",
+          "note": "zly"
+        },
+        "wychodzić": {
+          "gloss": "to go out, leave",
+          "note": "wychodzic"
+        },
+        "pokój": {
+          "gloss": "room",
+          "note": "pokoj"
+        },
+        "pić": {
+          "gloss": "to drink",
+          "note": "pic"
+        },
+        "tylko": {
+          "gloss": "only",
+          "note": "tylko"
+        },
+        "kawa": {
+          "gloss": "coffee",
+          "note": "kawa"
+        },
+        "czas": {
+          "gloss": "time",
+          "note": "czas"
+        },
+        "śniadanie": {
+          "gloss": "breakfast",
+          "note": "sniadanie"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "szybko": {
+          "gloss": "quickly, fast",
+          "note": "szybko"
+        },
+        "biec": {
+          "gloss": "to run (now, one trip)",
+          "note": "biec"
+        },
+        "przystanek": {
+          "gloss": "stop (for a bus or tram)",
+          "note": "przystanek"
+        },
+        "szef": {
+          "gloss": "boss",
+          "note": "szef"
+        },
+        "patrzeć": {
+          "gloss": "to look",
+          "note": "patrzec"
+        },
+        "śmiać się": {
+          "gloss": "to laugh",
+          "note": "smiac_sie"
+        },
+        "dużo": {
+          "gloss": "a lot, many",
+          "note": "duzo"
+        },
+        "włosy": {
+          "gloss": "hair",
+          "note": "wlosy"
+        },
+        "pytać": {
+          "gloss": "to ask",
+          "note": "pytac"
+        },
+        "tak": {
+          "gloss": "yes",
+          "note": "tak"
+        },
+        "odpowiadać": {
+          "gloss": "to answer",
+          "note": "odpowiadac"
+        },
+        "przepraszam": {
+          "gloss": "excuse me, sorry",
+          "note": "przepraszam"
+        },
+        "problem": {
+          "gloss": "problem",
+          "note": "problem"
+        },
+        "też": {
+          "gloss": "also, too",
+          "note": "tez"
+        },
+        "spodnie": {
+          "gloss": "trousers",
+          "note": "spodnie"
+        },
+        "opowiadać": {
+          "gloss": "to tell (a story)",
+          "note": "opowiadac"
+        },
+        "dwadzieścia": {
+          "gloss": "twenty",
+          "note": "dwadziescia"
+        },
+        "minuta": {
+          "gloss": "minute",
+          "note": "minuta"
+        },
+        "słuchać": {
+          "gloss": "to listen (to)",
+          "note": "sluchac"
+        }
+      }
+    },
+    {
       "id": "13-komputer",
       "title": "Komputer",
       "date": "2026-12-28",
