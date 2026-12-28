@@ -1,0 +1,122 @@
+Marek ma stary komputer. Komputer jeszcze działa, ale jest duży i ciężki. Marek ma już nowy, więc sprzedaje stary.
+
+W sobotę rano dzwoni do niego kobieta. Pyta, czy komputer dobrze działa i ile kosztuje. Marek odpowiada, że wszystko działa i że komputer nie jest drogi.
+
+Kobieta jedzie tramwajem dwadzieścia minut. Marek czeka na nią na przystanku. W domu kobieta siada i patrzy na komputer, a Ania daje jej kawę. Kobieta pije kawę i opowiada o synu. Syn pisze książkę i potrzebuje komputera.
+
+Potem kobieta płaci. Komputer jest ciężki, więc Marek niesie go na przystanek.
+
+Wieczorem przychodzi wiadomość od kobiety: „Dziękuję! Syn jest bardzo zadowolony.” Marek też jest zadowolony. Tylko kot jest zły, bo zwykle śpi na komputerze.
+
+--- pytania ---
+
+Dlaczego Marek sprzedaje komputer? | *bo teraz ma drugi | bo komputer nie działa | bo syn pisze książkę
+Kto dzwoni w sobotę rano? | *kobieta | jej syn | Ania
+[order] Komputer jest drogi. | prawda | *nieprawda | nie wiemy
+Jak kobieta jedzie do Marka? | *tramwajem | samochodem | rowerem
+Co kobieta robi w domu Marka? | *pije kawę | pisze książkę | niesie komputer
+Dla kogo jest komputer? | *dla syna | dla Ani | dla kota
+Dlaczego kot jest zły? | *bo teraz nie ma gdzie spać | bo jest głodny | bo nie lubi kobiety
+
+--- lemmas ---
+Marek = -
+ma = mieć
+stary = stary
+komputer = komputer
+jeszcze = jeszcze
+działa = działać
+ale = ale
+jest = być
+duży = duży
+i = i
+ciężki = ciężki
+już = już
+nowy = nowy
+więc = więc
+sprzedaje = sprzedawać
+W = w
+sobotę = sobota
+rano = rano
+dzwoni = dzwonić
+do = do
+niego = on
+kobieta = kobieta
+Pyta = pytać
+czy = czy
+dobrze = dobrze
+ile = ile
+kosztuje = kosztować
+odpowiada = odpowiadać
+że = że
+wszystko = wszystko
+nie = nie
+drogi = drogi
+jedzie = jechać
+tramwajem = tramwaj
+dwadzieścia = dwadzieścia
+minut = minuta
+czeka = czekać
+na = na
+nią = on
+przystanku = przystanek
+domu = dom
+siada = siadać
+patrzy = patrzeć
+a = a
+Ania = -
+daje = dawać
+jej = jej
+kawę = kawa
+pije = pić
+opowiada = opowiadać
+o = o
+synu = syn
+Syn = syn
+pisze = pisać
+książkę = książka
+potrzebuje = potrzebować
+komputera = komputer
+Potem = potem
+płaci = płacić
+niesie = nieść
+go = on
+przystanek = przystanek
+Wieczorem = wieczór
+przychodzi = przychodzić
+wiadomość = wiadomość
+od = od
+kobiety = kobieta
+Dziękuję = dziękuję
+bardzo = bardzo
+zadowolony = zadowolony
+też = też
+Tylko = tylko
+kot = kot
+zły = zły
+bo = bo
+zwykle = zwykle
+śpi = spać
+komputerze = komputer
+pytania = pytanie
+Dlaczego = dlaczego
+teraz = teraz
+drugi = drugi
+Kto = kto
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+Jak = jak
+Marka = -
+samochodem = samochód
+rowerem = rower
+Co = co
+robi = robić
+Dla = dla
+kogo = kto
+syna = syn
+Ani = -
+kota = kot
+gdzie = gdzie
+spać = spać
+głodny = głodny
+lubi = lubić

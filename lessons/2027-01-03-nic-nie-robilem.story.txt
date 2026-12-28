@@ -1,0 +1,277 @@
+W niedzielę wieczorem Ewa wraca do domu z małą torbą. Sven siedzi w kuchni i pije herbatę. W kuchni jest bardzo czysto. To dziwne, bo zwykle nie jest tam tak czysto.
+
+— Cześć! Co robiłeś wczoraj? — pyta Ewa.
+
+— Ja? Nic — odpowiada Sven. — Byłem w domu. Czytałem książkę i słuchałem muzyki. Wieczorem było bardzo cicho.
+
+Ewa otwiera lodówkę. Leży tam duża pizza.
+
+— Pizza? Ty nie lubisz pizzy — mówi Ewa. — Ale Kuba lubi. Był tutaj?
+
+— Tak, był — odpowiada Sven. — Miał wolny wieczór. Opowiadał o pracy, a ja słuchałem.
+
+Ewa patrzy pod stół. Leży tam gitara.
+
+— I Kuba grał na gitarze?
+
+— Trochę. Ale bardzo cicho.
+
+Nagle ktoś dzwoni do drzwi. To sąsiad, stary pan z psem.
+
+— Dzień dobry. Kto wczoraj tak głośno śpiewał? — pyta sąsiad. — W nocy nie spałem, bo wszystko słyszałem! Dzwoniłem do drzwi dwadzieścia minut, ale nikt nie otwierał. Tak nie można!
+
+— Nikt nie śpiewał — mówi Sven. — Może to był telewizor?
+
+— Telewizor? — śmieje się Ewa. — Sven, telewizor wczoraj jeszcze nie działał!
+
+Sven patrzy na gitarę.
+
+— No dobrze. Kuba śpiewał. I ja też śpiewałem. Przepraszam.
+
+— Mój pies też śpiewał — mówi sąsiad i wychodzi.
+
+Ewa się śmieje, więc Sven jest zadowolony. Teraz on pyta:
+
+— A ty? Co robiłaś u babci?
+
+— Ja? Nic — odpowiada Ewa. — Piłam herbatę, a babcia opowiadała o dziadku.
+
+Telefon Ewy leży na stole. Nagle przychodzi wiadomość od babci. Sven czyta: „Ewa, co u ciebie? Nie widziałam cię od miesiąca!”
+
+— Od miesiąca? — pyta Sven. — To gdzie byłaś?
+
+Teraz Ewa patrzy na stół.
+
+— No dobrze. Byłam w hotelu nad morzem. Sama. Leżałam w łóżku i czytałam książkę. Nikt nie dzwonił i nikt nie śpiewał.
+
+Sven się śmieje.
+
+— Dobrze — mówi. — Za miesiąc to ja jadę „do babci”!
+
+ja (Ewa) / czytać / gazeta → Czytałam gazetę.
+ja (Sven) / czekać / na / tramwaj → (…)
+ona / myć / okno → (…)
+ty (Ewa) / słyszeć / muzyka? → (…)
+Kuba / chcieć / pić / kawa → (…)
+ja (Ewa) / mieć / pies → (…)
+ty (Sven) / być / zmęczony? → (…)
+lodówka / nie / działać → (…)
+ja (Sven) / odpowiadać / na / pytanie → (…)
+ty (Ewa) / oglądać / mecz? → (…)
+tramwaj / jechać / szybko → (…)
+ja (Ewa) / wczoraj / dzwonić → (…)
+ty (Kuba) / grać / w / piłka? → (…)
+
+--- pytania ---
+
+Dlaczego Ewa myśli, że coś jest nie tak? | *bo kuchnia zwykle jest brudna | bo Sven pije herbatę | bo pizza jest duża
+[order] Sven był w sobotę sam. | prawda | *nieprawda | nie wiemy
+Dlaczego sąsiad nie jest zadowolony? | *bo w nocy było głośno | bo jego pies lubi śpiewać | bo telewizor nie działa
+Dlaczego Ewa wie, że to nie był telewizor? | *bo nie można go włączyć | bo Sven nie lubi telewizji | bo sąsiad ma psa
+Kto w nocy śpiewał? | *Sven i Kuba | tylko Kuba | tylko Sven
+Dlaczego Sven pyta, gdzie była Ewa? | *bo teraz wie, że nie u babci | bo babcia jest w hotelu | bo Ewa ma małą torbę
+Dlaczego Ewa była nad morzem? | *bo chciała być sama | bo tam mieszka babcia | bo lubi pływać
+Gdzie Sven chce być za miesiąc? | *w cichym hotelu | u babci Ewy | w domu z Kubą
+
+--- lemmas ---
+W = w
+niedzielę = niedziela
+wieczorem = wieczór
+Ewa = -
+wraca = wracać
+do = do
+domu = dom
+z = z
+małą = mały
+torbą = torba
+Sven = -
+siedzi = siedzieć
+kuchni = kuchnia
+i = i
+pije = pić
+herbatę = herbata
+jest = być
+bardzo = bardzo
+czysto = czysty
+To = to
+dziwne = dziwny
+bo = bo
+zwykle = zwykle
+nie = nie
+tam = tam
+tak = tak
+Cześć = cześć
+Co = co
+robiłeś = robić
+wczoraj = wczoraj
+pyta = pytać
+Ja = ja
+Nic = nic
+odpowiada = odpowiadać
+Byłem = być
+Czytałem = czytać
+książkę = książka
+słuchałem = słuchać
+muzyki = muzyka
+było = być
+cicho = cicho
+otwiera = otwierać
+lodówkę = lodówka
+Leży = leżeć
+duża = duży
+pizza = pizza
+Ty = ty
+lubisz = lubić
+pizzy = pizza
+mówi = mówić
+Ale = ale
+Kuba = -
+lubi = lubić
+Był = być
+tutaj = tutaj
+Miał = mieć
+wolny = wolny
+wieczór = wieczór
+Opowiadał = opowiadać
+o = o
+pracy = praca
+a = a
+patrzy = patrzeć
+pod = pod
+stół = stół
+gitara = gitara
+grał = grać
+na = na
+gitarze = gitara
+Trochę = trochę
+Nagle = nagle
+ktoś = ktoś
+dzwoni = dzwonić
+drzwi = drzwi
+sąsiad = sąsiad
+stary = stary
+pan = pan
+psem = pies
+Dzień = dzień
+dobry = dobry
+Kto = kto
+głośno = głośno
+śpiewał = śpiewać
+nocy = noc
+spałem = spać
+wszystko = wszystko
+słyszałem = słyszeć
+Dzwoniłem = dzwonić
+dwadzieścia = dwadzieścia
+minut = minuta
+nikt = nikt
+otwierał = otwierać
+można = można
+Może = może
+telewizor = telewizor
+śmieje = śmiać się
+się = się
+jeszcze = jeszcze
+działał = działać
+gitarę = gitara
+No = no
+dobrze = dobrze
+też = też
+śpiewałem = śpiewać
+Przepraszam = przepraszam
+Mój = mój
+pies = pies
+wychodzi = wychodzić
+więc = więc
+zadowolony = zadowolony
+Teraz = teraz
+on = on
+robiłaś = robić
+u = u
+babci = babcia
+Piłam = pić
+babcia = babcia
+opowiadała = opowiadać
+dziadku = dziadek
+Telefon = telefon
+Ewy = -
+stole = stół
+przychodzi = przychodzić
+wiadomość = wiadomość
+od = od
+czyta = czytać
+ciebie = ty
+widziałam = widzieć
+cię = ty
+miesiąca = miesiąc
+gdzie = gdzie
+byłaś = być
+Byłam = być
+hotelu = hotel
+nad = nad
+morzem = morze
+Sama = sam
+Leżałam = leżeć
+łóżku = łóżko
+czytałam = czytać
+dzwonił = dzwonić
+Za = za
+miesiąc = miesiąc
+jadę = jechać
+czytać = czytać
+gazeta = gazeta
+gazetę = gazeta
+czekać = czekać
+tramwaj = tramwaj
+ona = ona
+myć = myć
+okno = okno
+słyszeć = słyszeć
+muzyka = muzyka
+chcieć = chcieć
+pić = pić
+kawa = kawa
+mieć = mieć
+być = być
+zmęczony = zmęczony
+lodówka = lodówka
+działać = działać
+odpowiadać = odpowiadać
+pytanie = pytanie
+oglądać = oglądać
+mecz = mecz
+jechać = jechać
+szybko = szybko
+dzwonić = dzwonić
+grać = grać
+piłka = piłka
+pytania = pytanie
+Dlaczego = dlaczego
+myśli = myśleć
+że = że
+coś = coś
+kuchnia = kuchnia
+brudna = brudny
+sobotę = sobota
+sam = sam
+prawda = prawda
+nieprawda = prawda
+wiemy = wiedzieć
+jego = jego
+działa = działać
+wie = wiedzieć
+go = on
+włączyć = włączyć
+telewizji = telewizja
+ma = mieć
+tylko = tylko
+była = być
+torbę = torba
+chciała = chcieć
+mieszka = mieszkać
+pływać = pływać
+chce = chcieć
+cichym = cicho
+Kubą = -
+psa = pies
+śpiewać = śpiewać
