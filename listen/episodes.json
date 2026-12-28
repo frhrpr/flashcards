@@ -2,6 +2,303 @@
   "schema": 1,
   "episodes": [
     {
+      "id": "13-komputer",
+      "title": "Komputer",
+      "date": "2026-12-28",
+      "audio": "listen/13-komputer.mp3",
+      "seconds": 69,
+      "text": [
+        "Marek ma stary komputer. Komputer jeszcze działa, ale jest duży i ciężki. Marek ma już nowy, więc sprzedaje stary.",
+        "W sobotę rano dzwoni do niego kobieta. Pyta, czy komputer dobrze działa i ile kosztuje. Marek odpowiada, że wszystko działa i że komputer nie jest drogi.",
+        "Kobieta jedzie tramwajem dwadzieścia minut. Marek czeka na nią na przystanku. W domu kobieta siada i patrzy na komputer, a Ania daje jej kawę. Kobieta pije kawę i opowiada o synu. Syn pisze książkę i potrzebuje komputera.",
+        "Potem kobieta płaci. Komputer jest ciężki, więc Marek niesie go na przystanek.",
+        "Wieczorem przychodzi wiadomość od kobiety: „Dziękuję! Syn jest bardzo zadowolony.” Marek też jest zadowolony. Tylko kot jest zły, bo zwykle śpi na komputerze."
+      ],
+      "questions": [
+        {
+          "q": "Dlaczego Marek sprzedaje komputer?",
+          "options": [
+            "bo teraz ma drugi",
+            "bo syn pisze książkę",
+            "bo komputer nie działa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kto dzwoni w sobotę rano?",
+          "options": [
+            "jej syn",
+            "Ania",
+            "kobieta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Komputer jest drogi.",
+          "options": [
+            "prawda",
+            "nieprawda",
+            "nie wiemy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jak kobieta jedzie do Marka?",
+          "options": [
+            "samochodem",
+            "tramwajem",
+            "rowerem"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co kobieta robi w domu Marka?",
+          "options": [
+            "pisze książkę",
+            "niesie komputer",
+            "pije kawę"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Dla kogo jest komputer?",
+          "options": [
+            "dla kota",
+            "dla Ani",
+            "dla syna"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Dlaczego kot jest zły?",
+          "options": [
+            "bo jest głodny",
+            "bo teraz nie ma gdzie spać",
+            "bo nie lubi kobiety"
+          ],
+          "answer": 1
+        }
+      ],
+      "words": {
+        "mieć": {
+          "gloss": "to have",
+          "note": "miec"
+        },
+        "stary": {
+          "gloss": "old",
+          "note": "stary"
+        },
+        "komputer": {
+          "gloss": "computer",
+          "note": "komputer"
+        },
+        "jeszcze": {
+          "gloss": "still, yet",
+          "note": "jeszcze"
+        },
+        "działać": {
+          "gloss": "to work, function (of a machine)",
+          "note": "dzialac"
+        },
+        "być": {
+          "gloss": "to be",
+          "note": "byc"
+        },
+        "duży": {
+          "gloss": "big",
+          "note": "duzy"
+        },
+        "ciężki": {
+          "gloss": "heavy",
+          "note": "ciezki"
+        },
+        "już": {
+          "gloss": "already; right away",
+          "note": "juz"
+        },
+        "nowy": {
+          "gloss": "new",
+          "note": "nowy"
+        },
+        "sprzedawać": {
+          "gloss": "to sell",
+          "note": "sprzedawac"
+        },
+        "sobota": {
+          "gloss": "Saturday",
+          "note": "sobota"
+        },
+        "rano": {
+          "gloss": "in the morning",
+          "note": "rano"
+        },
+        "dzwonić": {
+          "gloss": "to call, to ring",
+          "note": "dzwonic"
+        },
+        "kobieta": {
+          "gloss": "woman",
+          "note": "kobieta"
+        },
+        "pytać": {
+          "gloss": "to ask",
+          "note": "pytac"
+        },
+        "dobrze": {
+          "gloss": "well; okay",
+          "note": "dobrze"
+        },
+        "ile": {
+          "gloss": "how much, how many",
+          "note": "ile"
+        },
+        "kosztować": {
+          "gloss": "to cost",
+          "note": "kosztowac"
+        },
+        "odpowiadać": {
+          "gloss": "to answer",
+          "note": "odpowiadac"
+        },
+        "wszystko": {
+          "gloss": "everything",
+          "note": "wszystko"
+        },
+        "nie": {
+          "gloss": "no, not",
+          "note": "nie"
+        },
+        "drogi": {
+          "gloss": "expensive",
+          "note": "drogi"
+        },
+        "jechać": {
+          "gloss": "to go by vehicle (now, one trip)",
+          "note": "jechac"
+        },
+        "tramwaj": {
+          "gloss": "tram",
+          "note": "tramwaj"
+        },
+        "dwadzieścia": {
+          "gloss": "twenty",
+          "note": "dwadziescia"
+        },
+        "minuta": {
+          "gloss": "minute",
+          "note": "minuta"
+        },
+        "czekać": {
+          "gloss": "to wait",
+          "note": "czekac"
+        },
+        "przystanek": {
+          "gloss": "stop (for a bus or tram)",
+          "note": "przystanek"
+        },
+        "dom": {
+          "gloss": "house, home",
+          "note": "dom"
+        },
+        "siadać": {
+          "gloss": "to sit down",
+          "note": "siadac"
+        },
+        "patrzeć": {
+          "gloss": "to look",
+          "note": "patrzec"
+        },
+        "dawać": {
+          "gloss": "to give",
+          "note": "dawac"
+        },
+        "kawa": {
+          "gloss": "coffee",
+          "note": "kawa"
+        },
+        "pić": {
+          "gloss": "to drink",
+          "note": "pic"
+        },
+        "opowiadać": {
+          "gloss": "to tell (a story)",
+          "note": "opowiadac"
+        },
+        "syn": {
+          "gloss": "son",
+          "note": "syn"
+        },
+        "pisać": {
+          "gloss": "to write",
+          "note": "pisac"
+        },
+        "książka": {
+          "gloss": "book",
+          "note": "ksiazka"
+        },
+        "potrzebować": {
+          "gloss": "to need",
+          "note": "potrzebowac"
+        },
+        "potem": {
+          "gloss": "then, afterwards",
+          "note": "potem"
+        },
+        "płacić": {
+          "gloss": "to pay",
+          "note": "placic"
+        },
+        "nieść": {
+          "gloss": "to carry",
+          "note": "niesc"
+        },
+        "wieczór": {
+          "gloss": "evening",
+          "note": "wieczor"
+        },
+        "przychodzić": {
+          "gloss": "to come, arrive",
+          "note": "przychodzic"
+        },
+        "wiadomość": {
+          "gloss": "message",
+          "note": "wiadomosc"
+        },
+        "bardzo": {
+          "gloss": "very",
+          "note": "bardzo"
+        },
+        "zadowolony": {
+          "gloss": "pleased, satisfied",
+          "note": "zadowolony"
+        },
+        "też": {
+          "gloss": "also, too",
+          "note": "tez"
+        },
+        "tylko": {
+          "gloss": "only",
+          "note": "tylko"
+        },
+        "kot": {
+          "gloss": "cat",
+          "note": "kot"
+        },
+        "zły": {
+          "gloss": "bad",
+          "note": "zly"
+        },
+        "zwykle": {
+          "gloss": "usually",
+          "note": "zwykle"
+        },
+        "spać": {
+          "gloss": "to sleep",
+          "note": "spac"
+        }
+      }
+    },
+    {
       "id": "12-sniadanie",
       "title": "Śniadanie",
       "date": "2026-12-13",

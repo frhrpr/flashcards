@@ -49,6 +49,8 @@ WORD = re.compile(r"[^\W\d_]+", re.U)
 # the cards on purpose. Written for him to read when he taps the word, so
 # plain English, no bookkeeping. The tool says when a story needs a new one.
 FUNCTION_GLOSS = {
+    "wczoraj": "yesterday", "sam": "alone", "za": "in (za miesiąc: in a month)",
+    "no": "well (no dobrze: all right then)",
     "a": "and, while", "ale": "but", "i": "and", "albo": "or", "bo": "because",
     "że": "that", "więc": "so", "czy": "whether; or (question word)",
     "do": "to", "na": "on, onto", "pod": "under", "nad": "above, by (a river)",
